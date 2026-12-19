@@ -1,0 +1,107 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+
+// Minimal DOM test double: exercises the actual app event handlers without external dependencies.
+// It verifies behavior, not browser layout or keyboard/touch rendering.
+class Element {
+ constructor(tag){this.tagName=tag;this.children=[];this.parent=null;this.className='';this.attributes=new Map();this.style={};this.ownText='';this.disabled=false;this.value=''}
+ get textContent(){return this.ownText+this.children.map(c=>c.textContent).join('')}
+ set textContent(value){this.replaceChildren();this.ownText=String(value)}
+ get classList(){return {add:(name)=>{this.className=[...new Set([...this.className.split(/\s+/).filter(Boolean),name])].join(' ')}}}
+ append(...nodes){for(const node of nodes){node.parent=this;this.children.push(node)}}
+ replaceChildren(...nodes){for(const node of this.children)node.parent=null;this.children=[];this.ownText='';this.append(...nodes)}
+ replaceWith(node){const parent=this.parent;assert.ok(parent);const index=parent.children.indexOf(this);parent.children[index]=node;node.parent=parent;this.parent=null}
+ setAttribute(name,value){this.attributes.set(name,String(value))}
+ getAttribute(name){return this.attributes.get(name)??null}
+ contains(node){return this===node||this.children.some(child=>child.contains(node))}
+ matches(selector){return selector.startsWith('.')?this.className.split(/\s+/).includes(selector.slice(1)):selector.startsWith('#')?this.id===selector.slice(1):this.tagName===selector}
+ querySelectorAll(selector){
+  const all=[];const walk=e=>{for(const child of e.children){all.push(child);walk(child)}};walk(this);
+  const selectors=selector.split(',').map(s=>s.trim().split(/\s+/));
+  return all.filter(el=>selectors.some(parts=>{
+   if(!el.matches(parts.at(-1)))return false;
+   let parent=el.parent;
+   for(let i=parts.length-2;i>=0;i--){
+    while(parent&&!parent.matches(parts[i]))parent=parent.parent;
+    if(!parent)return false;
+    parent=parent.parent;
+   }
+   return true;
+  }));
+ }
+ querySelector(selector){return this.querySelectorAll(selector)[0]??null}
+}
+const read=path=>JSON.parse(readFileSync(new URL('../'+path,import.meta.url),'utf8'));
+const sam=read('data/topics/sam.json'),pronouns=read('data/topics/pronouns.json');
+
+test('sam selector flow, saved preferences, mistake review and original quiz',async()=>{
+ const app=new Element('main'),nav=new Element('nav');
+ globalThis.document={querySelector:s=>s==='#app'?app:nav,createElement:t=>new Element(t)};
+ globalThis.location={hash:'#home'};
+ let routeChanged;
+ globalThis.window={addEventListener:(name,fn)=>{if(name==='hashchange')routeChanged=fn}};
+ globalThis.fetch=async path=>({ok:true,json:async()=>read(path.replace(/^\.\//,''))});
+ const key='zdravey-progress-v1';
+ const seed={answers:3,correct:2,mistakes:{'sam-0':sam.questions[0]},known:['sam:учител'],quizzes:[{score:15,total:20,date:'2026-12-18T10:00:00.000Z'}],practiceOrder:'ordered',answerMode:'choose',reverseTranslation:false};
+ const store=new Map([[key,JSON.stringify(seed)]]);
+ globalThis.localStorage={getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,v)};
+ const realSetTimeout=globalThis.setTimeout,timers=[];
+ globalThis.setTimeout=(fn,delay)=>{assert.equal(delay,1000);timers.push(fn)};
+ const state=()=>JSON.parse(store.get(key));
+ const button=(label,root=app)=>root.querySelectorAll('button').find(b=>b.textContent===label);
+ const click=(label,root=app)=>{const b=button(label,root);assert.ok(b,'missing button '+label);assert.equal(b.disabled,false);b.onclick()};
+ const go=hash=>{location.hash='#'+hash;routeChanged()};
+ const prompt=()=>app.querySelector('.training-card h2').textContent;
+ const group=label=>app.querySelectorAll('div').find(el=>el.getAttribute('aria-label')===label);
+ const active=(name,label)=>assert.equal(button(label,group(name)).getAttribute('aria-pressed'),'true');
+ const choose=text=>{click(text,app.querySelector('.answer-options'));click('Проверить')};
+ const write=text=>{const input=app.querySelector('input');input.value=text;input.oninput();app.querySelector('form').onsubmit({preventDefault(){}})};
+ const advance=()=>{assert.equal(timers.length,1);timers.shift()()};
+ const feedback=()=>app.querySelector('.answer-feedback').textContent;
+ try{
+  await import('../js/app.js');
+  for(let i=0;i<20&&!routeChanged;i++)await new Promise(resolve=>setImmediate(resolve));
+  assert.ok(routeChanged,'app initialized');
+  click('Тренироваться');
+  assert.equal(prompt(),'аз ___');
+  active('Тип заданий','Формы');
+  assert.equal(group('Направление перевода'),undefined);
+  choose('съм');assert.match(feedback(),/Верно/);advance();
+  assert.equal(prompt(),'ти ___');
+  assert.equal(state().answers,4);assert.equal(state().correct,3);assert.ok(!state().mistakes['sam-0']);
+  click('В предложениях');assert.equal(prompt(),'Аз ___ учи́тел.');
+  choose('са');assert.match(feedback(),/Неверно.*Правильный ответ: съм/);assert.equal(button('Формы').disabled,true);
+  click('Далее');assert.equal(prompt(),'Ти ___ музика́нт.');assert.ok(state().mistakes['affirm-0']);
+  click('Формы');assert.equal(prompt(),'той ___');
+  click('Перевод');assert.equal(prompt(),'Переведи: Я музыкант.');active('Направление перевода','RU → BG');
+  click('BG → RU');assert.equal(prompt(),'Переведи на русский: Аз съм музика́нт');
+  choose('Ты студент.');assert.match(feedback(),/Неверно/);click('Далее');
+  assert.equal(prompt(),'Переведи на русский: Ти си студе́нт');
+  click('Написать');write('Ты студент');assert.match(feedback(),/Верно/);advance();
+  assert.equal(prompt(),'Переведи на русский: Ни́е сме прия́тели');
+  click('Оба');assert.equal(prompt(),'Переведи: Я музыкант.');
+  click('Все');assert.equal(prompt(),'аз ___');assert.ok(group('Направление перевода'));
+  click('Перевод');click('BG → RU');click('Завершить');
+  assert.match(app.textContent,/Верных ответов: 2 из 4/);
+  assert.deepEqual(state().known,seed.known);assert.deepEqual(state().quizzes,seed.quizzes);
+  assert.equal(state().samPracticeGroup,'translation');assert.equal(state().samTranslationDirection,'bg-ru');
+  // New session restores settings and no answer is scored for merely switching modes.
+  go('home');click('Тренироваться');active('Тип заданий','Перевод');active('Направление перевода','BG → RU');active('Способ ответа','Написать');
+  assert.equal(prompt(),'Переведи на русский: Аз съм музика́нт');assert.equal(state().answers,7);
+  // Reverse errors remain accessible independently of selected practice group/direction.
+  go('mistakes');click('Повторить 2 заданий');assert.equal(prompt(),'Аз ___ учи́тел.');
+  write('съм');advance();assert.equal(prompt(),'Переведи на русский: Аз съм музика́нт');
+  write('Я музыкант');advance();assert.match(app.textContent,/Результат: 2 \/ 2/);assert.deepEqual(state().mistakes,{});
+  go('practice');
+  app.querySelectorAll('button').filter(b=>b.textContent==='Начать')[1].onclick();
+  assert.equal(prompt(),pronouns.questions[0].prompt);assert.equal(group('Тип заданий'),undefined);
+  click('Обратный перевод: выкл.');assert.ok(button('Обратный перевод: вкл.'));click('Обратный перевод: вкл.');
+  go('quiz');click('20 вопросов');
+  assert.equal(group('Тип заданий'),undefined);assert.equal(group('Направление перевода'),undefined);click('Выбрать');
+  const bank=new Map(sam.questions.map(q=>[q.prompt,q]));const seen=new Set();
+  for(let i=0;i<20;i++){const text=prompt(),q=bank.get(text);assert.ok(q);assert.ok(!seen.has(text));seen.add(text);choose(q.answers[0])}
+  assert.equal(seen.size,20);assert.match(app.textContent,/Результат: 20 \/ 20/);
+  assert.equal(state().quizzes.at(-1).score,20);assert.equal(state().quizzes.at(-1).total,20);
+ }finally{globalThis.setTimeout=realSetTimeout}
+});
