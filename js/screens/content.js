@@ -32,13 +32,6 @@ function renderTopicActions(root, {topics, onStart}, {quiz = false, label}) {
 function home(root, context) {
   element(root, 'p', 'Твой персональный курс болгарского языка.');
   renderTopicActions(root, context, {label: 'Тренироваться'});
-  const release = context.catalog.release;
-  if (release) {
-    const stamp = new Intl.DateTimeFormat('ru-RU', {
-      timeZone: 'Europe/Moscow', dateStyle: 'short', timeStyle: 'short'
-    }).format(new Date(release.updatedAt));
-    element(root, 'footer', 'Версия ' + release.version + ' · ' + stamp + ' МСК', 'release-footer muted');
-  }
 }
 
 function reference(root, {topics}) {
@@ -114,13 +107,4 @@ export function renderPage(root, route, context) {
   element(root, 'h1', routes[route] || routes.home);
   const screen = Object.hasOwn(screens, route) ? screens[route] : entries;
   screen(root, context, route);
-}
-
-export function renderNavigation(root, route) {
-  root.replaceChildren();
-  for (const [id, title] of Object.entries(routes)) {
-    const link = element(root, 'a', title);
-    link.href = '#' + id;
-    if (id === route) link.setAttribute('aria-current', 'page');
-  }
 }

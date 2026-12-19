@@ -29,22 +29,34 @@ export function createTrainingSession({
   let answered = false;
   const results = [];
   const originalScheduler = practiceOrder(bank);
-  const samSchedulers = new Map();
+  const modeSchedulers = new Map();
 
   function activePractice() {
     if (samTraining) {
       return samPracticeQuestions(bank, settings.samPracticeGroup, settings.samTranslationDirection);
     }
-    return canReverse && !settings.reverseTranslation ? bank.filter(q => !isReverseTranslation(q)) : bank;
+    if (canReverse) {
+      return bank.filter(q => isReverseTranslation(q) === settings.reverseTranslation);
+    }
+    return bank;
   }
 
   function schedulerFor(active) {
-    if (!samTraining) return originalScheduler;
-    const group = settings.samPracticeGroup;
-    const direction = group === 'forms' || group === 'context' ? '' : settings.samTranslationDirection;
-    const key = group + ':' + direction;
-    if (!samSchedulers.has(key)) samSchedulers.set(key, practiceOrder(active));
-    return samSchedulers.get(key);
+    // Separate unfinished rounds for each effective set, including both
+    // directions of pronoun translation. The other exercises stay available
+    // in the original (reverse off) set.
+    let key;
+    if (samTraining) {
+      const group = settings.samPracticeGroup;
+      const direction = group === 'forms' || group === 'context' ? '' : settings.samTranslationDirection;
+      key = group + ':' + direction;
+    } else if (canReverse) {
+      key = settings.reverseTranslation ? 'reverse' : 'original';
+    } else {
+      return originalScheduler;
+    }
+    if (!modeSchedulers.has(key)) modeSchedulers.set(key, practiceOrder(active));
+    return modeSchedulers.get(key);
   }
 
   function isFinished() {

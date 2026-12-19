@@ -36,8 +36,11 @@ const read=path=>JSON.parse(readFileSync(new URL('../'+path,import.meta.url),'ut
 const sam=read('data/topics/sam.json'),pronouns=read('data/topics/pronouns.json');
 
 test('sam selector flow, saved preferences, mistake review and original quiz',async()=>{
- const app=new Element('main'),nav=new Element('nav');
- globalThis.document={querySelector:s=>s==='#app'?app:nav,createElement:t=>new Element(t)};
+ const shell=new Element('main'),app=new Element('div'),footer=new Element('footer'),nav=new Element('nav'),brand=new Element('a');
+ footer.className='release-footer muted';footer.hidden=true;brand.href='#home';
+ shell.append(app,footer);
+ const elements={'#app':app,'#nav':nav,'.brand':brand,'#release-footer':footer};
+ globalThis.document={querySelector:s=>elements[s]??null,createElement:t=>new Element(t)};
  globalThis.location={hash:'#home'};
  let routeChanged;
  globalThis.window={addEventListener:(name,fn)=>{if(name==='hashchange')routeChanged=fn}};
@@ -51,7 +54,24 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
  const state=()=>JSON.parse(store.get(key));
  const button=(label,root=app)=>root.querySelectorAll('button').find(b=>b.textContent===label);
  const click=(label,root=app)=>{const b=button(label,root);assert.ok(b,'missing button '+label);assert.equal(b.disabled,false);b.onclick()};
- const go=hash=>{location.hash='#'+hash;routeChanged()};
+ const checkFooter=()=>{
+  assert.equal(footer.hidden,false);
+  assert.match(footer.textContent,new RegExp('Версия '+read('data/catalog.json').release.version.replaceAll('.','\\.')+' · .* МСК'));
+  assert.equal(shell.querySelectorAll('footer').length,1);
+  assert.equal(app.querySelector('footer'),null);
+ };
+ const go=hash=>{location.hash='#'+hash;routeChanged();checkFooter()};
+ // Native hash navigation emits no hashchange when clicking the current href.
+ const activate=(link,modifiers={})=>{
+  let prevented=false;
+  link.onclick({button:0,preventDefault(){prevented=true},...modifiers});
+  if(!prevented&&!Object.values(modifiers).some(Boolean)&&location.hash!==link.href){
+   location.hash=link.href;routeChanged();
+  }
+  checkFooter();
+  return prevented;
+ };
+ const navLink=id=>nav.querySelectorAll('a').find(link=>link.href==='#'+id);
  const prompt=()=>app.querySelector('.training-card h2').textContent;
  const group=label=>app.querySelectorAll('div').find(el=>el.getAttribute('aria-label')===label);
  const active=(name,label)=>assert.equal(button(label,group(name)).getAttribute('aria-pressed'),'true');
@@ -66,8 +86,15 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   // Shared UI components are used on all regular screens.
   assert.equal(nav.querySelectorAll('a').length,9);
   assert.equal(nav.querySelectorAll('a')[0].getAttribute('aria-current'),'page');
-  assert.ok(app.querySelector('.release-footer'));
-  assert.equal(app.querySelector('footer').style.cssText,undefined);
+  checkFooter();
+  assert.equal(footer.style.cssText,undefined);
+  assert.ok(readFileSync(new URL('../index.html',import.meta.url),'utf8').match(/<footer id="release-footer"/));
+  // Regression: starting on #home, then clicking Main or brand again must exit.
+  click('Тренироваться');assert.ok(app.querySelector('.training-card'));checkFooter();
+  assert.equal(activate(navLink('home')),true);assert.ok(button('Тренироваться'));assert.equal(app.querySelector('.training-card'),null);
+  click('Тренироваться');assert.equal(activate(brand),true);assert.ok(button('Тренироваться'));
+  click('Тренироваться');assert.equal(activate(navLink('home'),{metaKey:true}),false);assert.ok(app.querySelector('.training-card'));
+  assert.equal(activate(navLink('home')),true);assert.equal(state().answers,3);
   assert.match(button('Тренироваться').className,/button--primary/);
   assert.match(button('Тренироваться').className,/button--full/);
   go('reference');
@@ -131,12 +158,29 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   go('practice');
   app.querySelectorAll('button').filter(b=>b.textContent==='Начать')[1].onclick();
   assert.equal(prompt(),pronouns.questions[0].prompt);assert.equal(group('Тип заданий'),undefined);
-  click('Обратный перевод: выкл.');assert.ok(button('Обратный перевод: вкл.'));click('Обратный перевод: вкл.');
+  const beforeDirection=state().answers;
+  click('Обратный перевод: выкл.');assert.ok(button('Обратный перевод: вкл.'));
+  assert.match(prompt(),/^Переведи на русский: /);
+  assert.equal(state().reverseTranslation,true);
+  checkFooter();
+  click('Обратный перевод: вкл.');assert.ok(button('Обратный перевод: выкл.'));
+  assert.doesNotMatch(prompt(),/^Переведи на русский: /);
+  assert.equal(state().reverseTranslation,false);
+  assert.equal(state().answers,beforeDirection);
+  // Same-hash click must also exit a training started in the practice section.
+  assert.equal(activate(navLink('practice')),true);assert.ok(button('Начать'));
   go('quiz');click('20 вопросов');
   assert.equal(group('Тип заданий'),undefined);assert.equal(group('Направление перевода'),undefined);click('Выбрать');
   const bank=new Map(sam.questions.map(q=>[q.prompt,q]));const seen=new Set();
   for(let i=0;i<20;i++){const text=prompt(),q=bank.get(text);assert.ok(q);assert.ok(!seen.has(text));seen.add(text);choose(q.answers[0])}
   assert.equal(seen.size,20);assert.match(app.textContent,/Результат: 20 \/ 20/);
   assert.equal(state().quizzes.at(-1).score,20);assert.equal(state().quizzes.at(-1).total,20);
+  checkFooter();
+  // Leaving during the one-second success feedback must not reopen an old session.
+  go('home');click('Тренироваться');assert.match(prompt(),/^Переведи на русский: /);
+  choose('Я музыкант.');assert.match(feedback(),/Верно/);
+  assert.equal(activate(navLink('home')),true);assert.ok(button('Тренироваться'));
+  advance();assert.ok(button('Тренироваться'));assert.equal(app.querySelector('.training-card'),null);
+  checkFooter();
  }finally{globalThis.setTimeout=realSetTimeout}
 });

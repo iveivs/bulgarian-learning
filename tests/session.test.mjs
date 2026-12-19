@@ -81,3 +81,37 @@ test('existing answer evaluation policy remains unchanged', () => {
   assert.equal(matchesAnswer(question, 'Аз съм музика́нт'), false);
   assert.equal(matchesAnswer(question, 'Аз си музикант'), false);
 });
+
+test('pronoun switch immediately uses only the chosen direction and keeps independent ordered rounds', () => {
+  const pool = trainingQuestions(pronouns);
+  const session = createTrainingSession({
+    questions: pool, topicId: 'pronouns', preferences: {practiceOrder: 'ordered'}
+  });
+  assert.equal(session.nextQuestion().id, pronouns.questions[0].id);
+  assert.equal(session.changeSetting('reverseTranslation', true), true);
+  assert.ok(session.nextQuestion().id.endsWith('-reverse'));
+  for (let i = 0; i < 10; i++) {
+    assert.ok(session.nextQuestion().id.endsWith('-reverse'));
+  }
+  assert.equal(session.changeSetting('reverseTranslation', false), true);
+  assert.equal(session.nextQuestion().id, pronouns.questions[1].id);
+  assert.equal(session.progress.completed, 0);
+});
+
+test('pronoun reverse random round covers its eight variants without forward questions', () => {
+  const pool = trainingQuestions(pronouns);
+  const session = createTrainingSession({
+    questions: pool, topicId: 'pronouns', preferences: {reverseTranslation: true, practiceOrder: 'random'}
+  });
+  const seen = new Set();
+  for (let i = 0; i < 8; i++) {
+    const question = session.nextQuestion();
+    assert.ok(question.id.endsWith('-reverse'));
+    assert.ok(!seen.has(question.id));
+    seen.add(question.id);
+    assert.ok(session.submit(question.answers[0]).ok);
+  }
+  assert.equal(seen.size, 8);
+  assert.equal(session.changeSetting('reverseTranslation', false), true);
+  assert.ok(!session.nextQuestion().id.endsWith('-reverse'));
+});

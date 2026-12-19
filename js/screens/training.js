@@ -1,6 +1,6 @@
 import {answerControls} from '../ui/answer-controls.js';
 import {button, card, element, modeGroup, pressed, segmented} from '../ui/components.js';
-import {isReverseTranslation, samDirections, samGroups, shuffle} from '../training.js';
+import {samDirections, samGroups, shuffle} from '../training.js';
 
 const answerModes = [['choose', 'Выбрать'], ['write', 'Написать']];
 const orderModes = [['ordered', 'По порядку'], ['random', 'Случайно']];
@@ -113,12 +113,7 @@ export function renderTraining(root, session, {
       const toggle = button(group, label(), () => {
         const enabled = !session.settings.reverseTranslation;
         if (!change('reverseTranslation', enabled)) return;
-        if (!enabled && isReverseTranslation(question)) {
-          next();
-          return;
-        }
-        toggle.textContent = label();
-        pressed(toggle, enabled);
+        next();
       }, {variant: 'quiet'});
       pressed(toggle, initial.reverseTranslation);
     }
