@@ -1,7 +1,8 @@
 import {state,save,record} from './storage.js';const app=document.querySelector('#app');const routes={home:'Главная',sessions:'Занятия',homework:'Домашка',reference:'Справочник',practice:'Тренажёр',quiz:'Квизы',words:'Словарь',mistakes:'Ошибки',progress:'Прогресс'};const nav=document.querySelector('#nav');const el=(tag,text,parent=app)=>{const n=document.createElement(tag);n.textContent=text;parent.append(n);return n};const card=()=>{const n=el('section','');n.className='card';return n};const btn=(text,fn,parent=app)=>{const n=el('button',text,parent);n.onclick=fn;return n};const norm=s=>s.trim().toLowerCase().replace(/[.!?]+$/,'').replace(/\s+/g,' ');let topics=[],catalog;
-// Derive reverse translation cards only from existing explicit translation pairs.
+// Reverse translation was requested for personal pronouns only. Other topics use their original questions.
 // Keep grammar questions and original question IDs unchanged.
 function trainingQuestions(topic){
+ if(topic.id!=='pronouns')return [...topic.questions];
  const translations=topic.questions.filter(q=>q.prompt.startsWith('Переведи: ')&&q.answers?.length);
  const russian=q=>q.prompt.slice('Переведи: '.length).trim();
  const options=[...new Set(translations.map(russian))];
