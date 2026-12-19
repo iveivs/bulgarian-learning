@@ -115,3 +115,44 @@ test('pronoun reverse random round covers its eight variants without forward que
   assert.equal(session.changeSetting('reverseTranslation', false), true);
   assert.ok(!session.nextQuestion().id.endsWith('-reverse'));
 });
+
+test('pronoun practice never includes contextual descriptions or sentence gaps, in either direction', () => {
+  const pool = trainingQuestions(pronouns);
+  const direct = pronouns.questions.filter(q => q.id.startsWith('pron-translate-'));
+  assert.equal(direct.length, 8);
+  for (const reverseTranslation of [false, true]) {
+    const expected = new Set(direct.map(q => q.id + (reverseTranslation ? '-reverse' : '')));
+    for (const practiceOrder of ['ordered', 'random']) {
+      const session = createTrainingSession({
+        questions: pool, topicId: 'pronouns', preferences: {reverseTranslation, practiceOrder}
+      });
+      // Cover two full rounds: no omitted or duplicated cards within each round.
+      for (let round = 0; round < 2; round++) {
+        const seen = new Set();
+        for (let n = 0; n < 8; n++) {
+          const question = session.nextQuestion();
+          assert.ok(expected.has(question.id), 'unexpected prompt: ' + question.prompt);
+          assert.ok(!seen.has(question.id));
+          assert.ok(question.prompt.startsWith(reverseTranslation ? 'Переведи на русский: ' : 'Переведи: '));
+          assert.equal(question.options.length, 8);
+          seen.add(question.id);
+          assert.equal(session.submit(question.answers[0]).ok, true);
+        }
+        assert.deepEqual(seen, expected);
+      }
+    }
+  }
+});
+
+test('pronoun quiz and previously recorded mistakes remain compatible', () => {
+  const session = createTrainingSession({questions: pronouns.questions, quiz: true, repeat: false, topicId: 'pronouns'});
+  for (const question of pronouns.questions) {
+    assert.equal(session.nextQuestion().id, question.id);
+    assert.ok(session.submit(question.answers[0]).ok);
+  }
+  assert.equal(session.finished, true);
+  assert.equal(session.progress.completed, 20);
+  const oldMistake = pronouns.questions.find(q => q.id === 'pron-context-2');
+  const review = createTrainingSession({questions: [oldMistake], repeat: false});
+  assert.equal(review.nextQuestion().id, oldMistake.id);
+});

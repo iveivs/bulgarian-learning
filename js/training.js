@@ -34,6 +34,12 @@ export function isReverseTranslation(question) {
   return question.answerLang === 'ru' && question.id.endsWith('-reverse');
 }
 
+// Personal pronoun practice is a vocabulary drill, not a grammar quiz.
+// Keep both translation directions and exclude gap/context questions.
+export function pronounPracticeQuestions(questions) {
+  return questions.filter(question => /^pron-translate-\d+(?:-reverse)?$/.test(question.id));
+}
+
 export function shuffle(items) {
   for (let j = items.length - 1; j > 0; j--) {
     const k = Math.floor(Math.random() * (j + 1));

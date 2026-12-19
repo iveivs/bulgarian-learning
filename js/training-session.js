@@ -1,6 +1,6 @@
 import {matchesAnswer} from './answers.js';
 import {
-  isReverseTranslation, practiceOrder, samDirectionSetting, samGroupSetting,
+  isReverseTranslation, practiceOrder, pronounPracticeQuestions, samDirectionSetting, samGroupSetting,
   samPracticeQuestions
 } from './training.js';
 
@@ -9,7 +9,11 @@ export function createTrainingSession({
   questions, currentQuestions = [], quiz = false, repeat = !quiz, topicId = null, preferences = {}
 }) {
   const byId = new Map(currentQuestions.map(q => [q.id, q]));
-  const bank = questions.map(q => byId.get(q.id) || q);
+  const resolved = questions.map(q => byId.get(q.id) || q);
+  // Ordinary pronoun practice must contain only the eight translation pairs.
+  // Keep the full bank for quizzes and previously recorded mistake review.
+  const pronounTraining = repeat && !quiz && topicId === 'pronouns';
+  const bank = pronounTraining ? pronounPracticeQuestions(resolved) : resolved;
   const samTraining = repeat && !quiz && topicId === 'sam';
   const canReverse = repeat && !samTraining && bank.some(isReverseTranslation);
 
@@ -43,8 +47,7 @@ export function createTrainingSession({
 
   function schedulerFor(active) {
     // Separate unfinished rounds for each effective set, including both
-    // directions of pronoun translation. The other exercises stay available
-    // in the original (reverse off) set.
+    // directions of pronoun translation.
     let key;
     if (samTraining) {
       const group = settings.samPracticeGroup;
