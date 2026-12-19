@@ -30,3 +30,6 @@
 .training-card .training-settings .answer-modes button{padding:5px 8px;font-size:12px}
 .training-card .training-settings .answer-modes button[aria-pressed=true]{background:#edf1ee}
 @media(max-width:700px){.training-settings{margin-top:10px;gap:2px 8px}}
+
+.training-card .training-settings .reverse-modes{flex-basis:100%}
+.training-card .training-settings .reverse-modes button{min-height:44px}

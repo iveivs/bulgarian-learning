@@ -28,20 +28,22 @@ function trainingQuestions(topic){
 // One shuffled pass through unresolved questions; mistakes stay in the round.
 function shuffle(items){for(let j=items.length-1;j>0;j--){const k=Math.floor(Math.random()*(j+1));[items[j],items[k]]=[items[k],items[j]]}return items}
 function practiceOrder(questions){
- let remaining=new Set(questions),queue=[],last=null,previousMode=null;
+ let remaining=new Set(questions),queue=[],last=null,previousMode=null,previousCount=null;
  return {
-  next(mode){
-   if(!questions.length)return null;
+  next(mode,active=questions){
+   if(!active.length)return null;
+   const allowed=new Set(active);
    if(mode==='ordered'){
-    last=questions[(questions.indexOf(last)+1)%questions.length];
-    previousMode=mode;return last;
+    let index=questions.indexOf(last);
+    do{index=(index+1)%questions.length}while(!allowed.has(questions[index]));
+    last=questions[index];previousMode=mode;previousCount=active.length;return last;
    }
-   if(!remaining.size){remaining=new Set(questions);queue=[]}
-   if(previousMode!==mode)queue=[];
-   queue=queue.filter(q=>remaining.has(q));
-   if(!queue.length)queue=shuffle([...remaining]);
+   if(!active.some(q=>remaining.has(q))){remaining=new Set(questions);queue=[]}
+   if(previousMode!==mode||previousCount!==active.length)queue=[];
+   queue=queue.filter(q=>allowed.has(q)&&remaining.has(q));
+   if(!queue.length)queue=shuffle(active.filter(q=>remaining.has(q)));
    if(queue[0]===last&&queue.length>1)[queue[0],queue[1]]=[queue[1],queue[0]];
-   last=queue.shift();previousMode=mode;return last;
+   last=queue.shift();previousMode=mode;previousCount=active.length;return last;
   },
   answer(q,ok){if(ok)remaining.delete(q)}
  };
@@ -54,6 +56,9 @@ function train(qs,quiz=false,repeat=!quiz){
  const currentQuestions=topics.flatMap(trainingQuestions);
  qs=qs.map(q=>currentQuestions.find(item=>item.id===q.id)||q);
  const scheduler=practiceOrder(qs);
+ const isReverse=q=>q.answerLang==='ru'&&q.id.endsWith('-reverse');
+ const canReverse=repeat&&qs.some(isReverse);
+ let reverseEnabled=canReverse&&state.reverseTranslation===true;
  function next(){
   app.replaceChildren();
   if(!qs.length||(!repeat&&i===qs.length)){
@@ -61,7 +66,7 @@ function train(qs,quiz=false,repeat=!quiz){
    if(quiz){state.quizzes.push({score,total:qs.length,date:new Date().toISOString()});save();for(const r of results)el('p',r.q.prompt+' — '+r.answer+' → '+r.q.answers[0]);}
    btn('Вернуться',render);return;
   }
-  const q=repeat?scheduler.next(order):qs[i];
+  const q=repeat?scheduler.next(order,canReverse&&!reverseEnabled?qs.filter(q=>!isReverse(q)):qs):qs[i];
   const options=Array.isArray(q.options)?shuffle([...new Set(q.options)]):[];
   const header=el('div','');header.className='training-header';
   el('h1',(quiz?'Квиз':'Тренировка')+' · '+(repeat?completed+1:(i+1)+' / '+qs.length),header);
@@ -77,6 +82,16 @@ function train(qs,quiz=false,repeat=!quiz){
     const b=btn(title,()=>{order=value;state.practiceOrder=value;save();for(const peer of orderModes.querySelectorAll('button'))peer.setAttribute('aria-pressed',String(peer===b))},orderModes);
     b.type='button';b.setAttribute('aria-pressed',String(order===value));
    }
+  }
+  if(canReverse){
+   const reverseModes=el('div','',settings);reverseModes.className='answer-modes reverse-modes';
+   const label=()=> 'Обратный перевод: '+(reverseEnabled?'вкл.':'выкл.');
+   const toggle=btn(label(),()=>{
+    reverseEnabled=!reverseEnabled;state.reverseTranslation=reverseEnabled;save();
+    if(!reverseEnabled&&isReverse(q)){next();return}
+    toggle.textContent=label();toggle.setAttribute('aria-pressed',String(reverseEnabled));
+   },reverseModes);
+   toggle.type='button';toggle.setAttribute('aria-pressed',String(reverseEnabled));
   }
   function check(answer){
    if(answered||!answer.trim())return;
