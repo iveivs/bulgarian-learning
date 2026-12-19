@@ -1,11 +1,12 @@
 {
   "topics": [
-    "./data/topics/sam.json"
+    "./data/topics/sam.json",
+    "./data/topics/pronouns.json"
   ],
   "sessions": [],
   "homework": [],
   "release": {
-    "version": "0.1.3",
-    "updatedAt": "2026-12-19T12:15:52.907Z"
+    "version": "0.1.4",
+    "updatedAt": "2026-12-19T12:22:06.074Z"
   }
 }
