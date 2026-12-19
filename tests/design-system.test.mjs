@@ -1,0 +1,37 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+
+const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
+const tokens = read('css/tokens.css');
+const components = read('css/components.css');
+const style = read('css/style.css');
+const css = [tokens, components, style].join('\n');
+const values = new Map([...tokens.matchAll(/(--[\w-]+):\s*([^;]+);/g)].map(([,name,value]) => [name,value.trim()]));
+
+test('design token declarations and stylesheet import order', () => {
+  for (const [,name] of css.matchAll(/var\((--[\w-]+)/g)) assert.ok(values.has(name), name);
+  assert.match(style, /@import url\("\.\/tokens\.css"\);\s*@import url\("\.\/components\.css"\);/);
+  assert.doesNotMatch(components + style, /#[\da-fA-F]{3,8}\b/);
+  assert.equal(values.get('--target-min'), '44px');
+  assert.equal(values.get('--control-height'), '48px');
+});
+
+function luminance(hex) {
+  const values = hex.slice(1).match(/.{2}/g).map(s => parseInt(s,16)/255);
+  const linear = values.map(v => v<=0.04045 ? v/12.92 : ((v+0.055)/1.055)**2.4);
+  return linear[0]*0.2126 + linear[1]*0.7152 + linear[2]*0.0722;
+}
+test('core semantic colors meet specified contrast targets', () => {
+  const pairs = [
+    ['text','surface',4.5], ['muted','bg',4.5], ['on-primary','primary',4.5],
+    ['success','success-bg',4.5], ['error','error-bg',4.5],
+    ['control-border','surface',3], ['disabled-text','disabled-bg',4.5],
+    ['primary','selected-bg',4.5], ['primary','subtle-bg',4.5]
+  ];
+  for (const [a,b,min] of pairs) {
+    const l = [a,b].map(n => luminance(values.get('--color-'+n))).sort((a,b)=>a-b);
+    const ratio = (l[1]+0.05)/(l[0]+0.05);
+    assert.ok(ratio>=min, a+' / '+b+': '+ratio.toFixed(2));
+  }
+});
