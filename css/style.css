@@ -23,3 +23,10 @@
 .feedback-correct{background:#d9f3e2;color:#155d30;text-align:center;border:1px solid #9ed5b1}
 .feedback-incorrect{background:#fce5e5;color:#9d2222;border:1px solid #e8adad}
 @media(max-width:700px){.training-card{padding:16px}.training-card h2{font-size:21px;margin-bottom:16px}.training-card .answer-options{gap:8px;margin-bottom:12px}.training-card .answer-options button{min-height:44px;padding:10px 6px}.training-card .answer-modes{margin-top:12px}}
+
+/* Subtle secondary controls; retain comfortable touch targets. */
+.training-settings{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 12px;margin:16px 0 0}
+.training-card .training-settings .answer-modes{margin:0;gap:2px}
+.training-card .training-settings .answer-modes button{padding:5px 8px;font-size:12px}
+.training-card .training-settings .answer-modes button[aria-pressed=true]{background:#edf1ee}
+@media(max-width:700px){.training-settings{margin-top:10px;gap:2px 8px}}
