@@ -1,25 +1,44 @@
 import {answerControls} from '../ui/answer-controls.js';
-import {button, card, element, modeGroup, pressed, segmented} from '../ui/components.js';
-import {samDirections, samGroups, shuffle} from '../training.js';
-
-const answerModes = [['choose', 'Выбрать'], ['write', 'Написать']];
-const orderModes = [['ordered', 'По порядку'], ['random', 'Случайно']];
+import {trainingSettings} from '../ui/training-settings.js?v=0.1.15';
+import {button, card, element} from '../ui/components.js';
+import {shuffle} from '../training.js?v=0.1.15';
 
 export function renderTraining(root, session, {
-  onReturn, onPreference, onRecord, onQuizCompleted
+  title, onReturn, onPreference, onRecord, onQuizCompleted
 }) {
+  root.replaceChildren();
+  const header = element(root, 'div', '', 'training-header');
+  const heading = element(header, 'div', '', 'training-heading');
+  element(heading, 'h1', title);
+  const counter = element(heading, 'p', '', 'muted training-counter');
+  if (session.repeat) button(header, 'Завершить', () => renderResult(true), {
+    variant: 'quiet', className: 'training-exit'
+  });
+
+  // Keep the header, card and every settings button mounted across questions.
+  const panel = card(root, 'training-card');
+  const prompt = element(panel, 'h2');
+  const answerRegion = element(panel, 'div');
+  const settings = trainingSettings(panel, session, change);
+
+  let generation = 0;
+  let controls = null;
+
   function returnButton() {
     button(root, 'Вернуться', onReturn, {full: true});
   }
 
   function renderResult(exited = false) {
+    generation++;
     root.replaceChildren();
     const {score, completed, total} = session.progress;
     if (exited) {
       element(root, 'h1', 'Тренировка завершена');
+      element(root, 'p', title, 'muted');
       element(root, 'p', 'Верных ответов: ' + score + ' из ' + completed);
     } else {
       element(root, 'h1', 'Результат: ' + score + ' / ' + total);
+      element(root, 'p', title, 'muted');
       if (session.quiz) {
         onQuizCompleted(score, total);
         for (const result of session.results) {
@@ -31,20 +50,27 @@ export function renderTraining(root, session, {
   }
 
   function change(name, value) {
-    if (!session.changeSetting(name, value)) return false;
+    if (!root.contains(panel) || !session.changeSetting(name, value)) return;
     onPreference(name, value);
-    return true;
+    if (name === 'answerMode') controls?.draw(value);
+    else if (name !== 'practiceOrder') next();
+  }
+
+  function isCurrent(version) {
+    return root.contains(panel) && generation === version;
   }
 
   function next() {
+    const version = ++generation;
     if (session.finished) {
       renderResult();
       return;
     }
-    root.replaceChildren();
 
     const question = session.nextQuestion();
     if (!question) {
+      root.replaceChildren();
+      element(root, 'p', title, 'muted');
       element(root, 'p', 'В выбранном наборе пока нет заданий.');
       returnButton();
       return;
@@ -52,93 +78,41 @@ export function renderTraining(root, session, {
     const options = Array.isArray(question.options) ? shuffle([...new Set(question.options)]) : [];
     const {index, total, completed} = session.progress;
     const number = session.repeat ? completed + 1 : (index + 1) + ' / ' + total;
+    counter.textContent = (session.quiz ? 'Квиз' : 'Тренировка') + ' · ' + number;
 
-    const header = element(root, 'div', '', 'training-header');
-    element(header, 'h1', (session.quiz ? 'Квиз' : 'Тренировка') + ' · ' + number);
-    if (session.repeat) button(header, 'Завершить', () => renderResult(true), {
-      variant: 'quiet', className: 'training-exit'
+    // As in the approved sketch, the pronoun drill displays only the word.
+    prompt.textContent = session.pronounTraining
+      ? question.prompt.replace(/^Переведи(?: на русский)?:\s*/, '').replace(/^./u, letter => letter.toUpperCase())
+      : question.prompt;
+    answerRegion.replaceChildren();
+    controls = answerControls(answerRegion, {
+      question, options, onSubmit: answer => check(answer, version)
     });
-    const panel = card(root, 'training-card');
-    element(panel, 'h2', question.prompt);
+    settings.sync(options.length > 0);
+    settings.setLocked(false);
+    controls.draw(session.settings.answerMode);
+  }
 
-    const controls = answerControls(panel, {question, options, onSubmit: check});
-    const settings = element(panel, 'div', '', 'training-settings');
-    const initial = session.settings;
-    const mode = segmented(settings, {
-      label: 'Способ ответа',
-      items: answerModes,
-      value: initial.answerMode,
-      onChange: value => {
-        if (change('answerMode', value)) controls.draw(value);
-      }
-    });
-    mode.element.hidden = !options.length;
+  function check(answer, version) {
+    // Switching direction or leaving the page invalidates all old callbacks.
+    if (!isCurrent(version)) return;
+    const result = session.submit(answer);
+    if (!result) return;
 
-    if (session.repeat) {
-      segmented(settings, {
-        label: 'Порядок заданий',
-        items: orderModes,
-        value: initial.practiceOrder,
-        className: 'order-modes',
-        onChange: value => change('practiceOrder', value)
-      });
+    onRecord(result.question, result.ok);
+    if (session.quiz) {
+      next();
+      return;
     }
 
-    if (session.samTraining) {
-      segmented(settings, {
-        label: 'Тип заданий',
-        items: samGroups,
-        value: initial.samPracticeGroup,
-        className: 'reverse-modes',
-        onChange: value => {
-          if (change('samPracticeGroup', value)) next();
-        }
-      });
-      if (initial.samPracticeGroup === 'translation' || initial.samPracticeGroup === 'all') {
-        segmented(settings, {
-          label: 'Направление перевода',
-          items: samDirections,
-          value: initial.samTranslationDirection,
-          className: 'reverse-modes',
-          onChange: value => {
-            if (change('samTranslationDirection', value)) next();
-          }
-        });
-      }
-    }
+    for (const control of answerRegion.querySelectorAll('button,input')) control.disabled = true;
+    settings.setLocked(true);
 
-    if (session.canReverse) {
-      const group = modeGroup(settings, 'Обратный перевод', 'reverse-modes');
-      const label = () => 'Обратный перевод: ' + (session.settings.reverseTranslation ? 'вкл.' : 'выкл.');
-      const toggle = button(group, label(), () => {
-        const enabled = !session.settings.reverseTranslation;
-        if (!change('reverseTranslation', enabled)) return;
-        next();
-      }, {variant: 'quiet'});
-      pressed(toggle, initial.reverseTranslation);
-    }
-
-    function check(answer) {
-      // Ignore handlers from a removed question (e.g. after changing a filter).
-      if (!root.contains(panel)) return;
-      const result = session.submit(answer);
-      if (!result) return;
-
-      onRecord(result.question, result.ok);
-      if (session.quiz) {
-        next();
-        return;
-      }
-      for (const control of panel.querySelectorAll('button,input')) control.disabled = true;
-
-      const advance = () => {
-        if (root.contains(panel)) next();
-      };
-      controls.showResult(result.ok, advance);
-      if (result.ok) setTimeout(advance, 1000);
-    }
-
-    controls.draw(initial.answerMode);
+    const advance = () => {
+      if (isCurrent(version)) next();
+    };
+    controls.showResult(result.ok, advance);
+    if (result.ok) setTimeout(advance, 1000);
   }
 
   next();

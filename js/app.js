@@ -1,10 +1,10 @@
 import {loadCourse} from './data.js';
 import {renderPage, routes} from './screens/content.js';
 import {renderNavigation, renderReleaseFooter} from './ui/app-shell.js';
-import {renderTraining} from './screens/training.js';
+import {renderTraining} from './screens/training.js?v=0.1.15';
 import {record, recordQuiz, setPreference, state, toggleKnown} from './storage.js';
-import {createTrainingSession} from './training-session.js';
-import {trainingQuestions} from './training.js';
+import {createTrainingSession} from './training-session.js?v=0.1.15';
+import {trainingQuestions} from './training.js?v=0.1.15';
 
 const app = document.querySelector('#app');
 const nav = document.querySelector('#nav');
@@ -19,6 +19,7 @@ async function init() {
     function start(config) {
       const session = createTrainingSession({...config, currentQuestions, preferences: state});
       renderTraining(app, session, {
+        title: topics.find(topic => topic.id === config.topicId)?.title || 'Работа над ошибками',
         onReturn: render,
         onRecord: record,
         onPreference: setPreference,
@@ -30,20 +31,21 @@ async function init() {
       return location.hash.slice(1) || 'home';
     }
 
-    // Clicking the current hash does not emit hashchange. Render it directly
-    // so the active training can always be left via its originating section.
+    let renderedRoute = null;
+
+    // Handle every ordinary navigation click synchronously, including clicks on
+    // the current section. Hash changes from back/forward still work normally.
     function navigate(route, event) {
       if (event.defaultPrevented || (event.button !== undefined && event.button !== 0) ||
           event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-      if (route === currentRoute()) {
-        event.preventDefault();
-        render();
-      }
-      // Other links use normal hash navigation and its browser history.
+      event.preventDefault();
+      if (location.hash !== '#' + route) location.hash = '#' + route;
+      render();
     }
 
     function render() {
       const route = currentRoute();
+      renderedRoute = route;
       app.replaceChildren();
       renderNavigation(nav, routes, route, navigate);
       renderPage(app, route, {
@@ -55,7 +57,9 @@ async function init() {
     renderReleaseFooter(footer, catalog.release);
     brand.onclick = event => navigate('home', event);
     render();
-    window.addEventListener('hashchange', render);
+    window.addEventListener('hashchange', () => {
+      if (currentRoute() !== renderedRoute) render();
+    });
   } catch (error) {
     app.textContent = 'Не удалось загрузить материалы: ' + error.message;
   }

@@ -90,7 +90,7 @@ export function practiceOrder(questions) {
 }
 
 export const samGroups = [
-  ['forms', 'Формы'], ['context', 'В предложениях'], ['translation', 'Перевод'], ['all', 'Все']
+  ['forms', 'Без контекста'], ['context', 'С контекстом'], ['translation', 'Перевод'], ['all', 'Все']
 ];
 export const samDirections = [
   ['ru-bg', 'RU → BG'], ['bg-ru', 'BG → RU'], ['both', 'Оба']

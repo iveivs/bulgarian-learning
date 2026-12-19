@@ -105,7 +105,9 @@ main {
   gap: var(--space-2);
   margin-block-end: var(--space-4);
 }
+.training-heading { flex: 1 1 0; min-width: 0; }
 .training-header h1 { margin: 0; font-size: var(--font-size-training-title); }
+.training-counter { margin: var(--space-1) 0 0; font-size: var(--font-size-sm); }
 .training-exit {
   flex-shrink: 0;
   min-height: var(--target-min);
@@ -147,6 +149,8 @@ main {
   font-size: var(--font-size-xs);
 }
 .training-settings .reverse-modes { flex-basis: 100%; }
+/* Repeated taps should activate controls, not trigger double-tap zoom. Pinch zoom remains available. */
+.training-settings .reverse-modes button { touch-action: manipulation; }
 @media (min-width: 48rem) {
   .training-card h2 { margin-block-end: var(--space-5); }
   .answer-options button { min-height: var(--control-height); }

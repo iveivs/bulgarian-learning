@@ -1,6 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {trainingQuestions} from '../js/training.js';
 
 // Minimal DOM test double: exercises the actual app event handlers without external dependencies.
 // It verifies behavior, not browser layout or keyboard/touch rendering.
@@ -60,7 +61,7 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   assert.equal(shell.querySelectorAll('footer').length,1);
   assert.equal(app.querySelector('footer'),null);
  };
- const go=hash=>{location.hash='#'+hash;routeChanged();checkFooter()};
+ const go=hash=>{if(location.hash==='#'+hash)activate(navLink(hash));else {location.hash='#'+hash;routeChanged()}checkFooter()};
  // Native hash navigation emits no hashchange when clicking the current href.
  const activate=(link,modifiers={})=>{
   let prevented=false;
@@ -73,7 +74,7 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
  };
  const navLink=id=>nav.querySelectorAll('a').find(link=>link.href==='#'+id);
  const prompt=()=>app.querySelector('.training-card h2').textContent;
- const group=label=>app.querySelectorAll('div').find(el=>el.getAttribute('aria-label')===label);
+ const group=label=>app.querySelectorAll('div').find(el=>!el.hidden&&el.getAttribute('aria-label')===label);
  const active=(name,label)=>assert.equal(button(label,group(name)).getAttribute('aria-pressed'),'true');
  const choose=text=>{click(text,app.querySelector('.answer-options'));click('Проверить')};
  const write=text=>{const input=app.querySelector('input');input.value=text;input.oninput();app.querySelector('form').onsubmit({preventDefault(){}})};
@@ -117,9 +118,11 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   go('home');
   click('Тренироваться');
   assert.equal(prompt(),'аз ___');
-  active('Тип заданий','Формы');
+  assert.equal(app.querySelector('.training-header h1').textContent,sam.title);
+  assert.match(app.querySelector('.training-counter').textContent,/Тренировка · 1/);
+  active('Тип заданий','Без контекста');
   assert.match(group('Тип заданий').className,/segmented/);
-  assert.match(button('Формы').className,/button--quiet/);
+  assert.match(button('Без контекста').className,/button--quiet/);
   assert.match(button('Проверить').className,/button--full/);
   assert.equal(button('Проверить').type,'button');
   assert.equal(group('Направление перевода'),undefined);
@@ -129,13 +132,13 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   advance();
   assert.equal(prompt(),'ти ___');
   assert.equal(state().answers,4);assert.equal(state().correct,3);assert.ok(!state().mistakes['sam-0']);
-  click('В предложениях');assert.equal(prompt(),'Аз ___ учи́тел.');
+  click('С контекстом');assert.equal(prompt(),'Аз ___ учи́тел.');
   choose('са');assert.match(feedback(),/Неверно.*Правильный ответ: съм/);
   assert.match(app.querySelector('.answer-feedback').className,/feedback--error/);
   assert.match(button('Далее').className,/button--full/);
-  assert.equal(button('Формы').disabled,true);
+  assert.equal(button('Без контекста').disabled,false);
   click('Далее');assert.equal(prompt(),'Ти ___ музика́нт.');assert.ok(state().mistakes['affirm-0']);
-  click('Формы');assert.equal(prompt(),'той ___');
+  click('Без контекста');assert.equal(prompt(),'той ___');
   click('Перевод');assert.equal(prompt(),'Переведи: Я музыкант.');active('Направление перевода','RU → BG');
   click('BG → RU');assert.equal(prompt(),'Переведи на русский: Аз съм музика́нт');
   choose('Ты студент.');assert.match(feedback(),/Неверно/);click('Далее');
@@ -157,17 +160,54 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   write('Я музыкант');advance();assert.match(app.textContent,/Результат: 2 \/ 2/);assert.deepEqual(state().mistakes,{});
   go('practice');
   app.querySelectorAll('button').filter(b=>b.textContent==='Начать')[1].onclick();
-  assert.equal(prompt(),pronouns.questions[0].prompt);assert.equal(group('Тип заданий'),undefined);
+  const pronounBank=trainingQuestions(pronouns).filter(q=>q.id.startsWith('pron-translate-'));
+  const word=q=>q.prompt.replace(/^Переведи(?: на русский)?: /,'').replace(/^./u,c=>c.toUpperCase());
+  const currentWordQuestion=reverse=>pronounBank.find(q=>q.id.endsWith('-reverse')===reverse&&word(q)===prompt());
+  assert.equal(prompt(),word(pronounBank[0]));
+  assert.equal(app.querySelector('.training-header h1').textContent,pronouns.title);
+  assert.equal(group('Тип заданий'),undefined);
+  click('Выбрать');
   const beforeDirection=state().answers;
-  click('Обратный перевод: выкл.');assert.ok(button('Обратный перевод: вкл.'));
-  assert.match(prompt(),/^Переведи на русский: /);
-  assert.equal(state().reverseTranslation,true);
-  checkFooter();
-  click('Обратный перевод: вкл.');assert.ok(button('Обратный перевод: выкл.'));
-  assert.doesNotMatch(prompt(),/^Переведи на русский: /);
-  assert.equal(state().reverseTranslation,false);
-  assert.equal(state().answers,beforeDirection);
-  // Same-hash click must also exit a training started in the practice section.
+  const toggle=button('Обратный перевод: выкл.');
+  for(let i=0;i<10;i++){
+   const reversed=i%2===0;
+   assert.equal(toggle.disabled,false);
+   toggle.onclick();
+   assert.equal(state().reverseTranslation,reversed);
+   assert.equal(toggle.getAttribute('aria-pressed'),String(reversed));
+   assert.equal(button('Обратный перевод: '+(reversed?'вкл.':'выкл.')),toggle);
+   const question=currentWordQuestion(reversed);
+   assert.ok(question,'wrong language: '+prompt());
+   assert.equal(app.querySelectorAll('.answer-options button').length,8);
+   assert.ok(button(question.answers[0],app.querySelector('.answer-options')));
+   assert.equal(state().answers,beforeDirection);
+  }
+  // Reverse remains available during feedback; an old timer cannot advance a new card.
+  choose(currentWordQuestion(false).answers[0]);
+  assert.match(feedback(),/Верно/);
+  assert.equal(toggle.disabled,false);
+  toggle.onclick();
+  assert.ok(currentWordQuestion(true));
+  const afterSwitch=prompt();
+  advance();assert.equal(prompt(),afterSwitch);
+  assert.equal(app.querySelector('.answer-feedback'),null);
+  const wrong=currentWordQuestion(true).options.find(option=>option!==currentWordQuestion(true).answers[0]);
+  choose(wrong);assert.match(feedback(),/Неверно/);
+  assert.equal(toggle.disabled,false);
+  const oldNext=button('Далее');
+  toggle.onclick();assert.ok(currentWordQuestion(false));
+  const newPrompt=prompt();
+  oldNext.onclick();assert.equal(prompt(),newPrompt);
+  assert.equal(app.querySelector('.answer-feedback'),null);
+  assert.equal(state().answers,beforeDirection+2);
+  // Home is synchronous from a different hash, even before hashchange fires.
+  assert.equal(activate(navLink('home')),true);assert.ok(button('Тренироваться'));
+  assert.equal(location.hash,'#home');
+  click('Тренироваться');
+  routeChanged();assert.ok(app.querySelector('.training-card'));
+  assert.equal(activate(navLink('home')),true);assert.ok(button('Тренироваться'));
+  go('practice');
+  app.querySelectorAll('button').filter(b=>b.textContent==='Начать')[1].onclick();
   assert.equal(activate(navLink('practice')),true);assert.ok(button('Начать'));
   go('quiz');click('20 вопросов');
   assert.equal(group('Тип заданий'),undefined);assert.equal(group('Направление перевода'),undefined);click('Выбрать');
@@ -181,6 +221,23 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   choose('Я музыкант.');assert.match(feedback(),/Верно/);
   assert.equal(activate(navLink('home')),true);assert.ok(button('Тренироваться'));
   advance();assert.ok(button('Тренироваться'));assert.equal(app.querySelector('.training-card'),null);
+  // The existing two conjugation banks are now explicitly named and can
+  // be switched immediately, even while feedback is still visible.
+  click('Тренироваться');
+  click('Без контекста'); assert.equal(prompt(),'аз ___');
+  choose('съм');assert.match(feedback(),/Верно/);
+  click('С контекстом');assert.equal(prompt(),'Аз ___ учи́тел.');
+  advance();assert.equal(prompt(),'Аз ___ учи́тел.');
+  for(let i=0;i<5;i++){
+   click('Без контекста');assert.match(prompt(),/^\S+ ___$/);
+   click('С контекстом');assert.match(prompt(),/___ .+\.$/);
+  }
+  click('Перевод');
+  for(let i=0;i<5;i++){
+   click('RU → BG');assert.match(prompt(),/^Переведи: /);
+   click('BG → RU');assert.match(prompt(),/^Переведи на русский: /);
+  }
+  assert.equal(activate(brand),true);assert.ok(button('Тренироваться'));
   checkFooter();
  }finally{globalThis.setTimeout=realSetTimeout}
 });

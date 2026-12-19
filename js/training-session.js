@@ -2,7 +2,7 @@ import {matchesAnswer} from './answers.js';
 import {
   isReverseTranslation, practiceOrder, pronounPracticeQuestions, samDirectionSetting, samGroupSetting,
   samPracticeQuestions
-} from './training.js';
+} from './training.js?v=0.1.15';
 
 // Pure training state: no DOM, no localStorage and no timers.
 export function createTrainingSession({
@@ -112,7 +112,7 @@ export function createTrainingSession({
   }
 
   return {
-    quiz, repeat, samTraining, canReverse,
+    quiz, repeat, pronounTraining, samTraining, canReverse,
     get settings() { return {...settings}; },
     get finished() { return isFinished(); },
     get progress() { return {score, completed, index, total: bank.length}; },
