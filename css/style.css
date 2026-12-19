@@ -152,3 +152,12 @@ main {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Home release metadata uses the shared design tokens. */
+.release-footer {
+  margin-block-start: var(--space-8);
+  padding-block-start: var(--space-4);
+  border-block-start: var(--border-width) solid var(--color-border);
+  font-size: var(--font-size-sm);
+  text-align: center;
+}

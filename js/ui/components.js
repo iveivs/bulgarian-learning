@@ -1,0 +1,76 @@
+// Native DOM components implementing the shared DESIGN_SYSTEM.md contract.
+export function element(parent, tag, text = '', className = '') {
+  const node = document.createElement(tag);
+  node.textContent = text;
+  if (className) node.className = className;
+  if (parent) parent.append(node);
+  return node;
+}
+
+export function button(parent, text, onClick, {
+  variant = 'primary', full = false, className = '', type = 'button'
+} = {}) {
+  const classes = ['button', 'button--' + variant, full && 'button--full', className];
+  const node = element(parent, 'button', text, classes.filter(Boolean).join(' '));
+  node.type = type;
+  if (onClick) node.onclick = onClick;
+  return node;
+}
+
+export function card(parent, className = '') {
+  return element(parent, 'section', '', ['card', className].filter(Boolean).join(' '));
+}
+
+export function pressed(node, value) {
+  node.setAttribute('aria-pressed', String(Boolean(value)));
+}
+
+export function modeGroup(parent, label, className = '') {
+  const group = element(parent, 'div', '', ['segmented', 'answer-modes', className].filter(Boolean).join(' '));
+  group.setAttribute('role', 'group');
+  group.setAttribute('aria-label', label);
+  return group;
+}
+
+// A reusable group of actual buttons. The current value is represented by aria-pressed.
+export function segmented(parent, {label, items, value, onChange, className = ''}) {
+  const group = modeGroup(parent, label, className);
+  const buttons = new Map();
+  let selected = value;
+
+  function setValue(next) {
+    selected = next;
+    for (const [id, control] of buttons) pressed(control, id === selected);
+  }
+
+  for (const [id, title] of items) {
+    const control = button(group, title, () => {
+      if (id === selected) return;
+      setValue(id);
+      onChange(id);
+    }, {variant: 'quiet'});
+    buttons.set(id, control);
+  }
+  setValue(value);
+  return {element: group, setValue};
+}
+
+export function feedback(parent, {ok, correctAnswer}) {
+  const stateClasses = ok ? 'feedback--success feedback-correct' : 'feedback--error feedback-incorrect';
+  const notice = element(parent, 'div', '', 'feedback answer-feedback ' + stateClasses);
+  notice.setAttribute('role', 'status');
+  element(notice, 'strong', ok ? '✓ Верно!' : '✕ Неверно');
+  if (!ok) element(notice, 'span', 'Правильный ответ: ' + correctAnswer);
+  return notice;
+}
+
+export function dataTable(parent, rows) {
+  const scroll = element(parent, 'div', '', 'table-scroll');
+  const table = element(scroll, 'table');
+  const body = element(table, 'tbody');
+  for (const row of rows) {
+    const tr = element(body, 'tr');
+    for (const cell of row) element(tr, 'td', cell);
+  }
+  return table;
+}

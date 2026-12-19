@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
 const tokens = read('css/tokens.css');
@@ -34,4 +34,18 @@ test('core semantic colors meet specified contrast targets', () => {
     const ratio = (l[1]+0.05)/(l[0]+0.05);
     assert.ok(ratio>=min, a+' / '+b+': '+ratio.toFixed(2));
   }
+});
+
+test('JavaScript uses shared DOM components rather than inline visual styles', () => {
+  const root = new URL('../js/', import.meta.url);
+  const scripts = readdirSync(root, {recursive: true}).filter(path => path.endsWith('.js'));
+  for (const path of scripts) {
+    const source = read('js/' + path);
+    assert.doesNotMatch(source, /\.style\b|setAttribute\(\s*['"]style['"]/,
+      path + ': inline style');
+    if (path !== 'ui/components.js') {
+      assert.doesNotMatch(source, /document\.createElement\(/, path + ': bypasses shared DOM factory');
+    }
+  }
+  assert.match(style, /\.release-footer\s*\{/);
 });

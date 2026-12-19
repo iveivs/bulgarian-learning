@@ -1,75 +1,111 @@
 // Only explicitly approved topics gain reverse translation in practice.
- // Original grammar questions and all existing question IDs stay unchanged.
-export function trainingQuestions(topic){
- if(!['pronouns','sam'].includes(topic.id))return [...topic.questions];
- const translations=topic.questions.filter(q=>q.prompt.startsWith('Переведи: ')&&q.answers?.length);
- const russian=q=>q.prompt.slice('Переведи: '.length).trim();
- const options=[...new Set(translations.map(russian))];
- const accents=new Map();
- const unaccent=w=>w.normalize('NFD').replace(/\u0301/g,'').normalize('NFC').toLowerCase();
- for(const q of topic.questions)for(const word of q.prompt.match(/[\p{L}\u0301]+/gu)||[]){
-  if(word.includes('\u0301'))accents.set(unaccent(word),word.toLowerCase());
- }
- const withKnownStress=s=>s.replace(/[\p{L}\u0301]+/gu,word=>{
-  const marked=accents.get(unaccent(word));
-  if(!marked||word.includes('\u0301'))return word;
-  return word[0]===word[0].toUpperCase()?marked[0].toUpperCase()+marked.slice(1):marked;
- });
- return [...topic.questions,...translations.map(q=>({
-  id:q.id+'-reverse',
-  prompt:'Переведи на русский: '+withKnownStress(q.answers[0]),
-  answers:[russian(q)],
-  options,
-  answerLang:'ru'
- }))];
+// Original grammar questions and all existing question IDs stay unchanged.
+export function trainingQuestions(topic) {
+  if (!['pronouns', 'sam'].includes(topic.id)) return [...topic.questions];
+
+  const translations = topic.questions.filter(q => q.prompt.startsWith('Переведи: ') && q.answers?.length);
+  const russian = q => q.prompt.slice('Переведи: '.length).trim();
+  const options = [...new Set(translations.map(russian))];
+  const accents = new Map();
+  const unaccent = word => word.normalize('NFD').replace(/\u0301/g, '').normalize('NFC').toLowerCase();
+
+  for (const q of topic.questions) {
+    for (const word of q.prompt.match(/[\p{L}\u0301]+/gu) || []) {
+      if (word.includes('\u0301')) accents.set(unaccent(word), word.toLowerCase());
+    }
+  }
+
+  const withKnownStress = text => text.replace(/[\p{L}\u0301]+/gu, word => {
+    const marked = accents.get(unaccent(word));
+    if (!marked || word.includes('\u0301')) return word;
+    return word[0] === word[0].toUpperCase() ? marked[0].toUpperCase() + marked.slice(1) : marked;
+  });
+
+  return [...topic.questions, ...translations.map(q => ({
+    id: q.id + '-reverse',
+    prompt: 'Переведи на русский: ' + withKnownStress(q.answers[0]),
+    answers: [russian(q)],
+    options,
+    answerLang: 'ru'
+  }))];
+}
+
+export function isReverseTranslation(question) {
+  return question.answerLang === 'ru' && question.id.endsWith('-reverse');
+}
+
+export function shuffle(items) {
+  for (let j = items.length - 1; j > 0; j--) {
+    const k = Math.floor(Math.random() * (j + 1));
+    [items[j], items[k]] = [items[k], items[j]];
+  }
+  return items;
 }
 
 // One shuffled pass through unresolved questions; mistakes stay in the round.
-export function shuffle(items){for(let j=items.length-1;j>0;j--){const k=Math.floor(Math.random()*(j+1));[items[j],items[k]]=[items[k],items[j]]}return items}
-export function practiceOrder(questions){
- let remaining=new Set(questions),queue=[],last=null,previousMode=null,previousCount=null;
- return {
-  next(mode,active=questions){
-   if(!active.length)return null;
-   const allowed=new Set(active);
-   if(mode==='ordered'){
-    let index=questions.indexOf(last);
-    do{index=(index+1)%questions.length}while(!allowed.has(questions[index]));
-    last=questions[index];previousMode=mode;previousCount=active.length;return last;
-   }
-   if(!active.some(q=>remaining.has(q))){remaining=new Set(questions);queue=[]}
-   if(previousMode!==mode||previousCount!==active.length)queue=[];
-   queue=queue.filter(q=>allowed.has(q)&&remaining.has(q));
-   if(!queue.length)queue=shuffle(active.filter(q=>remaining.has(q)));
-   if(queue[0]===last&&queue.length>1)[queue[0],queue[1]]=[queue[1],queue[0]];
-   last=queue.shift();previousMode=mode;previousCount=active.length;return last;
-  },
-  answer(q,ok){if(ok)remaining.delete(q)}
- };
+export function practiceOrder(questions) {
+  let remaining = new Set(questions);
+  let queue = [];
+  let last = null;
+  let previousMode = null;
+  let previousCount = null;
+
+  return {
+    next(mode, active = questions) {
+      if (!active.length) return null;
+      const allowed = new Set(active);
+
+      if (mode === 'ordered') {
+        let index = questions.indexOf(last);
+        do {
+          index = (index + 1) % questions.length;
+        } while (!allowed.has(questions[index]));
+        last = questions[index];
+      } else {
+        if (!active.some(q => remaining.has(q))) {
+          remaining = new Set(questions);
+          queue = [];
+        }
+        if (previousMode !== mode || previousCount !== active.length) queue = [];
+        queue = queue.filter(q => allowed.has(q) && remaining.has(q));
+        if (!queue.length) queue = shuffle(active.filter(q => remaining.has(q)));
+        if (queue[0] === last && queue.length > 1) [queue[0], queue[1]] = [queue[1], queue[0]];
+        last = queue.shift();
+      }
+
+      previousMode = mode;
+      previousCount = active.length;
+      return last;
+    },
+    answer(question, ok) {
+      if (ok) remaining.delete(question);
+    }
+  };
 }
 
-// The current sam bank already distinguishes form drills, context and translations.
-// Reverse variants are derived from approved translation pairs, never from gap drills.
 export const samGroups = [
- ['forms','Формы'], ['context','В предложениях'], ['translation','Перевод'], ['all','Все']
+  ['forms', 'Формы'], ['context', 'В предложениях'], ['translation', 'Перевод'], ['all', 'Все']
 ];
 export const samDirections = [
- ['ru-bg','RU → BG'], ['bg-ru','BG → RU'], ['both','Оба']
+  ['ru-bg', 'RU → BG'], ['bg-ru', 'BG → RU'], ['both', 'Оба']
 ];
-export function samGroupSetting(value){
- return samGroups.some(([id])=>id===value)?value:'forms';
+
+export function samGroupSetting(value) {
+  return samGroups.some(([id]) => id === value) ? value : 'forms';
 }
-export function samDirectionSetting(value){
- return samDirections.some(([id])=>id===value)?value:'ru-bg';
+
+export function samDirectionSetting(value) {
+  return samDirections.some(([id]) => id === value) ? value : 'ru-bg';
 }
-export function samPracticeQuestions(questions, group, direction){
- group=samGroupSetting(group);
- direction=samDirectionSetting(direction);
- return questions.filter(q=>{
-  if(q.id.startsWith('sam-'))return group==='forms'||group==='all';
-  if(q.id.startsWith('affirm-'))return group==='context'||group==='all';
-  if(!q.id.startsWith('tr-')||(group!=='translation'&&group!=='all'))return false;
-  const reverse=q.id.endsWith('-reverse')&&q.answerLang==='ru';
-  return direction==='both'||(direction==='bg-ru'?reverse:!reverse);
- });
+
+// Existing sam exercise types are mapped by their stable IDs. Do not rewrite their data.
+export function samPracticeQuestions(questions, group, direction) {
+  group = samGroupSetting(group);
+  direction = samDirectionSetting(direction);
+  return questions.filter(q => {
+    if (q.id.startsWith('sam-')) return group === 'forms' || group === 'all';
+    if (q.id.startsWith('affirm-')) return group === 'context' || group === 'all';
+    if (!q.id.startsWith('tr-') || (group !== 'translation' && group !== 'all')) return false;
+    return direction === 'both' || (direction === 'bg-ru' ? isReverseTranslation(q) : !isReverseTranslation(q));
+  });
 }
