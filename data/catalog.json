@@ -3,5 +3,9 @@
     "./data/topics/sam.json"
   ],
   "sessions": [],
-  "homework": []
+  "homework": [],
+  "release": {
+    "version": "0.1.3",
+    "updatedAt": "2026-12-19T12:15:52.907Z"
+  }
 }
