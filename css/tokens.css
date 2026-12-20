@@ -12,6 +12,7 @@
   --color-primary: #246548;
   --color-primary-hover: #194f36;
   --color-on-primary: #ffffff;
+  --color-on-danger: #ffffff;
   --color-selected-bg: #e5f0e9;
   --color-subtle-bg: #edf1ee;
   --color-focus: #246548;
@@ -76,4 +77,30 @@
     --card-padding: var(--space-6);
     --option-gap: var(--space-3);
   }
+}
+
+/* Dark theme — identical semantic token names, no component overrides. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: #111713;
+  --color-surface: #1c2520;
+  --color-text: #eef4ef;
+  --color-muted: #a8b8ad;
+  --color-border: #344339;
+  --color-control-border: #758c7e;
+  --color-primary: #8bd5ad;
+  --color-primary-hover: #a2e3bf;
+  --color-on-primary: #112b1c;
+  --color-on-danger: #321314;
+  --color-selected-bg: #293e31;
+  --color-subtle-bg: #29362e;
+  --color-focus: #8bd5ad;
+  --color-disabled-bg: #2c3931;
+  --color-disabled-text: #a8b8ad;
+  --color-success: #a3e6ba;
+  --color-success-bg: #173b28;
+  --color-success-border: #5fc889;
+  --color-error: #ffb5b5;
+  --color-error-bg: #432729;
+  --color-error-border: #ef8989;
 }

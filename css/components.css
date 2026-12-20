@@ -34,7 +34,7 @@ button, .action, .button {
 }
 .button--danger {
   background: var(--color-error);
-  color: var(--color-on-primary);
+  color: var(--color-on-danger);
 }
 .button--full { display: flex; width: 100%; min-height: var(--control-height); }
 @media (hover: hover) {

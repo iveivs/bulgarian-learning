@@ -4,11 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Здравей!</title>
-  <link rel="stylesheet" href="./css/style.css?v=0.1.15">
+  <script src="./js/ui/theme.js?v=0.1.16"></script>
+  <link rel="stylesheet" href="./css/style.css?v=0.1.16">
 </head>
 <body>
   <aside>
-    <a class="brand" href="#home">Здравей! <small>A1–A2</small></a>
+    <div class="app-brand-row">
+      <a class="brand" href="#home">Здравей! <small>A1–A2</small></a>
+      <select id="theme-control" class="theme-control" aria-label="Тема оформления">
+        <option value="system">Как в системе</option>
+        <option value="light">Светлая</option>
+        <option value="dark">Тёмная</option>
+      </select>
+    </div>
     <nav id="nav"></nav>
   </aside>
   <main class="app-shell">

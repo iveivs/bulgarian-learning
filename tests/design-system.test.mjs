@@ -7,11 +7,13 @@ const tokens = read('css/tokens.css');
 const components = read('css/components.css');
 const style = read('css/style.css');
 const css = [tokens, components, style].join('\n');
-const values = new Map([...tokens.matchAll(/(--[\w-]+):\s*([^;]+);/g)].map(([,name,value]) => [name,value.trim()]));
+const lightTokens = tokens.split('/* Dark theme')[0];
+const darkTokens = tokens.split('/* Dark theme')[1];
+const values = new Map([...lightTokens.matchAll(/(--[\w-]+):\s*([^;]+);/g)].map(([,name,value]) => [name,value.trim()]));
 
 test('design token declarations and stylesheet import order', () => {
   for (const [,name] of css.matchAll(/var\((--[\w-]+)/g)) assert.ok(values.has(name), name);
-  assert.match(style, /@import url\("\.\/tokens\.css"\);\s*@import url\("\.\/components\.css"\);/);
+  assert.match(style, /@import url\("\.\/tokens\.css(?:\?v=[\d.]+)?"\);\s*@import url\("\.\/components\.css(?:\?v=[\d.]+)?"\);/);
   assert.doesNotMatch(components + style, /#[\da-fA-F]{3,8}\b/);
   assert.equal(values.get('--target-min'), '44px');
   assert.equal(values.get('--control-height'), '48px');
@@ -29,10 +31,15 @@ test('core semantic colors meet specified contrast targets', () => {
     ['control-border','surface',3], ['disabled-text','disabled-bg',4.5],
     ['primary','selected-bg',4.5], ['primary','subtle-bg',4.5]
   ];
-  for (const [a,b,min] of pairs) {
-    const l = [a,b].map(n => luminance(values.get('--color-'+n))).sort((a,b)=>a-b);
-    const ratio = (l[1]+0.05)/(l[0]+0.05);
-    assert.ok(ratio>=min, a+' / '+b+': '+ratio.toFixed(2));
+  pairs.push(['on-danger','error',4.5], ['primary','surface',4.5], ['muted','surface',4.5]);
+  const dark = new Map([...darkTokens.matchAll(/(--color-[\w-]+):\s*([^;]+);/g)].map(([,name,value])=>[name,value.trim()]));
+  for (const key of values.keys()) if (key.startsWith('--color-')) assert.ok(dark.has(key), key + ': missing dark token');
+  for (const [name,palette] of [['light',values],['dark',dark]]) {
+    for (const [a,b,min] of pairs) {
+      const l = [a,b].map(n => luminance(palette.get('--color-'+n))).sort((a,b)=>a-b);
+      const ratio = (l[1]+0.05)/(l[0]+0.05);
+      assert.ok(ratio>=min, name+' '+a+' / '+b+': '+ratio.toFixed(2));
+    }
   }
 });
 

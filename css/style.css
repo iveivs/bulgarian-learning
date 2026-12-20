@@ -1,6 +1,6 @@
 /* Entry point: load tokens first and shared UI next. */
-@import url("./tokens.css");
-@import url("./components.css");
+@import url("./tokens.css?v=0.1.16");
+@import url("./components.css?v=0.1.16");
 
 /* Document, mobile-first shell and typography */
 *, *::before, *::after { box-sizing: border-box; }
@@ -171,4 +171,25 @@ main {
   border-block-start: var(--border-width) solid var(--color-border);
   font-size: var(--font-size-sm);
   text-align: center;
+}
+
+/* Theme control sits outside the changing training screen. */
+.app-brand-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+.theme-control {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 100%;
+  min-height: var(--target-min);
+  padding: var(--space-2);
+  font-size: var(--font-size-base);
+}
+@media (min-width: 48rem) {
+  .app-brand-row { align-items: flex-start; }
+  .theme-control { width: 100%; }
 }
