@@ -1,7 +1,7 @@
 import {loadCourse} from './data.js?v=0.1.23';
-import {renderPage, routes} from './screens/content.js?v=0.1.23';
+import {renderPage, routes} from './screens/content.js?v=0.1.24';
 import {renderNavigation, renderReleaseFooter} from './ui/app-shell.js';
-import {renderTraining} from './screens/training.js?v=0.1.22';
+import {renderTraining} from './screens/training.js?v=0.1.24';
 import {record, recordQuiz, setPreference, state, toggleKnown} from './storage.js';
 import {createTrainingSession} from './training-session.js?v=0.1.22';
 import {allTopicQuestions} from './training.js?v=0.1.21';
@@ -20,6 +20,7 @@ async function init() {
       const session = createTrainingSession({...config, currentQuestions, preferences: state});
       renderTraining(app, session, {
         title: config.title || topics.find(topic => topic.id === config.topicId)?.title || 'Работа над ошибками',
+        reference,
         onReturn: render,
         onRecord: record,
         onPreference: setPreference,

@@ -1,3 +1,4 @@
+import {trainingReference} from './training-reference.js?v=0.1.24';
 import {sequenceControls} from '../ui/sequence-controls.js?v=0.1.21';
 import {answerControls} from '../ui/answer-controls.js?v=0.1.21';
 import {trainingSettings} from '../ui/training-settings.js?v=0.1.22';
@@ -5,7 +6,7 @@ import {button, card, element} from '../ui/components.js?v=0.1.20';
 import {sequenceAnswerText, shuffle} from '../training.js?v=0.1.21';
 
 export function renderTraining(root, session, {
-  title, onReturn, onPreference, onRecord, onQuizCompleted
+  title, onReturn, onPreference, onRecord, onQuizCompleted, reference
 }) {
   root.replaceChildren();
   const header = element(root, 'div', '', 'training-header');
@@ -26,6 +27,7 @@ export function renderTraining(root, session, {
   const reading = element(panel, 'div', '', 'reading-context');
   reading.hidden = true;
   const answerRegion = element(panel, 'div');
+  const cheatSheet = !session.quiz && reference ? trainingReference(panel, reference) : null;
   const settings = trainingSettings(panel, session, change);
 
   let generation = 0;
@@ -131,6 +133,7 @@ export function renderTraining(root, session, {
           ? question.prompt.replace(/^Переведи(?: на русский)?:\s*/, '').replace(/^./u, letter => letter.toUpperCase())
           : question.prompt;
     }
+    cheatSheet?.update(question);
     answerRegion.replaceChildren();
     const makeControls = sequence ? sequenceControls : answerControls;
     controls = makeControls(answerRegion, {question, options, onSubmit: answer => check(answer, version)});
