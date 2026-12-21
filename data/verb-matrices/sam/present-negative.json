@@ -1,0 +1,2037 @@
+{
+  "schemaVersion": 1,
+  "id": "vm-sam-present-negative-practice",
+  "matrixId": "verb-matrix-sam",
+  "cellId": "vm-sam-present-negative",
+  "tenseId": "present",
+  "speechAct": "negative",
+  "examples": [
+    {
+      "id": "vm-sam-present-negative-p1sg-e1",
+      "formId": "vm-sam-present-negative-p1sg",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p1sg",
+      "contextId": "rehearsal",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Музыкальная репетиция.",
+      "bg": "Аз не съм на репети́ция сега́.",
+      "ru": "Я сейчас не на репетиции.",
+      "questionIds": [
+        "vm-sam-present-negative-p1sg-e1-ru-bg",
+        "vm-sam-present-negative-p1sg-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p1sg-e2",
+      "formId": "vm-sam-present-negative-p1sg",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p1sg",
+      "contextId": "list",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Список участников.",
+      "bg": "Аз не съм в спи́съка сега́.",
+      "ru": "Я сейчас не в списке.",
+      "questionIds": [
+        "vm-sam-present-negative-p1sg-e2-ru-bg",
+        "vm-sam-present-negative-p1sg-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p1sg-e3",
+      "formId": "vm-sam-present-negative-p1sg",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p1sg",
+      "contextId": "group",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Состав учебной группы.",
+      "bg": "Аз не съм в гру́пата сега́.",
+      "ru": "Я сейчас не в группе.",
+      "questionIds": [
+        "vm-sam-present-negative-p1sg-e3-ru-bg",
+        "vm-sam-present-negative-p1sg-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2sg-e1",
+      "formId": "vm-sam-present-negative-p2sg",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2sg",
+      "contextId": "group",
+      "contextRu": "Один собеседник, обращение на «ты». Состав учебной группы.",
+      "bg": "Ти не си в гру́пата сега́.",
+      "ru": "Ты сейчас не в группе.",
+      "questionIds": [
+        "vm-sam-present-negative-p2sg-e1-ru-bg",
+        "vm-sam-present-negative-p2sg-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2sg-e2",
+      "formId": "vm-sam-present-negative-p2sg",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2sg",
+      "contextId": "team",
+      "contextRu": "Один собеседник, обращение на «ты». Состав команды.",
+      "bg": "Ти не си в отбо́ра сега́.",
+      "ru": "Ты сейчас не в команде.",
+      "questionIds": [
+        "vm-sam-present-negative-p2sg-e2-ru-bg",
+        "vm-sam-present-negative-p2sg-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2sg-e3",
+      "formId": "vm-sam-present-negative-p2sg",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2sg",
+      "contextId": "home",
+      "contextRu": "Один собеседник, обращение на «ты». Местонахождение дома.",
+      "bg": "Ти не си вкъ́щи сега́.",
+      "ru": "Ты сейчас не дома.",
+      "questionIds": [
+        "vm-sam-present-negative-p2sg-e3-ru-bg",
+        "vm-sam-present-negative-p2sg-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-m-e1",
+      "formId": "vm-sam-present-negative-p3sg-m",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-m",
+      "contextId": "home",
+      "contextRu": "Речь о мужчине. Местонахождение дома.",
+      "bg": "Той не е вкъ́щи сега́.",
+      "ru": "Он сейчас не дома.",
+      "questionIds": [
+        "vm-sam-present-negative-p3sg-m-e1-ru-bg",
+        "vm-sam-present-negative-p3sg-m-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-m-e2",
+      "formId": "vm-sam-present-negative-p3sg-m",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-m",
+      "contextId": "here",
+      "contextRu": "Речь о мужчине. Место, где находится говорящий.",
+      "bg": "Той не е тук сега́.",
+      "ru": "Он сейчас не здесь.",
+      "questionIds": [
+        "vm-sam-present-negative-p3sg-m-e2-ru-bg",
+        "vm-sam-present-negative-p3sg-m-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-m-e3",
+      "formId": "vm-sam-present-negative-p3sg-m",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-m",
+      "contextId": "there",
+      "contextRu": "Речь о мужчине. Речь об уже названном месте.",
+      "bg": "Той не е там сега́.",
+      "ru": "Он сейчас не там.",
+      "questionIds": [
+        "vm-sam-present-negative-p3sg-m-e3-ru-bg",
+        "vm-sam-present-negative-p3sg-m-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-f-e1",
+      "formId": "vm-sam-present-negative-p3sg-f",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-f",
+      "contextId": "there",
+      "contextRu": "Речь о женщине. Речь об уже названном месте.",
+      "bg": "Тя не е там сега́.",
+      "ru": "Она сейчас не там.",
+      "questionIds": [
+        "vm-sam-present-negative-p3sg-f-e1-ru-bg",
+        "vm-sam-present-negative-p3sg-f-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-f-e2",
+      "formId": "vm-sam-present-negative-p3sg-f",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-f",
+      "contextId": "sofia",
+      "contextRu": "Речь о женщине. Местонахождение в городе.",
+      "bg": "Тя не е в Со́фия сега́.",
+      "ru": "Она сейчас не в Софии.",
+      "questionIds": [
+        "vm-sam-present-negative-p3sg-f-e2-ru-bg",
+        "vm-sam-present-negative-p3sg-f-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-f-e3",
+      "formId": "vm-sam-present-negative-p3sg-f",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-f",
+      "contextId": "lesson",
+      "contextRu": "Речь о женщине. Занятие, расписание.",
+      "bg": "Тя не е на уро́к сега́.",
+      "ru": "Она сейчас не на уроке.",
+      "questionIds": [
+        "vm-sam-present-negative-p3sg-f-e3-ru-bg",
+        "vm-sam-present-negative-p3sg-f-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-n-e1",
+      "formId": "vm-sam-present-negative-p3sg-n",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-n",
+      "contextId": "folder",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.",
+      "bg": "То не е в па́пката сега́.",
+      "ru": "Оно сейчас не в папке.",
+      "questionIds": [
+        "vm-sam-present-negative-p3sg-n-e1-ru-bg",
+        "vm-sam-present-negative-p3sg-n-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-n-e2",
+      "formId": "vm-sam-present-negative-p3sg-n",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-n",
+      "contextId": "here",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Место, где находится говорящий.",
+      "bg": "То не е тук сега́.",
+      "ru": "Оно сейчас не здесь.",
+      "questionIds": [
+        "vm-sam-present-negative-p3sg-n-e2-ru-bg",
+        "vm-sam-present-negative-p3sg-n-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-n-e3",
+      "formId": "vm-sam-present-negative-p3sg-n",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-n",
+      "contextId": "there",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Речь об уже названном месте.",
+      "bg": "То не е там сега́.",
+      "ru": "Оно сейчас не там.",
+      "questionIds": [
+        "vm-sam-present-negative-p3sg-n-e3-ru-bg",
+        "vm-sam-present-negative-p3sg-n-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p1pl-e1",
+      "formId": "vm-sam-present-negative-p1pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p1pl",
+      "contextId": "list",
+      "contextRu": "Говорящий и другие люди. Список участников.",
+      "bg": "Ни́е не сме в спи́съка сега́.",
+      "ru": "Мы сейчас не в списке.",
+      "questionIds": [
+        "vm-sam-present-negative-p1pl-e1-ru-bg",
+        "vm-sam-present-negative-p1pl-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p1pl-e2",
+      "formId": "vm-sam-present-negative-p1pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p1pl",
+      "contextId": "group",
+      "contextRu": "Говорящий и другие люди. Состав учебной группы.",
+      "bg": "Ни́е не сме в гру́пата сега́.",
+      "ru": "Мы сейчас не в группе.",
+      "questionIds": [
+        "vm-sam-present-negative-p1pl-e2-ru-bg",
+        "vm-sam-present-negative-p1pl-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p1pl-e3",
+      "formId": "vm-sam-present-negative-p1pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p1pl",
+      "contextId": "team",
+      "contextRu": "Говорящий и другие люди. Состав команды.",
+      "bg": "Ни́е не сме в отбо́ра сега́.",
+      "ru": "Мы сейчас не в команде.",
+      "questionIds": [
+        "vm-sam-present-negative-p1pl-e3-ru-bg",
+        "vm-sam-present-negative-p1pl-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2pl-e1",
+      "formId": "vm-sam-present-negative-p2pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2pl",
+      "contextId": "team",
+      "contextRu": "Несколько собеседников. Состав команды.",
+      "bg": "Ви́е не сте в отбо́ра сега́.",
+      "ru": "Вы сейчас не в команде.",
+      "questionIds": [
+        "vm-sam-present-negative-p2pl-e1-ru-bg",
+        "vm-sam-present-negative-p2pl-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2pl-e2",
+      "formId": "vm-sam-present-negative-p2pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2pl",
+      "contextId": "home",
+      "contextRu": "Несколько собеседников. Местонахождение дома.",
+      "bg": "Ви́е не сте вкъ́щи сега́.",
+      "ru": "Вы сейчас не дома.",
+      "questionIds": [
+        "vm-sam-present-negative-p2pl-e2-ru-bg",
+        "vm-sam-present-negative-p2pl-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2pl-e3",
+      "formId": "vm-sam-present-negative-p2pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2pl",
+      "contextId": "here",
+      "contextRu": "Несколько собеседников. Место, где находится говорящий.",
+      "bg": "Ви́е не сте тук сега́.",
+      "ru": "Вы сейчас не здесь.",
+      "questionIds": [
+        "vm-sam-present-negative-p2pl-e3-ru-bg",
+        "vm-sam-present-negative-p2pl-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3pl-e1",
+      "formId": "vm-sam-present-negative-p3pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3pl",
+      "contextId": "here",
+      "contextRu": "Речь о нескольких людях. Место, где находится говорящий.",
+      "bg": "Те не са тук сега́.",
+      "ru": "Они сейчас не здесь.",
+      "questionIds": [
+        "vm-sam-present-negative-p3pl-e1-ru-bg",
+        "vm-sam-present-negative-p3pl-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3pl-e2",
+      "formId": "vm-sam-present-negative-p3pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3pl",
+      "contextId": "there",
+      "contextRu": "Речь о нескольких людях. Речь об уже названном месте.",
+      "bg": "Те не са там сега́.",
+      "ru": "Они сейчас не там.",
+      "questionIds": [
+        "vm-sam-present-negative-p3pl-e2-ru-bg",
+        "vm-sam-present-negative-p3pl-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3pl-e3",
+      "formId": "vm-sam-present-negative-p3pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3pl",
+      "contextId": "sofia",
+      "contextRu": "Речь о нескольких людях. Местонахождение в городе.",
+      "bg": "Те не са в Со́фия сега́.",
+      "ru": "Они сейчас не в Софии.",
+      "questionIds": [
+        "vm-sam-present-negative-p3pl-e3-ru-bg",
+        "vm-sam-present-negative-p3pl-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2pol-e1",
+      "formId": "vm-sam-present-negative-p2pol",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2pol",
+      "contextId": "sofia",
+      "contextRu": "Вежливое обращение к одному собеседнику. Местонахождение в городе.",
+      "bg": "Ви́е не сте в Со́фия сега́.",
+      "ru": "Вы сейчас не в Софии.",
+      "questionIds": [
+        "vm-sam-present-negative-p2pol-e1-ru-bg",
+        "vm-sam-present-negative-p2pol-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2pol-e2",
+      "formId": "vm-sam-present-negative-p2pol",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2pol",
+      "contextId": "lesson",
+      "contextRu": "Вежливое обращение к одному собеседнику. Занятие, расписание.",
+      "bg": "Ви́е не сте на уро́к сега́.",
+      "ru": "Вы сейчас не на уроке.",
+      "questionIds": [
+        "vm-sam-present-negative-p2pol-e2-ru-bg",
+        "vm-sam-present-negative-p2pol-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2pol-e3",
+      "formId": "vm-sam-present-negative-p2pol",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2pol",
+      "contextId": "rehearsal",
+      "contextRu": "Вежливое обращение к одному собеседнику. Музыкальная репетиция.",
+      "bg": "Ви́е не сте на репети́ция сега́.",
+      "ru": "Вы сейчас не на репетиции.",
+      "questionIds": [
+        "vm-sam-present-negative-p2pol-e3-ru-bg",
+        "vm-sam-present-negative-p2pol-e3-bg-ru"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "vm-sam-present-negative-p1sg-e1-ru-bg",
+      "exampleId": "vm-sam-present-negative-p1sg-e1",
+      "formId": "vm-sam-present-negative-p1sg",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p1sg",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Музыкальная репетиция.",
+      "sourceText": "Я сейчас не на репетиции.",
+      "prompt": "Переведи на болгарский: Я сейчас не на репетиции. [Контекст: Говорящий о себе; род определяется ситуацией. Музыкальная репетиция.]",
+      "answers": [
+        "Аз не съм на репети́ция сега́.",
+        "Аз не съм на репетиция сега.",
+        "Аз сега́ не съм на репети́ция.",
+        "Аз сега не съм на репетиция.",
+        "Сега́ аз не съм на репети́ция.",
+        "Сега аз не съм на репетиция.",
+        "Не съм на репети́ция сега́.",
+        "Не съм на репетиция сега.",
+        "Сега́ не съм на репети́ция.",
+        "Сега не съм на репетиция.",
+        "На репети́ция не съм сега́.",
+        "На репетиция не съм сега."
+      ],
+      "options": [
+        "Аз не съм на репети́ция сега́.",
+        "Аз не си на репети́ция сега́.",
+        "Аз ня́ма да бъ́да на репети́ция у́тре.",
+        "Аз не бях на репети́ция вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p1sg-e1-bg-ru",
+      "exampleId": "vm-sam-present-negative-p1sg-e1",
+      "formId": "vm-sam-present-negative-p1sg",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p1sg",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Музыкальная репетиция.",
+      "sourceText": "Аз не съм на репети́ция сега́.",
+      "prompt": "Переведи на русский: Аз не съм на репети́ция сега́. [Контекст: Говорящий о себе; род определяется ситуацией. Музыкальная репетиция.]",
+      "answers": [
+        "Я сейчас не на репетиции.",
+        "Я не на репетиции сейчас.",
+        "Сейчас я не на репетиции."
+      ],
+      "options": [
+        "Я сейчас не на репетиции.",
+        "Я завтра не буду на репетиции.",
+        "Я вчера не был на репетиции.",
+        "Я сейчас не дома."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p1sg-e2-ru-bg",
+      "exampleId": "vm-sam-present-negative-p1sg-e2",
+      "formId": "vm-sam-present-negative-p1sg",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p1sg",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Список участников.",
+      "sourceText": "Я сейчас не в списке.",
+      "prompt": "Переведи на болгарский: Я сейчас не в списке. [Контекст: Говорящий о себе; род определяется ситуацией. Список участников.]",
+      "answers": [
+        "Аз не съм в спи́съка сега́.",
+        "Аз не съм в списъка сега.",
+        "Аз сега́ не съм в спи́съка.",
+        "Аз сега не съм в списъка.",
+        "Сега́ аз не съм в спи́съка.",
+        "Сега аз не съм в списъка.",
+        "Не съм в спи́съка сега́.",
+        "Не съм в списъка сега.",
+        "Сега́ не съм в спи́съка.",
+        "Сега не съм в списъка.",
+        "В спи́съка не съм сега́.",
+        "В списъка не съм сега."
+      ],
+      "options": [
+        "Аз не си в спи́съка сега́.",
+        "Аз ня́ма да бъ́да в спи́съка у́тре.",
+        "Аз не бях в спи́съка вче́ра.",
+        "Аз не съм в спи́съка сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p1sg-e2-bg-ru",
+      "exampleId": "vm-sam-present-negative-p1sg-e2",
+      "formId": "vm-sam-present-negative-p1sg",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p1sg",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Список участников.",
+      "sourceText": "Аз не съм в спи́съка сега́.",
+      "prompt": "Переведи на русский: Аз не съм в спи́съка сега́. [Контекст: Говорящий о себе; род определяется ситуацией. Список участников.]",
+      "answers": [
+        "Я сейчас не в списке.",
+        "Я не в списке сейчас.",
+        "Сейчас я не в списке."
+      ],
+      "options": [
+        "Я завтра не буду в списке.",
+        "Я вчера не была в списке.",
+        "Я сейчас не дома.",
+        "Я сейчас не в списке."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p1sg-e3-ru-bg",
+      "exampleId": "vm-sam-present-negative-p1sg-e3",
+      "formId": "vm-sam-present-negative-p1sg",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p1sg",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Состав учебной группы.",
+      "sourceText": "Я сейчас не в группе.",
+      "prompt": "Переведи на болгарский: Я сейчас не в группе. [Контекст: Говорящий о себе; род определяется ситуацией. Состав учебной группы.]",
+      "answers": [
+        "Аз не съм в гру́пата сега́.",
+        "Аз не съм в групата сега.",
+        "Аз сега́ не съм в гру́пата.",
+        "Аз сега не съм в групата.",
+        "Сега́ аз не съм в гру́пата.",
+        "Сега аз не съм в групата.",
+        "Не съм в гру́пата сега́.",
+        "Не съм в групата сега.",
+        "Сега́ не съм в гру́пата.",
+        "Сега не съм в групата.",
+        "В гру́пата не съм сега́.",
+        "В групата не съм сега."
+      ],
+      "options": [
+        "Аз ня́ма да бъ́да в гру́пата у́тре.",
+        "Аз не бях в гру́пата вче́ра.",
+        "Аз не съм в гру́пата сега́.",
+        "Аз не си в гру́пата сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p1sg-e3-bg-ru",
+      "exampleId": "vm-sam-present-negative-p1sg-e3",
+      "formId": "vm-sam-present-negative-p1sg",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p1sg",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Состав учебной группы.",
+      "sourceText": "Аз не съм в гру́пата сега́.",
+      "prompt": "Переведи на русский: Аз не съм в гру́пата сега́. [Контекст: Говорящий о себе; род определяется ситуацией. Состав учебной группы.]",
+      "answers": [
+        "Я сейчас не в группе.",
+        "Я не в группе сейчас.",
+        "Сейчас я не в группе."
+      ],
+      "options": [
+        "Я вчера не был в группе.",
+        "Я сейчас не дома.",
+        "Я сейчас не в группе.",
+        "Я завтра не буду в группе."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2sg-e1-ru-bg",
+      "exampleId": "vm-sam-present-negative-p2sg-e1",
+      "formId": "vm-sam-present-negative-p2sg",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2sg",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Один собеседник, обращение на «ты». Состав учебной группы.",
+      "sourceText": "Ты сейчас не в группе.",
+      "prompt": "Переведи на болгарский: Ты сейчас не в группе. [Контекст: Один собеседник, обращение на «ты». Состав учебной группы.]",
+      "answers": [
+        "Ти не си в гру́пата сега́.",
+        "Ти не си в групата сега.",
+        "Ти сега́ не си в гру́пата.",
+        "Ти сега не си в групата.",
+        "Сега́ ти не си в гру́пата.",
+        "Сега ти не си в групата.",
+        "Не си в гру́пата сега́.",
+        "Не си в групата сега.",
+        "Сега́ не си в гру́пата.",
+        "Сега не си в групата.",
+        "В гру́пата не си сега́.",
+        "В групата не си сега."
+      ],
+      "options": [
+        "Ти не бе́ше в гру́пата вче́ра.",
+        "Ти не си в гру́пата сега́.",
+        "Ти не съм в гру́пата сега́.",
+        "Ти ня́ма да бъ́деш в гру́пата у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2sg-e1-bg-ru",
+      "exampleId": "vm-sam-present-negative-p2sg-e1",
+      "formId": "vm-sam-present-negative-p2sg",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2sg",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Один собеседник, обращение на «ты». Состав учебной группы.",
+      "sourceText": "Ти не си в гру́пата сега́.",
+      "prompt": "Переведи на русский: Ти не си в гру́пата сега́. [Контекст: Один собеседник, обращение на «ты». Состав учебной группы.]",
+      "answers": [
+        "Ты сейчас не в группе.",
+        "Ты не в группе сейчас.",
+        "Сейчас ты не в группе."
+      ],
+      "options": [
+        "Ты сейчас не дома.",
+        "Ты сейчас не в группе.",
+        "Ты завтра не будешь в группе.",
+        "Ты вчера не был в группе."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2sg-e2-ru-bg",
+      "exampleId": "vm-sam-present-negative-p2sg-e2",
+      "formId": "vm-sam-present-negative-p2sg",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2sg",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Один собеседник, обращение на «ты». Состав команды.",
+      "sourceText": "Ты сейчас не в команде.",
+      "prompt": "Переведи на болгарский: Ты сейчас не в команде. [Контекст: Один собеседник, обращение на «ты». Состав команды.]",
+      "answers": [
+        "Ти не си в отбо́ра сега́.",
+        "Ти не си в отбора сега.",
+        "Ти сега́ не си в отбо́ра.",
+        "Ти сега не си в отбора.",
+        "Сега́ ти не си в отбо́ра.",
+        "Сега ти не си в отбора.",
+        "Не си в отбо́ра сега́.",
+        "Не си в отбора сега.",
+        "Сега́ не си в отбо́ра.",
+        "Сега не си в отбора.",
+        "В отбо́ра не си сега́.",
+        "В отбора не си сега."
+      ],
+      "options": [
+        "Ти не си в отбо́ра сега́.",
+        "Ти не съм в отбо́ра сега́.",
+        "Ти ня́ма да бъ́деш в отбо́ра у́тре.",
+        "Ти не бе́ше в отбо́ра вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2sg-e2-bg-ru",
+      "exampleId": "vm-sam-present-negative-p2sg-e2",
+      "formId": "vm-sam-present-negative-p2sg",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2sg",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Один собеседник, обращение на «ты». Состав команды.",
+      "sourceText": "Ти не си в отбо́ра сега́.",
+      "prompt": "Переведи на русский: Ти не си в отбо́ра сега́. [Контекст: Один собеседник, обращение на «ты». Состав команды.]",
+      "answers": [
+        "Ты сейчас не в команде.",
+        "Ты не в команде сейчас.",
+        "Сейчас ты не в команде."
+      ],
+      "options": [
+        "Ты сейчас не в команде.",
+        "Ты завтра не будешь в команде.",
+        "Ты вчера не была в команде.",
+        "Ты сейчас не дома."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2sg-e3-ru-bg",
+      "exampleId": "vm-sam-present-negative-p2sg-e3",
+      "formId": "vm-sam-present-negative-p2sg",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2sg",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Один собеседник, обращение на «ты». Местонахождение дома.",
+      "sourceText": "Ты сейчас не дома.",
+      "prompt": "Переведи на болгарский: Ты сейчас не дома. [Контекст: Один собеседник, обращение на «ты». Местонахождение дома.]",
+      "answers": [
+        "Ти не си вкъ́щи сега́.",
+        "Ти не си вкъщи сега.",
+        "Ти сега́ не си вкъ́щи.",
+        "Ти сега не си вкъщи.",
+        "Сега́ ти не си вкъ́щи.",
+        "Сега ти не си вкъщи.",
+        "Не си вкъ́щи сега́.",
+        "Не си вкъщи сега.",
+        "Сега́ не си вкъ́щи.",
+        "Сега не си вкъщи.",
+        "Вкъ́щи не си сега́.",
+        "Вкъщи не си сега."
+      ],
+      "options": [
+        "Ти не съм вкъ́щи сега́.",
+        "Ти ня́ма да бъ́деш вкъ́щи у́тре.",
+        "Ти не бе́ше вкъ́щи вче́ра.",
+        "Ти не си вкъ́щи сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2sg-e3-bg-ru",
+      "exampleId": "vm-sam-present-negative-p2sg-e3",
+      "formId": "vm-sam-present-negative-p2sg",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2sg",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Один собеседник, обращение на «ты». Местонахождение дома.",
+      "sourceText": "Ти не си вкъ́щи сега́.",
+      "prompt": "Переведи на русский: Ти не си вкъ́щи сега́. [Контекст: Один собеседник, обращение на «ты». Местонахождение дома.]",
+      "answers": [
+        "Ты сейчас не дома.",
+        "Ты не дома сейчас.",
+        "Сейчас ты не дома."
+      ],
+      "options": [
+        "Ты завтра не будешь дома.",
+        "Ты вчера не был дома.",
+        "Ты сейчас не здесь.",
+        "Ты сейчас не дома."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-m-e1-ru-bg",
+      "exampleId": "vm-sam-present-negative-p3sg-m-e1",
+      "formId": "vm-sam-present-negative-p3sg-m",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-m",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о мужчине. Местонахождение дома.",
+      "sourceText": "Он сейчас не дома.",
+      "prompt": "Переведи на болгарский: Он сейчас не дома. [Контекст: Речь о мужчине. Местонахождение дома.]",
+      "answers": [
+        "Той не е вкъ́щи сега́.",
+        "Той не е вкъщи сега.",
+        "Той сега́ не е вкъ́щи.",
+        "Той сега не е вкъщи.",
+        "Сега́ той не е вкъ́щи.",
+        "Сега той не е вкъщи.",
+        "Не е вкъ́щи сега́.",
+        "Не е вкъщи сега.",
+        "Сега́ не е вкъ́щи.",
+        "Сега не е вкъщи.",
+        "Вкъ́щи не е сега́.",
+        "Вкъщи не е сега."
+      ],
+      "options": [
+        "Той ня́ма да бъ́де вкъ́щи у́тре.",
+        "Той не бе́ше вкъ́щи вче́ра.",
+        "Той не е вкъ́щи сега́.",
+        "Той не съм вкъ́щи сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-m-e1-bg-ru",
+      "exampleId": "vm-sam-present-negative-p3sg-m-e1",
+      "formId": "vm-sam-present-negative-p3sg-m",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-m",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о мужчине. Местонахождение дома.",
+      "sourceText": "Той не е вкъ́щи сега́.",
+      "prompt": "Переведи на русский: Той не е вкъ́щи сега́. [Контекст: Речь о мужчине. Местонахождение дома.]",
+      "answers": [
+        "Он сейчас не дома.",
+        "Он не дома сейчас.",
+        "Сейчас он не дома."
+      ],
+      "options": [
+        "Он вчера не был дома.",
+        "Он сейчас не здесь.",
+        "Он сейчас не дома.",
+        "Он завтра не будет дома."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-m-e2-ru-bg",
+      "exampleId": "vm-sam-present-negative-p3sg-m-e2",
+      "formId": "vm-sam-present-negative-p3sg-m",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-m",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о мужчине. Место, где находится говорящий.",
+      "sourceText": "Он сейчас не здесь.",
+      "prompt": "Переведи на болгарский: Он сейчас не здесь. [Контекст: Речь о мужчине. Место, где находится говорящий.]",
+      "answers": [
+        "Той не е тук сега́.",
+        "Той не е тук сега.",
+        "Той сега́ не е тук.",
+        "Той сега не е тук.",
+        "Сега́ той не е тук.",
+        "Сега той не е тук.",
+        "Не е тук сега́.",
+        "Не е тук сега.",
+        "Сега́ не е тук.",
+        "Сега не е тук.",
+        "Тук не е сега́.",
+        "Тук не е сега."
+      ],
+      "options": [
+        "Той не бе́ше тук вче́ра.",
+        "Той не е тук сега́.",
+        "Той не съм тук сега́.",
+        "Той ня́ма да бъ́де тук у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-m-e2-bg-ru",
+      "exampleId": "vm-sam-present-negative-p3sg-m-e2",
+      "formId": "vm-sam-present-negative-p3sg-m",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-m",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о мужчине. Место, где находится говорящий.",
+      "sourceText": "Той не е тук сега́.",
+      "prompt": "Переведи на русский: Той не е тук сега́. [Контекст: Речь о мужчине. Место, где находится говорящий.]",
+      "answers": [
+        "Он сейчас не здесь.",
+        "Он не здесь сейчас.",
+        "Сейчас он не здесь."
+      ],
+      "options": [
+        "Он сейчас не дома.",
+        "Он сейчас не здесь.",
+        "Он завтра не будет здесь.",
+        "Он вчера не был здесь."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-m-e3-ru-bg",
+      "exampleId": "vm-sam-present-negative-p3sg-m-e3",
+      "formId": "vm-sam-present-negative-p3sg-m",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-m",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о мужчине. Речь об уже названном месте.",
+      "sourceText": "Он сейчас не там.",
+      "prompt": "Переведи на болгарский: Он сейчас не там. [Контекст: Речь о мужчине. Речь об уже названном месте.]",
+      "answers": [
+        "Той не е там сега́.",
+        "Той не е там сега.",
+        "Той сега́ не е там.",
+        "Той сега не е там.",
+        "Сега́ той не е там.",
+        "Сега той не е там.",
+        "Не е там сега́.",
+        "Не е там сега.",
+        "Сега́ не е там.",
+        "Сега не е там.",
+        "Там не е сега́.",
+        "Там не е сега."
+      ],
+      "options": [
+        "Той не е там сега́.",
+        "Той не съм там сега́.",
+        "Той ня́ма да бъ́де там у́тре.",
+        "Той не бе́ше там вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-m-e3-bg-ru",
+      "exampleId": "vm-sam-present-negative-p3sg-m-e3",
+      "formId": "vm-sam-present-negative-p3sg-m",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-m",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о мужчине. Речь об уже названном месте.",
+      "sourceText": "Той не е там сега́.",
+      "prompt": "Переведи на русский: Той не е там сега́. [Контекст: Речь о мужчине. Речь об уже названном месте.]",
+      "answers": [
+        "Он сейчас не там.",
+        "Он не там сейчас.",
+        "Сейчас он не там."
+      ],
+      "options": [
+        "Он сейчас не там.",
+        "Он завтра не будет там.",
+        "Он вчера не был там.",
+        "Он сейчас не дома."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-f-e1-ru-bg",
+      "exampleId": "vm-sam-present-negative-p3sg-f-e1",
+      "formId": "vm-sam-present-negative-p3sg-f",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-f",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о женщине. Речь об уже названном месте.",
+      "sourceText": "Она сейчас не там.",
+      "prompt": "Переведи на болгарский: Она сейчас не там. [Контекст: Речь о женщине. Речь об уже названном месте.]",
+      "answers": [
+        "Тя не е там сега́.",
+        "Тя не е там сега.",
+        "Тя сега́ не е там.",
+        "Тя сега не е там.",
+        "Сега́ тя не е там.",
+        "Сега тя не е там.",
+        "Не е там сега́.",
+        "Не е там сега.",
+        "Сега́ не е там.",
+        "Сега не е там.",
+        "Там не е сега́.",
+        "Там не е сега."
+      ],
+      "options": [
+        "Тя не съм там сега́.",
+        "Тя ня́ма да бъ́де там у́тре.",
+        "Тя не бе́ше там вче́ра.",
+        "Тя не е там сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-f-e1-bg-ru",
+      "exampleId": "vm-sam-present-negative-p3sg-f-e1",
+      "formId": "vm-sam-present-negative-p3sg-f",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-f",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о женщине. Речь об уже названном месте.",
+      "sourceText": "Тя не е там сега́.",
+      "prompt": "Переведи на русский: Тя не е там сега́. [Контекст: Речь о женщине. Речь об уже названном месте.]",
+      "answers": [
+        "Она сейчас не там.",
+        "Она не там сейчас.",
+        "Сейчас она не там."
+      ],
+      "options": [
+        "Она завтра не будет там.",
+        "Она вчера не была там.",
+        "Она сейчас не дома.",
+        "Она сейчас не там."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-f-e2-ru-bg",
+      "exampleId": "vm-sam-present-negative-p3sg-f-e2",
+      "formId": "vm-sam-present-negative-p3sg-f",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-f",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о женщине. Местонахождение в городе.",
+      "sourceText": "Она сейчас не в Софии.",
+      "prompt": "Переведи на болгарский: Она сейчас не в Софии. [Контекст: Речь о женщине. Местонахождение в городе.]",
+      "answers": [
+        "Тя не е в Со́фия сега́.",
+        "Тя не е в София сега.",
+        "Тя сега́ не е в Со́фия.",
+        "Тя сега не е в София.",
+        "Сега́ тя не е в Со́фия.",
+        "Сега тя не е в София.",
+        "Не е в Со́фия сега́.",
+        "Не е в София сега.",
+        "Сега́ не е в Со́фия.",
+        "Сега не е в София.",
+        "В Со́фия не е сега́.",
+        "В София не е сега."
+      ],
+      "options": [
+        "Тя ня́ма да бъ́де в Со́фия у́тре.",
+        "Тя не бе́ше в Со́фия вче́ра.",
+        "Тя не е в Со́фия сега́.",
+        "Тя не съм в Со́фия сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-f-e2-bg-ru",
+      "exampleId": "vm-sam-present-negative-p3sg-f-e2",
+      "formId": "vm-sam-present-negative-p3sg-f",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-f",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о женщине. Местонахождение в городе.",
+      "sourceText": "Тя не е в Со́фия сега́.",
+      "prompt": "Переведи на русский: Тя не е в Со́фия сега́. [Контекст: Речь о женщине. Местонахождение в городе.]",
+      "answers": [
+        "Она сейчас не в Софии.",
+        "Она не в Софии сейчас.",
+        "Сейчас она не в Софии."
+      ],
+      "options": [
+        "Она вчера не была в Софии.",
+        "Она сейчас не дома.",
+        "Она сейчас не в Софии.",
+        "Она завтра не будет в Софии."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-f-e3-ru-bg",
+      "exampleId": "vm-sam-present-negative-p3sg-f-e3",
+      "formId": "vm-sam-present-negative-p3sg-f",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-f",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о женщине. Занятие, расписание.",
+      "sourceText": "Она сейчас не на уроке.",
+      "prompt": "Переведи на болгарский: Она сейчас не на уроке. [Контекст: Речь о женщине. Занятие, расписание.]",
+      "answers": [
+        "Тя не е на уро́к сега́.",
+        "Тя не е на урок сега.",
+        "Тя сега́ не е на уро́к.",
+        "Тя сега не е на урок.",
+        "Сега́ тя не е на уро́к.",
+        "Сега тя не е на урок.",
+        "Не е на уро́к сега́.",
+        "Не е на урок сега.",
+        "Сега́ не е на уро́к.",
+        "Сега не е на урок.",
+        "На уро́к не е сега́.",
+        "На урок не е сега."
+      ],
+      "options": [
+        "Тя не бе́ше на уро́к вче́ра.",
+        "Тя не е на уро́к сега́.",
+        "Тя не съм на уро́к сега́.",
+        "Тя ня́ма да бъ́де на уро́к у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-f-e3-bg-ru",
+      "exampleId": "vm-sam-present-negative-p3sg-f-e3",
+      "formId": "vm-sam-present-negative-p3sg-f",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-f",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о женщине. Занятие, расписание.",
+      "sourceText": "Тя не е на уро́к сега́.",
+      "prompt": "Переведи на русский: Тя не е на уро́к сега́. [Контекст: Речь о женщине. Занятие, расписание.]",
+      "answers": [
+        "Она сейчас не на уроке.",
+        "Она не на уроке сейчас.",
+        "Сейчас она не на уроке."
+      ],
+      "options": [
+        "Она сейчас не дома.",
+        "Она сейчас не на уроке.",
+        "Она завтра не будет на уроке.",
+        "Она вчера не была на уроке."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-n-e1-ru-bg",
+      "exampleId": "vm-sam-present-negative-p3sg-n-e1",
+      "formId": "vm-sam-present-negative-p3sg-n",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-n",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.",
+      "sourceText": "Оно сейчас не в папке.",
+      "prompt": "Переведи на болгарский: Оно сейчас не в папке. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.]",
+      "answers": [
+        "То не е в па́пката сега́.",
+        "То не е в папката сега.",
+        "То сега́ не е в па́пката.",
+        "То сега не е в папката.",
+        "Сега́ то не е в па́пката.",
+        "Сега то не е в папката.",
+        "Не е в па́пката сега́.",
+        "Не е в папката сега.",
+        "Сега́ не е в па́пката.",
+        "Сега не е в папката.",
+        "В па́пката не е сега́.",
+        "В папката не е сега."
+      ],
+      "options": [
+        "То не съм в па́пката сега́.",
+        "То ня́ма да бъ́де в па́пката у́тре.",
+        "То не бе́ше в па́пката вче́ра.",
+        "То не е в па́пката сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-n-e1-bg-ru",
+      "exampleId": "vm-sam-present-negative-p3sg-n-e1",
+      "formId": "vm-sam-present-negative-p3sg-n",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-n",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.",
+      "sourceText": "То не е в па́пката сега́.",
+      "prompt": "Переведи на русский: То не е в па́пката сега́. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.]",
+      "answers": [
+        "Оно сейчас не в папке.",
+        "Оно не в папке сейчас.",
+        "Сейчас оно не в папке."
+      ],
+      "options": [
+        "Оно завтра не будет в папке.",
+        "Оно вчера не было в папке.",
+        "Оно сейчас не здесь.",
+        "Оно сейчас не в папке."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-n-e2-ru-bg",
+      "exampleId": "vm-sam-present-negative-p3sg-n-e2",
+      "formId": "vm-sam-present-negative-p3sg-n",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-n",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Место, где находится говорящий.",
+      "sourceText": "Оно сейчас не здесь.",
+      "prompt": "Переведи на болгарский: Оно сейчас не здесь. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Место, где находится говорящий.]",
+      "answers": [
+        "То не е тук сега́.",
+        "То не е тук сега.",
+        "То сега́ не е тук.",
+        "То сега не е тук.",
+        "Сега́ то не е тук.",
+        "Сега то не е тук.",
+        "Не е тук сега́.",
+        "Не е тук сега.",
+        "Сега́ не е тук.",
+        "Сега не е тук.",
+        "Тук не е сега́.",
+        "Тук не е сега."
+      ],
+      "options": [
+        "То ня́ма да бъ́де тук у́тре.",
+        "То не бе́ше тук вче́ра.",
+        "То не е тук сега́.",
+        "То не съм тук сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-n-e2-bg-ru",
+      "exampleId": "vm-sam-present-negative-p3sg-n-e2",
+      "formId": "vm-sam-present-negative-p3sg-n",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-n",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Место, где находится говорящий.",
+      "sourceText": "То не е тук сега́.",
+      "prompt": "Переведи на русский: То не е тук сега́. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Место, где находится говорящий.]",
+      "answers": [
+        "Оно сейчас не здесь.",
+        "Оно не здесь сейчас.",
+        "Сейчас оно не здесь."
+      ],
+      "options": [
+        "Оно вчера не было здесь.",
+        "Оно сейчас не там.",
+        "Оно сейчас не здесь.",
+        "Оно завтра не будет здесь."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-n-e3-ru-bg",
+      "exampleId": "vm-sam-present-negative-p3sg-n-e3",
+      "formId": "vm-sam-present-negative-p3sg-n",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-n",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Речь об уже названном месте.",
+      "sourceText": "Оно сейчас не там.",
+      "prompt": "Переведи на болгарский: Оно сейчас не там. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Речь об уже названном месте.]",
+      "answers": [
+        "То не е там сега́.",
+        "То не е там сега.",
+        "То сега́ не е там.",
+        "То сега не е там.",
+        "Сега́ то не е там.",
+        "Сега то не е там.",
+        "Не е там сега́.",
+        "Не е там сега.",
+        "Сега́ не е там.",
+        "Сега не е там.",
+        "Там не е сега́.",
+        "Там не е сега."
+      ],
+      "options": [
+        "То не бе́ше там вче́ра.",
+        "То не е там сега́.",
+        "То не съм там сега́.",
+        "То ня́ма да бъ́де там у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3sg-n-e3-bg-ru",
+      "exampleId": "vm-sam-present-negative-p3sg-n-e3",
+      "formId": "vm-sam-present-negative-p3sg-n",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3sg-n",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Речь об уже названном месте.",
+      "sourceText": "То не е там сега́.",
+      "prompt": "Переведи на русский: То не е там сега́. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Речь об уже названном месте.]",
+      "answers": [
+        "Оно сейчас не там.",
+        "Оно не там сейчас.",
+        "Сейчас оно не там."
+      ],
+      "options": [
+        "Оно сейчас не здесь.",
+        "Оно сейчас не там.",
+        "Оно завтра не будет там.",
+        "Оно вчера не было там."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p1pl-e1-ru-bg",
+      "exampleId": "vm-sam-present-negative-p1pl-e1",
+      "formId": "vm-sam-present-negative-p1pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p1pl",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий и другие люди. Список участников.",
+      "sourceText": "Мы сейчас не в списке.",
+      "prompt": "Переведи на болгарский: Мы сейчас не в списке. [Контекст: Говорящий и другие люди. Список участников.]",
+      "answers": [
+        "Ни́е не сме в спи́съка сега́.",
+        "Ние не сме в списъка сега.",
+        "Ни́е сега́ не сме в спи́съка.",
+        "Ние сега не сме в списъка.",
+        "Сега́ ни́е не сме в спи́съка.",
+        "Сега ние не сме в списъка.",
+        "Не сме в спи́съка сега́.",
+        "Не сме в списъка сега.",
+        "Сега́ не сме в спи́съка.",
+        "Сега не сме в списъка.",
+        "В спи́съка не сме сега́.",
+        "В списъка не сме сега."
+      ],
+      "options": [
+        "Ни́е не сме в спи́съка сега́.",
+        "Ни́е не съм в спи́съка сега́.",
+        "Ни́е ня́ма да бъ́дем в спи́съка у́тре.",
+        "Ни́е не бя́хме в спи́съка вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p1pl-e1-bg-ru",
+      "exampleId": "vm-sam-present-negative-p1pl-e1",
+      "formId": "vm-sam-present-negative-p1pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p1pl",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий и другие люди. Список участников.",
+      "sourceText": "Ни́е не сме в спи́съка сега́.",
+      "prompt": "Переведи на русский: Ни́е не сме в спи́съка сега́. [Контекст: Говорящий и другие люди. Список участников.]",
+      "answers": [
+        "Мы сейчас не в списке.",
+        "Мы не в списке сейчас.",
+        "Сейчас мы не в списке."
+      ],
+      "options": [
+        "Мы сейчас не в списке.",
+        "Мы завтра не будем в списке.",
+        "Мы вчера не были в списке.",
+        "Мы сейчас не дома."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p1pl-e2-ru-bg",
+      "exampleId": "vm-sam-present-negative-p1pl-e2",
+      "formId": "vm-sam-present-negative-p1pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p1pl",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий и другие люди. Состав учебной группы.",
+      "sourceText": "Мы сейчас не в группе.",
+      "prompt": "Переведи на болгарский: Мы сейчас не в группе. [Контекст: Говорящий и другие люди. Состав учебной группы.]",
+      "answers": [
+        "Ни́е не сме в гру́пата сега́.",
+        "Ние не сме в групата сега.",
+        "Ни́е сега́ не сме в гру́пата.",
+        "Ние сега не сме в групата.",
+        "Сега́ ни́е не сме в гру́пата.",
+        "Сега ние не сме в групата.",
+        "Не сме в гру́пата сега́.",
+        "Не сме в групата сега.",
+        "Сега́ не сме в гру́пата.",
+        "Сега не сме в групата.",
+        "В гру́пата не сме сега́.",
+        "В групата не сме сега."
+      ],
+      "options": [
+        "Ни́е не съм в гру́пата сега́.",
+        "Ни́е ня́ма да бъ́дем в гру́пата у́тре.",
+        "Ни́е не бя́хме в гру́пата вче́ра.",
+        "Ни́е не сме в гру́пата сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p1pl-e2-bg-ru",
+      "exampleId": "vm-sam-present-negative-p1pl-e2",
+      "formId": "vm-sam-present-negative-p1pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p1pl",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий и другие люди. Состав учебной группы.",
+      "sourceText": "Ни́е не сме в гру́пата сега́.",
+      "prompt": "Переведи на русский: Ни́е не сме в гру́пата сега́. [Контекст: Говорящий и другие люди. Состав учебной группы.]",
+      "answers": [
+        "Мы сейчас не в группе.",
+        "Мы не в группе сейчас.",
+        "Сейчас мы не в группе."
+      ],
+      "options": [
+        "Мы завтра не будем в группе.",
+        "Мы вчера не были в группе.",
+        "Мы сейчас не дома.",
+        "Мы сейчас не в группе."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p1pl-e3-ru-bg",
+      "exampleId": "vm-sam-present-negative-p1pl-e3",
+      "formId": "vm-sam-present-negative-p1pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p1pl",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий и другие люди. Состав команды.",
+      "sourceText": "Мы сейчас не в команде.",
+      "prompt": "Переведи на болгарский: Мы сейчас не в команде. [Контекст: Говорящий и другие люди. Состав команды.]",
+      "answers": [
+        "Ни́е не сме в отбо́ра сега́.",
+        "Ние не сме в отбора сега.",
+        "Ни́е сега́ не сме в отбо́ра.",
+        "Ние сега не сме в отбора.",
+        "Сега́ ни́е не сме в отбо́ра.",
+        "Сега ние не сме в отбора.",
+        "Не сме в отбо́ра сега́.",
+        "Не сме в отбора сега.",
+        "Сега́ не сме в отбо́ра.",
+        "Сега не сме в отбора.",
+        "В отбо́ра не сме сега́.",
+        "В отбора не сме сега."
+      ],
+      "options": [
+        "Ни́е ня́ма да бъ́дем в отбо́ра у́тре.",
+        "Ни́е не бя́хме в отбо́ра вче́ра.",
+        "Ни́е не сме в отбо́ра сега́.",
+        "Ни́е не съм в отбо́ра сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p1pl-e3-bg-ru",
+      "exampleId": "vm-sam-present-negative-p1pl-e3",
+      "formId": "vm-sam-present-negative-p1pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p1pl",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий и другие люди. Состав команды.",
+      "sourceText": "Ни́е не сме в отбо́ра сега́.",
+      "prompt": "Переведи на русский: Ни́е не сме в отбо́ра сега́. [Контекст: Говорящий и другие люди. Состав команды.]",
+      "answers": [
+        "Мы сейчас не в команде.",
+        "Мы не в команде сейчас.",
+        "Сейчас мы не в команде."
+      ],
+      "options": [
+        "Мы вчера не были в команде.",
+        "Мы сейчас не дома.",
+        "Мы сейчас не в команде.",
+        "Мы завтра не будем в команде."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2pl-e1-ru-bg",
+      "exampleId": "vm-sam-present-negative-p2pl-e1",
+      "formId": "vm-sam-present-negative-p2pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2pl",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Несколько собеседников. Состав команды.",
+      "sourceText": "Вы сейчас не в команде.",
+      "prompt": "Переведи на болгарский: Вы сейчас не в команде. [Контекст: Несколько собеседников. Состав команды.]",
+      "answers": [
+        "Ви́е не сте в отбо́ра сега́.",
+        "Вие не сте в отбора сега.",
+        "Ви́е сега́ не сте в отбо́ра.",
+        "Вие сега не сте в отбора.",
+        "Сега́ ви́е не сте в отбо́ра.",
+        "Сега вие не сте в отбора.",
+        "Не сте в отбо́ра сега́.",
+        "Не сте в отбора сега.",
+        "Сега́ не сте в отбо́ра.",
+        "Сега не сте в отбора.",
+        "В отбо́ра не сте сега́.",
+        "В отбора не сте сега."
+      ],
+      "options": [
+        "Ви́е не бя́хте в отбо́ра вче́ра.",
+        "Ви́е не сте в отбо́ра сега́.",
+        "Ви́е не съм в отбо́ра сега́.",
+        "Ви́е ня́ма да бъ́дете в отбо́ра у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2pl-e1-bg-ru",
+      "exampleId": "vm-sam-present-negative-p2pl-e1",
+      "formId": "vm-sam-present-negative-p2pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2pl",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Несколько собеседников. Состав команды.",
+      "sourceText": "Ви́е не сте в отбо́ра сега́.",
+      "prompt": "Переведи на русский: Ви́е не сте в отбо́ра сега́. [Контекст: Несколько собеседников. Состав команды.]",
+      "answers": [
+        "Вы сейчас не в команде.",
+        "Вы не в команде сейчас.",
+        "Сейчас вы не в команде."
+      ],
+      "options": [
+        "Вы сейчас не дома.",
+        "Вы сейчас не в команде.",
+        "Вы завтра не будете в команде.",
+        "Вы вчера не были в команде."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2pl-e2-ru-bg",
+      "exampleId": "vm-sam-present-negative-p2pl-e2",
+      "formId": "vm-sam-present-negative-p2pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2pl",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Несколько собеседников. Местонахождение дома.",
+      "sourceText": "Вы сейчас не дома.",
+      "prompt": "Переведи на болгарский: Вы сейчас не дома. [Контекст: Несколько собеседников. Местонахождение дома.]",
+      "answers": [
+        "Ви́е не сте вкъ́щи сега́.",
+        "Вие не сте вкъщи сега.",
+        "Ви́е сега́ не сте вкъ́щи.",
+        "Вие сега не сте вкъщи.",
+        "Сега́ ви́е не сте вкъ́щи.",
+        "Сега вие не сте вкъщи.",
+        "Не сте вкъ́щи сега́.",
+        "Не сте вкъщи сега.",
+        "Сега́ не сте вкъ́щи.",
+        "Сега не сте вкъщи.",
+        "Вкъ́щи не сте сега́.",
+        "Вкъщи не сте сега."
+      ],
+      "options": [
+        "Ви́е не сте вкъ́щи сега́.",
+        "Ви́е не съм вкъ́щи сега́.",
+        "Ви́е ня́ма да бъ́дете вкъ́щи у́тре.",
+        "Ви́е не бя́хте вкъ́щи вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2pl-e2-bg-ru",
+      "exampleId": "vm-sam-present-negative-p2pl-e2",
+      "formId": "vm-sam-present-negative-p2pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2pl",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Несколько собеседников. Местонахождение дома.",
+      "sourceText": "Ви́е не сте вкъ́щи сега́.",
+      "prompt": "Переведи на русский: Ви́е не сте вкъ́щи сега́. [Контекст: Несколько собеседников. Местонахождение дома.]",
+      "answers": [
+        "Вы сейчас не дома.",
+        "Вы не дома сейчас.",
+        "Сейчас вы не дома."
+      ],
+      "options": [
+        "Вы сейчас не дома.",
+        "Вы завтра не будете дома.",
+        "Вы вчера не были дома.",
+        "Вы сейчас не здесь."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2pl-e3-ru-bg",
+      "exampleId": "vm-sam-present-negative-p2pl-e3",
+      "formId": "vm-sam-present-negative-p2pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2pl",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Несколько собеседников. Место, где находится говорящий.",
+      "sourceText": "Вы сейчас не здесь.",
+      "prompt": "Переведи на болгарский: Вы сейчас не здесь. [Контекст: Несколько собеседников. Место, где находится говорящий.]",
+      "answers": [
+        "Ви́е не сте тук сега́.",
+        "Вие не сте тук сега.",
+        "Ви́е сега́ не сте тук.",
+        "Вие сега не сте тук.",
+        "Сега́ ви́е не сте тук.",
+        "Сега вие не сте тук.",
+        "Не сте тук сега́.",
+        "Не сте тук сега.",
+        "Сега́ не сте тук.",
+        "Сега не сте тук.",
+        "Тук не сте сега́.",
+        "Тук не сте сега."
+      ],
+      "options": [
+        "Ви́е не съм тук сега́.",
+        "Ви́е ня́ма да бъ́дете тук у́тре.",
+        "Ви́е не бя́хте тук вче́ра.",
+        "Ви́е не сте тук сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2pl-e3-bg-ru",
+      "exampleId": "vm-sam-present-negative-p2pl-e3",
+      "formId": "vm-sam-present-negative-p2pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2pl",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Несколько собеседников. Место, где находится говорящий.",
+      "sourceText": "Ви́е не сте тук сега́.",
+      "prompt": "Переведи на русский: Ви́е не сте тук сега́. [Контекст: Несколько собеседников. Место, где находится говорящий.]",
+      "answers": [
+        "Вы сейчас не здесь.",
+        "Вы не здесь сейчас.",
+        "Сейчас вы не здесь."
+      ],
+      "options": [
+        "Вы завтра не будете здесь.",
+        "Вы вчера не были здесь.",
+        "Вы сейчас не дома.",
+        "Вы сейчас не здесь."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3pl-e1-ru-bg",
+      "exampleId": "vm-sam-present-negative-p3pl-e1",
+      "formId": "vm-sam-present-negative-p3pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3pl",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о нескольких людях. Место, где находится говорящий.",
+      "sourceText": "Они сейчас не здесь.",
+      "prompt": "Переведи на болгарский: Они сейчас не здесь. [Контекст: Речь о нескольких людях. Место, где находится говорящий.]",
+      "answers": [
+        "Те не са тук сега́.",
+        "Те не са тук сега.",
+        "Те сега́ не са тук.",
+        "Те сега не са тук.",
+        "Сега́ те не са тук.",
+        "Сега те не са тук.",
+        "Не са тук сега́.",
+        "Не са тук сега.",
+        "Сега́ не са тук.",
+        "Сега не са тук.",
+        "Тук не са сега́.",
+        "Тук не са сега."
+      ],
+      "options": [
+        "Те ня́ма да бъ́дат тук у́тре.",
+        "Те не бя́ха тук вче́ра.",
+        "Те не са тук сега́.",
+        "Те не съм тук сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3pl-e1-bg-ru",
+      "exampleId": "vm-sam-present-negative-p3pl-e1",
+      "formId": "vm-sam-present-negative-p3pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3pl",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о нескольких людях. Место, где находится говорящий.",
+      "sourceText": "Те не са тук сега́.",
+      "prompt": "Переведи на русский: Те не са тук сега́. [Контекст: Речь о нескольких людях. Место, где находится говорящий.]",
+      "answers": [
+        "Они сейчас не здесь.",
+        "Они не здесь сейчас.",
+        "Сейчас они не здесь."
+      ],
+      "options": [
+        "Они вчера не были здесь.",
+        "Они сейчас не дома.",
+        "Они сейчас не здесь.",
+        "Они завтра не будут здесь."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3pl-e2-ru-bg",
+      "exampleId": "vm-sam-present-negative-p3pl-e2",
+      "formId": "vm-sam-present-negative-p3pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3pl",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о нескольких людях. Речь об уже названном месте.",
+      "sourceText": "Они сейчас не там.",
+      "prompt": "Переведи на болгарский: Они сейчас не там. [Контекст: Речь о нескольких людях. Речь об уже названном месте.]",
+      "answers": [
+        "Те не са там сега́.",
+        "Те не са там сега.",
+        "Те сега́ не са там.",
+        "Те сега не са там.",
+        "Сега́ те не са там.",
+        "Сега те не са там.",
+        "Не са там сега́.",
+        "Не са там сега.",
+        "Сега́ не са там.",
+        "Сега не са там.",
+        "Там не са сега́.",
+        "Там не са сега."
+      ],
+      "options": [
+        "Те не бя́ха там вче́ра.",
+        "Те не са там сега́.",
+        "Те не съм там сега́.",
+        "Те ня́ма да бъ́дат там у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3pl-e2-bg-ru",
+      "exampleId": "vm-sam-present-negative-p3pl-e2",
+      "formId": "vm-sam-present-negative-p3pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3pl",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о нескольких людях. Речь об уже названном месте.",
+      "sourceText": "Те не са там сега́.",
+      "prompt": "Переведи на русский: Те не са там сега́. [Контекст: Речь о нескольких людях. Речь об уже названном месте.]",
+      "answers": [
+        "Они сейчас не там.",
+        "Они не там сейчас.",
+        "Сейчас они не там."
+      ],
+      "options": [
+        "Они сейчас не дома.",
+        "Они сейчас не там.",
+        "Они завтра не будут там.",
+        "Они вчера не были там."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3pl-e3-ru-bg",
+      "exampleId": "vm-sam-present-negative-p3pl-e3",
+      "formId": "vm-sam-present-negative-p3pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3pl",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о нескольких людях. Местонахождение в городе.",
+      "sourceText": "Они сейчас не в Софии.",
+      "prompt": "Переведи на болгарский: Они сейчас не в Софии. [Контекст: Речь о нескольких людях. Местонахождение в городе.]",
+      "answers": [
+        "Те не са в Со́фия сега́.",
+        "Те не са в София сега.",
+        "Те сега́ не са в Со́фия.",
+        "Те сега не са в София.",
+        "Сега́ те не са в Со́фия.",
+        "Сега те не са в София.",
+        "Не са в Со́фия сега́.",
+        "Не са в София сега.",
+        "Сега́ не са в Со́фия.",
+        "Сега не са в София.",
+        "В Со́фия не са сега́.",
+        "В София не са сега."
+      ],
+      "options": [
+        "Те не са в Со́фия сега́.",
+        "Те не съм в Со́фия сега́.",
+        "Те ня́ма да бъ́дат в Со́фия у́тре.",
+        "Те не бя́ха в Со́фия вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p3pl-e3-bg-ru",
+      "exampleId": "vm-sam-present-negative-p3pl-e3",
+      "formId": "vm-sam-present-negative-p3pl",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p3pl",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о нескольких людях. Местонахождение в городе.",
+      "sourceText": "Те не са в Со́фия сега́.",
+      "prompt": "Переведи на русский: Те не са в Со́фия сега́. [Контекст: Речь о нескольких людях. Местонахождение в городе.]",
+      "answers": [
+        "Они сейчас не в Софии.",
+        "Они не в Софии сейчас.",
+        "Сейчас они не в Софии."
+      ],
+      "options": [
+        "Они сейчас не в Софии.",
+        "Они завтра не будут в Софии.",
+        "Они вчера не были в Софии.",
+        "Они сейчас не дома."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2pol-e1-ru-bg",
+      "exampleId": "vm-sam-present-negative-p2pol-e1",
+      "formId": "vm-sam-present-negative-p2pol",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2pol",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Вежливое обращение к одному собеседнику. Местонахождение в городе.",
+      "sourceText": "Вы сейчас не в Софии.",
+      "prompt": "Переведи на болгарский: Вы сейчас не в Софии. [Контекст: Вежливое обращение к одному собеседнику. Местонахождение в городе.]",
+      "answers": [
+        "Ви́е не сте в Со́фия сега́.",
+        "Вие не сте в София сега.",
+        "Ви́е сега́ не сте в Со́фия.",
+        "Вие сега не сте в София.",
+        "Сега́ Ви́е не сте в Со́фия.",
+        "Сега Вие не сте в София.",
+        "Не сте в Со́фия сега́.",
+        "Не сте в София сега.",
+        "Сега́ не сте в Со́фия.",
+        "Сега не сте в София.",
+        "В Со́фия не сте сега́.",
+        "В София не сте сега."
+      ],
+      "options": [
+        "Ви́е ня́ма да бъ́дете в Со́фия у́тре.",
+        "Ви́е не бя́хте в Со́фия вче́ра.",
+        "Ви́е не сте в Со́фия сега́.",
+        "Ви́е не съм в Со́фия сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2pol-e1-bg-ru",
+      "exampleId": "vm-sam-present-negative-p2pol-e1",
+      "formId": "vm-sam-present-negative-p2pol",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2pol",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Вежливое обращение к одному собеседнику. Местонахождение в городе.",
+      "sourceText": "Ви́е не сте в Со́фия сега́.",
+      "prompt": "Переведи на русский: Ви́е не сте в Со́фия сега́. [Контекст: Вежливое обращение к одному собеседнику. Местонахождение в городе.]",
+      "answers": [
+        "Вы сейчас не в Софии.",
+        "Вы не в Софии сейчас.",
+        "Сейчас Вы не в Софии."
+      ],
+      "options": [
+        "Вы вчера не были в Софии.",
+        "Вы сейчас не дома.",
+        "Вы сейчас не в Софии.",
+        "Вы завтра не будете в Софии."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2pol-e2-ru-bg",
+      "exampleId": "vm-sam-present-negative-p2pol-e2",
+      "formId": "vm-sam-present-negative-p2pol",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2pol",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Вежливое обращение к одному собеседнику. Занятие, расписание.",
+      "sourceText": "Вы сейчас не на уроке.",
+      "prompt": "Переведи на болгарский: Вы сейчас не на уроке. [Контекст: Вежливое обращение к одному собеседнику. Занятие, расписание.]",
+      "answers": [
+        "Ви́е не сте на уро́к сега́.",
+        "Вие не сте на урок сега.",
+        "Ви́е сега́ не сте на уро́к.",
+        "Вие сега не сте на урок.",
+        "Сега́ Ви́е не сте на уро́к.",
+        "Сега Вие не сте на урок.",
+        "Не сте на уро́к сега́.",
+        "Не сте на урок сега.",
+        "Сега́ не сте на уро́к.",
+        "Сега не сте на урок.",
+        "На уро́к не сте сега́.",
+        "На урок не сте сега."
+      ],
+      "options": [
+        "Ви́е не бя́хте на уро́к вче́ра.",
+        "Ви́е не сте на уро́к сега́.",
+        "Ви́е не съм на уро́к сега́.",
+        "Ви́е ня́ма да бъ́дете на уро́к у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2pol-e2-bg-ru",
+      "exampleId": "vm-sam-present-negative-p2pol-e2",
+      "formId": "vm-sam-present-negative-p2pol",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2pol",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Вежливое обращение к одному собеседнику. Занятие, расписание.",
+      "sourceText": "Ви́е не сте на уро́к сега́.",
+      "prompt": "Переведи на русский: Ви́е не сте на уро́к сега́. [Контекст: Вежливое обращение к одному собеседнику. Занятие, расписание.]",
+      "answers": [
+        "Вы сейчас не на уроке.",
+        "Вы не на уроке сейчас.",
+        "Сейчас Вы не на уроке."
+      ],
+      "options": [
+        "Вы сейчас не дома.",
+        "Вы сейчас не на уроке.",
+        "Вы завтра не будете на уроке.",
+        "Вы вчера не были на уроке."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2pol-e3-ru-bg",
+      "exampleId": "vm-sam-present-negative-p2pol-e3",
+      "formId": "vm-sam-present-negative-p2pol",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2pol",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Вежливое обращение к одному собеседнику. Музыкальная репетиция.",
+      "sourceText": "Вы сейчас не на репетиции.",
+      "prompt": "Переведи на болгарский: Вы сейчас не на репетиции. [Контекст: Вежливое обращение к одному собеседнику. Музыкальная репетиция.]",
+      "answers": [
+        "Ви́е не сте на репети́ция сега́.",
+        "Вие не сте на репетиция сега.",
+        "Ви́е сега́ не сте на репети́ция.",
+        "Вие сега не сте на репетиция.",
+        "Сега́ Ви́е не сте на репети́ция.",
+        "Сега Вие не сте на репетиция.",
+        "Не сте на репети́ция сега́.",
+        "Не сте на репетиция сега.",
+        "Сега́ не сте на репети́ция.",
+        "Сега не сте на репетиция.",
+        "На репети́ция не сте сега́.",
+        "На репетиция не сте сега."
+      ],
+      "options": [
+        "Ви́е не сте на репети́ция сега́.",
+        "Ви́е не съм на репети́ция сега́.",
+        "Ви́е ня́ма да бъ́дете на репети́ция у́тре.",
+        "Ви́е не бя́хте на репети́ция вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-present-negative-p2pol-e3-bg-ru",
+      "exampleId": "vm-sam-present-negative-p2pol-e3",
+      "formId": "vm-sam-present-negative-p2pol",
+      "cellId": "vm-sam-present-negative",
+      "personId": "p2pol",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Вежливое обращение к одному собеседнику. Музыкальная репетиция.",
+      "sourceText": "Ви́е не сте на репети́ция сега́.",
+      "prompt": "Переведи на русский: Ви́е не сте на репети́ция сега́. [Контекст: Вежливое обращение к одному собеседнику. Музыкальная репетиция.]",
+      "answers": [
+        "Вы сейчас не на репетиции.",
+        "Вы не на репетиции сейчас.",
+        "Сейчас Вы не на репетиции."
+      ],
+      "options": [
+        "Вы сейчас не на репетиции.",
+        "Вы завтра не будете на репетиции.",
+        "Вы вчера не были на репетиции.",
+        "Вы сейчас не дома."
+      ]
+    }
+  ]
+}

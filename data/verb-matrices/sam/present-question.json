@@ -1,0 +1,2010 @@
+{
+  "schemaVersion": 1,
+  "id": "vm-sam-present-question-practice",
+  "matrixId": "verb-matrix-sam",
+  "cellId": "vm-sam-present-question",
+  "tenseId": "present",
+  "speechAct": "question",
+  "examples": [
+    {
+      "id": "vm-sam-present-question-p1sg-e1",
+      "formId": "vm-sam-present-question-p1sg",
+      "cellId": "vm-sam-present-question",
+      "personId": "p1sg",
+      "contextId": "list",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Список участников.",
+      "bg": "Аз в спи́съка ли съм сега́?",
+      "ru": "Я сейчас в списке?",
+      "questionIds": [
+        "vm-sam-present-question-p1sg-e1-ru-bg",
+        "vm-sam-present-question-p1sg-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p1sg-e2",
+      "formId": "vm-sam-present-question-p1sg",
+      "cellId": "vm-sam-present-question",
+      "personId": "p1sg",
+      "contextId": "group",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Состав учебной группы.",
+      "bg": "Аз в гру́пата ли съм сега́?",
+      "ru": "Я сейчас в группе?",
+      "questionIds": [
+        "vm-sam-present-question-p1sg-e2-ru-bg",
+        "vm-sam-present-question-p1sg-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p1sg-e3",
+      "formId": "vm-sam-present-question-p1sg",
+      "cellId": "vm-sam-present-question",
+      "personId": "p1sg",
+      "contextId": "team",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Состав команды.",
+      "bg": "Аз в отбо́ра ли съм сега́?",
+      "ru": "Я сейчас в команде?",
+      "questionIds": [
+        "vm-sam-present-question-p1sg-e3-ru-bg",
+        "vm-sam-present-question-p1sg-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2sg-e1",
+      "formId": "vm-sam-present-question-p2sg",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2sg",
+      "contextId": "rehearsal",
+      "contextRu": "Один собеседник, обращение на «ты». Музыкальная репетиция.",
+      "bg": "Ти на репети́ция ли си сега́?",
+      "ru": "Ты сейчас на репетиции?",
+      "questionIds": [
+        "vm-sam-present-question-p2sg-e1-ru-bg",
+        "vm-sam-present-question-p2sg-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2sg-e2",
+      "formId": "vm-sam-present-question-p2sg",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2sg",
+      "contextId": "list",
+      "contextRu": "Один собеседник, обращение на «ты». Список участников.",
+      "bg": "Ти в спи́съка ли си сега́?",
+      "ru": "Ты сейчас в списке?",
+      "questionIds": [
+        "vm-sam-present-question-p2sg-e2-ru-bg",
+        "vm-sam-present-question-p2sg-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2sg-e3",
+      "formId": "vm-sam-present-question-p2sg",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2sg",
+      "contextId": "group",
+      "contextRu": "Один собеседник, обращение на «ты». Состав учебной группы.",
+      "bg": "Ти в гру́пата ли си сега́?",
+      "ru": "Ты сейчас в группе?",
+      "questionIds": [
+        "vm-sam-present-question-p2sg-e3-ru-bg",
+        "vm-sam-present-question-p2sg-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-m-e1",
+      "formId": "vm-sam-present-question-p3sg-m",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-m",
+      "contextId": "group",
+      "contextRu": "Речь о мужчине. Состав учебной группы.",
+      "bg": "Той в гру́пата ли е сега́?",
+      "ru": "Он сейчас в группе?",
+      "questionIds": [
+        "vm-sam-present-question-p3sg-m-e1-ru-bg",
+        "vm-sam-present-question-p3sg-m-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-m-e2",
+      "formId": "vm-sam-present-question-p3sg-m",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-m",
+      "contextId": "team",
+      "contextRu": "Речь о мужчине. Состав команды.",
+      "bg": "Той в отбо́ра ли е сега́?",
+      "ru": "Он сейчас в команде?",
+      "questionIds": [
+        "vm-sam-present-question-p3sg-m-e2-ru-bg",
+        "vm-sam-present-question-p3sg-m-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-m-e3",
+      "formId": "vm-sam-present-question-p3sg-m",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-m",
+      "contextId": "home",
+      "contextRu": "Речь о мужчине. Местонахождение дома.",
+      "bg": "Той вкъ́щи ли е сега́?",
+      "ru": "Он сейчас дома?",
+      "questionIds": [
+        "vm-sam-present-question-p3sg-m-e3-ru-bg",
+        "vm-sam-present-question-p3sg-m-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-f-e1",
+      "formId": "vm-sam-present-question-p3sg-f",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-f",
+      "contextId": "home",
+      "contextRu": "Речь о женщине. Местонахождение дома.",
+      "bg": "Тя вкъ́щи ли е сега́?",
+      "ru": "Она сейчас дома?",
+      "questionIds": [
+        "vm-sam-present-question-p3sg-f-e1-ru-bg",
+        "vm-sam-present-question-p3sg-f-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-f-e2",
+      "formId": "vm-sam-present-question-p3sg-f",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-f",
+      "contextId": "here",
+      "contextRu": "Речь о женщине. Место, где находится говорящий.",
+      "bg": "Тя тук ли е сега́?",
+      "ru": "Она сейчас здесь?",
+      "questionIds": [
+        "vm-sam-present-question-p3sg-f-e2-ru-bg",
+        "vm-sam-present-question-p3sg-f-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-f-e3",
+      "formId": "vm-sam-present-question-p3sg-f",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-f",
+      "contextId": "there",
+      "contextRu": "Речь о женщине. Речь об уже названном месте.",
+      "bg": "Тя там ли е сега́?",
+      "ru": "Она сейчас там?",
+      "questionIds": [
+        "vm-sam-present-question-p3sg-f-e3-ru-bg",
+        "vm-sam-present-question-p3sg-f-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-n-e1",
+      "formId": "vm-sam-present-question-p3sg-n",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-n",
+      "contextId": "there",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Речь об уже названном месте.",
+      "bg": "То там ли е сега́?",
+      "ru": "Оно сейчас там?",
+      "questionIds": [
+        "vm-sam-present-question-p3sg-n-e1-ru-bg",
+        "vm-sam-present-question-p3sg-n-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-n-e2",
+      "formId": "vm-sam-present-question-p3sg-n",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-n",
+      "contextId": "table",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо лежит на столе.",
+      "bg": "То на ма́сата ли е сега́?",
+      "ru": "Оно сейчас на столе?",
+      "questionIds": [
+        "vm-sam-present-question-p3sg-n-e2-ru-bg",
+        "vm-sam-present-question-p3sg-n-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-n-e3",
+      "formId": "vm-sam-present-question-p3sg-n",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-n",
+      "contextId": "folder",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.",
+      "bg": "То в па́пката ли е сега́?",
+      "ru": "Оно сейчас в папке?",
+      "questionIds": [
+        "vm-sam-present-question-p3sg-n-e3-ru-bg",
+        "vm-sam-present-question-p3sg-n-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p1pl-e1",
+      "formId": "vm-sam-present-question-p1pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p1pl",
+      "contextId": "lesson",
+      "contextRu": "Говорящий и другие люди. Занятие, расписание.",
+      "bg": "Ни́е на уро́к ли сме сега́?",
+      "ru": "Мы сейчас на уроке?",
+      "questionIds": [
+        "vm-sam-present-question-p1pl-e1-ru-bg",
+        "vm-sam-present-question-p1pl-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p1pl-e2",
+      "formId": "vm-sam-present-question-p1pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p1pl",
+      "contextId": "rehearsal",
+      "contextRu": "Говорящий и другие люди. Музыкальная репетиция.",
+      "bg": "Ни́е на репети́ция ли сме сега́?",
+      "ru": "Мы сейчас на репетиции?",
+      "questionIds": [
+        "vm-sam-present-question-p1pl-e2-ru-bg",
+        "vm-sam-present-question-p1pl-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p1pl-e3",
+      "formId": "vm-sam-present-question-p1pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p1pl",
+      "contextId": "list",
+      "contextRu": "Говорящий и другие люди. Список участников.",
+      "bg": "Ни́е в спи́съка ли сме сега́?",
+      "ru": "Мы сейчас в списке?",
+      "questionIds": [
+        "vm-sam-present-question-p1pl-e3-ru-bg",
+        "vm-sam-present-question-p1pl-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2pl-e1",
+      "formId": "vm-sam-present-question-p2pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2pl",
+      "contextId": "list",
+      "contextRu": "Несколько собеседников. Список участников.",
+      "bg": "Ви́е в спи́съка ли сте сега́?",
+      "ru": "Вы сейчас в списке?",
+      "questionIds": [
+        "vm-sam-present-question-p2pl-e1-ru-bg",
+        "vm-sam-present-question-p2pl-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2pl-e2",
+      "formId": "vm-sam-present-question-p2pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2pl",
+      "contextId": "group",
+      "contextRu": "Несколько собеседников. Состав учебной группы.",
+      "bg": "Ви́е в гру́пата ли сте сега́?",
+      "ru": "Вы сейчас в группе?",
+      "questionIds": [
+        "vm-sam-present-question-p2pl-e2-ru-bg",
+        "vm-sam-present-question-p2pl-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2pl-e3",
+      "formId": "vm-sam-present-question-p2pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2pl",
+      "contextId": "team",
+      "contextRu": "Несколько собеседников. Состав команды.",
+      "bg": "Ви́е в отбо́ра ли сте сега́?",
+      "ru": "Вы сейчас в команде?",
+      "questionIds": [
+        "vm-sam-present-question-p2pl-e3-ru-bg",
+        "vm-sam-present-question-p2pl-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3pl-e1",
+      "formId": "vm-sam-present-question-p3pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3pl",
+      "contextId": "team",
+      "contextRu": "Речь о нескольких людях. Состав команды.",
+      "bg": "Те в отбо́ра ли са сега́?",
+      "ru": "Они сейчас в команде?",
+      "questionIds": [
+        "vm-sam-present-question-p3pl-e1-ru-bg",
+        "vm-sam-present-question-p3pl-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3pl-e2",
+      "formId": "vm-sam-present-question-p3pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3pl",
+      "contextId": "home",
+      "contextRu": "Речь о нескольких людях. Местонахождение дома.",
+      "bg": "Те вкъ́щи ли са сега́?",
+      "ru": "Они сейчас дома?",
+      "questionIds": [
+        "vm-sam-present-question-p3pl-e2-ru-bg",
+        "vm-sam-present-question-p3pl-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3pl-e3",
+      "formId": "vm-sam-present-question-p3pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3pl",
+      "contextId": "here",
+      "contextRu": "Речь о нескольких людях. Место, где находится говорящий.",
+      "bg": "Те тук ли са сега́?",
+      "ru": "Они сейчас здесь?",
+      "questionIds": [
+        "vm-sam-present-question-p3pl-e3-ru-bg",
+        "vm-sam-present-question-p3pl-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2pol-e1",
+      "formId": "vm-sam-present-question-p2pol",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2pol",
+      "contextId": "here",
+      "contextRu": "Вежливое обращение к одному собеседнику. Место, где находится говорящий.",
+      "bg": "Ви́е тук ли сте сега́?",
+      "ru": "Вы сейчас здесь?",
+      "questionIds": [
+        "vm-sam-present-question-p2pol-e1-ru-bg",
+        "vm-sam-present-question-p2pol-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2pol-e2",
+      "formId": "vm-sam-present-question-p2pol",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2pol",
+      "contextId": "there",
+      "contextRu": "Вежливое обращение к одному собеседнику. Речь об уже названном месте.",
+      "bg": "Ви́е там ли сте сега́?",
+      "ru": "Вы сейчас там?",
+      "questionIds": [
+        "vm-sam-present-question-p2pol-e2-ru-bg",
+        "vm-sam-present-question-p2pol-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2pol-e3",
+      "formId": "vm-sam-present-question-p2pol",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2pol",
+      "contextId": "sofia",
+      "contextRu": "Вежливое обращение к одному собеседнику. Местонахождение в городе.",
+      "bg": "Ви́е в Со́фия ли сте сега́?",
+      "ru": "Вы сейчас в Софии?",
+      "questionIds": [
+        "vm-sam-present-question-p2pol-e3-ru-bg",
+        "vm-sam-present-question-p2pol-e3-bg-ru"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "vm-sam-present-question-p1sg-e1-ru-bg",
+      "exampleId": "vm-sam-present-question-p1sg-e1",
+      "formId": "vm-sam-present-question-p1sg",
+      "cellId": "vm-sam-present-question",
+      "personId": "p1sg",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Список участников.",
+      "sourceText": "Я сейчас в списке?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Я сейчас в списке? [Контекст: Говорящий о себе; род определяется ситуацией. Список участников.]",
+      "answers": [
+        "Аз в спи́съка ли съм сега́?",
+        "Аз в списъка ли съм сега?",
+        "Аз сега́ в спи́съка ли съм?",
+        "Аз сега в списъка ли съм?",
+        "Сега́ аз в спи́съка ли съм?",
+        "Сега аз в списъка ли съм?",
+        "В спи́съка ли съм сега́?",
+        "В списъка ли съм сега?",
+        "Сега́ в спи́съка ли съм?",
+        "Сега в списъка ли съм?"
+      ],
+      "options": [
+        "Аз в спи́съка ли си сега́?",
+        "Аз ще бъ́да ли в спи́съка у́тре?",
+        "Аз бях ли в спи́съка вче́ра?",
+        "Аз в спи́съка ли съм сега́?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p1sg-e1-bg-ru",
+      "exampleId": "vm-sam-present-question-p1sg-e1",
+      "formId": "vm-sam-present-question-p1sg",
+      "cellId": "vm-sam-present-question",
+      "personId": "p1sg",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Список участников.",
+      "sourceText": "Аз в спи́съка ли съм сега́?",
+      "prompt": "Переведи на русский: Аз в спи́съка ли съм сега́? [Контекст: Говорящий о себе; род определяется ситуацией. Список участников.]",
+      "answers": [
+        "Я сейчас в списке?",
+        "Я в списке сейчас?",
+        "Сейчас я в списке?",
+        "В списке ли я сейчас?"
+      ],
+      "options": [
+        "Я завтра буду в списке?",
+        "Я вчера был в списке?",
+        "Я сейчас дома?",
+        "Я сейчас в списке?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p1sg-e2-ru-bg",
+      "exampleId": "vm-sam-present-question-p1sg-e2",
+      "formId": "vm-sam-present-question-p1sg",
+      "cellId": "vm-sam-present-question",
+      "personId": "p1sg",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Состав учебной группы.",
+      "sourceText": "Я сейчас в группе?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Я сейчас в группе? [Контекст: Говорящий о себе; род определяется ситуацией. Состав учебной группы.]",
+      "answers": [
+        "Аз в гру́пата ли съм сега́?",
+        "Аз в групата ли съм сега?",
+        "Аз сега́ в гру́пата ли съм?",
+        "Аз сега в групата ли съм?",
+        "Сега́ аз в гру́пата ли съм?",
+        "Сега аз в групата ли съм?",
+        "В гру́пата ли съм сега́?",
+        "В групата ли съм сега?",
+        "Сега́ в гру́пата ли съм?",
+        "Сега в групата ли съм?"
+      ],
+      "options": [
+        "Аз ще бъ́да ли в гру́пата у́тре?",
+        "Аз бях ли в гру́пата вче́ра?",
+        "Аз в гру́пата ли съм сега́?",
+        "Аз в гру́пата ли си сега́?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p1sg-e2-bg-ru",
+      "exampleId": "vm-sam-present-question-p1sg-e2",
+      "formId": "vm-sam-present-question-p1sg",
+      "cellId": "vm-sam-present-question",
+      "personId": "p1sg",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Состав учебной группы.",
+      "sourceText": "Аз в гру́пата ли съм сега́?",
+      "prompt": "Переведи на русский: Аз в гру́пата ли съм сега́? [Контекст: Говорящий о себе; род определяется ситуацией. Состав учебной группы.]",
+      "answers": [
+        "Я сейчас в группе?",
+        "Я в группе сейчас?",
+        "Сейчас я в группе?",
+        "В группе ли я сейчас?"
+      ],
+      "options": [
+        "Я вчера была в группе?",
+        "Я сейчас дома?",
+        "Я сейчас в группе?",
+        "Я завтра буду в группе?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p1sg-e3-ru-bg",
+      "exampleId": "vm-sam-present-question-p1sg-e3",
+      "formId": "vm-sam-present-question-p1sg",
+      "cellId": "vm-sam-present-question",
+      "personId": "p1sg",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Состав команды.",
+      "sourceText": "Я сейчас в команде?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Я сейчас в команде? [Контекст: Говорящий о себе; род определяется ситуацией. Состав команды.]",
+      "answers": [
+        "Аз в отбо́ра ли съм сега́?",
+        "Аз в отбора ли съм сега?",
+        "Аз сега́ в отбо́ра ли съм?",
+        "Аз сега в отбора ли съм?",
+        "Сега́ аз в отбо́ра ли съм?",
+        "Сега аз в отбора ли съм?",
+        "В отбо́ра ли съм сега́?",
+        "В отбора ли съм сега?",
+        "Сега́ в отбо́ра ли съм?",
+        "Сега в отбора ли съм?"
+      ],
+      "options": [
+        "Аз бях ли в отбо́ра вче́ра?",
+        "Аз в отбо́ра ли съм сега́?",
+        "Аз в отбо́ра ли си сега́?",
+        "Аз ще бъ́да ли в отбо́ра у́тре?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p1sg-e3-bg-ru",
+      "exampleId": "vm-sam-present-question-p1sg-e3",
+      "formId": "vm-sam-present-question-p1sg",
+      "cellId": "vm-sam-present-question",
+      "personId": "p1sg",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Состав команды.",
+      "sourceText": "Аз в отбо́ра ли съм сега́?",
+      "prompt": "Переведи на русский: Аз в отбо́ра ли съм сега́? [Контекст: Говорящий о себе; род определяется ситуацией. Состав команды.]",
+      "answers": [
+        "Я сейчас в команде?",
+        "Я в команде сейчас?",
+        "Сейчас я в команде?",
+        "В команде ли я сейчас?"
+      ],
+      "options": [
+        "Я сейчас дома?",
+        "Я сейчас в команде?",
+        "Я завтра буду в команде?",
+        "Я вчера был в команде?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2sg-e1-ru-bg",
+      "exampleId": "vm-sam-present-question-p2sg-e1",
+      "formId": "vm-sam-present-question-p2sg",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2sg",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Один собеседник, обращение на «ты». Музыкальная репетиция.",
+      "sourceText": "Ты сейчас на репетиции?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Ты сейчас на репетиции? [Контекст: Один собеседник, обращение на «ты». Музыкальная репетиция.]",
+      "answers": [
+        "Ти на репети́ция ли си сега́?",
+        "Ти на репетиция ли си сега?",
+        "Ти сега́ на репети́ция ли си?",
+        "Ти сега на репетиция ли си?",
+        "Сега́ ти на репети́ция ли си?",
+        "Сега ти на репетиция ли си?",
+        "На репети́ция ли си сега́?",
+        "На репетиция ли си сега?",
+        "Сега́ на репети́ция ли си?",
+        "Сега на репетиция ли си?"
+      ],
+      "options": [
+        "Ти на репети́ция ли си сега́?",
+        "Ти на репети́ция ли съм сега́?",
+        "Ти ще бъ́деш ли на репети́ция у́тре?",
+        "Ти бе́ше ли на репети́ция вче́ра?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2sg-e1-bg-ru",
+      "exampleId": "vm-sam-present-question-p2sg-e1",
+      "formId": "vm-sam-present-question-p2sg",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2sg",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Один собеседник, обращение на «ты». Музыкальная репетиция.",
+      "sourceText": "Ти на репети́ция ли си сега́?",
+      "prompt": "Переведи на русский: Ти на репети́ция ли си сега́? [Контекст: Один собеседник, обращение на «ты». Музыкальная репетиция.]",
+      "answers": [
+        "Ты сейчас на репетиции?",
+        "Ты на репетиции сейчас?",
+        "Сейчас ты на репетиции?",
+        "На репетиции ли ты сейчас?"
+      ],
+      "options": [
+        "Ты сейчас на репетиции?",
+        "Ты завтра будешь на репетиции?",
+        "Ты вчера был на репетиции?",
+        "Ты сейчас дома?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2sg-e2-ru-bg",
+      "exampleId": "vm-sam-present-question-p2sg-e2",
+      "formId": "vm-sam-present-question-p2sg",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2sg",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Один собеседник, обращение на «ты». Список участников.",
+      "sourceText": "Ты сейчас в списке?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Ты сейчас в списке? [Контекст: Один собеседник, обращение на «ты». Список участников.]",
+      "answers": [
+        "Ти в спи́съка ли си сега́?",
+        "Ти в списъка ли си сега?",
+        "Ти сега́ в спи́съка ли си?",
+        "Ти сега в списъка ли си?",
+        "Сега́ ти в спи́съка ли си?",
+        "Сега ти в списъка ли си?",
+        "В спи́съка ли си сега́?",
+        "В списъка ли си сега?",
+        "Сега́ в спи́съка ли си?",
+        "Сега в списъка ли си?"
+      ],
+      "options": [
+        "Ти в спи́съка ли съм сега́?",
+        "Ти ще бъ́деш ли в спи́съка у́тре?",
+        "Ти бе́ше ли в спи́съка вче́ра?",
+        "Ти в спи́съка ли си сега́?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2sg-e2-bg-ru",
+      "exampleId": "vm-sam-present-question-p2sg-e2",
+      "formId": "vm-sam-present-question-p2sg",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2sg",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Один собеседник, обращение на «ты». Список участников.",
+      "sourceText": "Ти в спи́съка ли си сега́?",
+      "prompt": "Переведи на русский: Ти в спи́съка ли си сега́? [Контекст: Один собеседник, обращение на «ты». Список участников.]",
+      "answers": [
+        "Ты сейчас в списке?",
+        "Ты в списке сейчас?",
+        "Сейчас ты в списке?",
+        "В списке ли ты сейчас?"
+      ],
+      "options": [
+        "Ты завтра будешь в списке?",
+        "Ты вчера была в списке?",
+        "Ты сейчас дома?",
+        "Ты сейчас в списке?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2sg-e3-ru-bg",
+      "exampleId": "vm-sam-present-question-p2sg-e3",
+      "formId": "vm-sam-present-question-p2sg",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2sg",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Один собеседник, обращение на «ты». Состав учебной группы.",
+      "sourceText": "Ты сейчас в группе?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Ты сейчас в группе? [Контекст: Один собеседник, обращение на «ты». Состав учебной группы.]",
+      "answers": [
+        "Ти в гру́пата ли си сега́?",
+        "Ти в групата ли си сега?",
+        "Ти сега́ в гру́пата ли си?",
+        "Ти сега в групата ли си?",
+        "Сега́ ти в гру́пата ли си?",
+        "Сега ти в групата ли си?",
+        "В гру́пата ли си сега́?",
+        "В групата ли си сега?",
+        "Сега́ в гру́пата ли си?",
+        "Сега в групата ли си?"
+      ],
+      "options": [
+        "Ти ще бъ́деш ли в гру́пата у́тре?",
+        "Ти бе́ше ли в гру́пата вче́ра?",
+        "Ти в гру́пата ли си сега́?",
+        "Ти в гру́пата ли съм сега́?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2sg-e3-bg-ru",
+      "exampleId": "vm-sam-present-question-p2sg-e3",
+      "formId": "vm-sam-present-question-p2sg",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2sg",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Один собеседник, обращение на «ты». Состав учебной группы.",
+      "sourceText": "Ти в гру́пата ли си сега́?",
+      "prompt": "Переведи на русский: Ти в гру́пата ли си сега́? [Контекст: Один собеседник, обращение на «ты». Состав учебной группы.]",
+      "answers": [
+        "Ты сейчас в группе?",
+        "Ты в группе сейчас?",
+        "Сейчас ты в группе?",
+        "В группе ли ты сейчас?"
+      ],
+      "options": [
+        "Ты вчера был в группе?",
+        "Ты сейчас дома?",
+        "Ты сейчас в группе?",
+        "Ты завтра будешь в группе?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-m-e1-ru-bg",
+      "exampleId": "vm-sam-present-question-p3sg-m-e1",
+      "formId": "vm-sam-present-question-p3sg-m",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-m",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о мужчине. Состав учебной группы.",
+      "sourceText": "Он сейчас в группе?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Он сейчас в группе? [Контекст: Речь о мужчине. Состав учебной группы.]",
+      "answers": [
+        "Той в гру́пата ли е сега́?",
+        "Той в групата ли е сега?",
+        "Той сега́ в гру́пата ли е?",
+        "Той сега в групата ли е?",
+        "Сега́ той в гру́пата ли е?",
+        "Сега той в групата ли е?",
+        "В гру́пата ли е сега́?",
+        "В групата ли е сега?",
+        "Сега́ в гру́пата ли е?",
+        "Сега в групата ли е?"
+      ],
+      "options": [
+        "Той бе́ше ли в гру́пата вче́ра?",
+        "Той в гру́пата ли е сега́?",
+        "Той в гру́пата ли съм сега́?",
+        "Той ще бъ́де ли в гру́пата у́тре?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-m-e1-bg-ru",
+      "exampleId": "vm-sam-present-question-p3sg-m-e1",
+      "formId": "vm-sam-present-question-p3sg-m",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-m",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о мужчине. Состав учебной группы.",
+      "sourceText": "Той в гру́пата ли е сега́?",
+      "prompt": "Переведи на русский: Той в гру́пата ли е сега́? [Контекст: Речь о мужчине. Состав учебной группы.]",
+      "answers": [
+        "Он сейчас в группе?",
+        "Он в группе сейчас?",
+        "Сейчас он в группе?",
+        "В группе ли он сейчас?"
+      ],
+      "options": [
+        "Он сейчас дома?",
+        "Он сейчас в группе?",
+        "Он завтра будет в группе?",
+        "Он вчера был в группе?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-m-e2-ru-bg",
+      "exampleId": "vm-sam-present-question-p3sg-m-e2",
+      "formId": "vm-sam-present-question-p3sg-m",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-m",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о мужчине. Состав команды.",
+      "sourceText": "Он сейчас в команде?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Он сейчас в команде? [Контекст: Речь о мужчине. Состав команды.]",
+      "answers": [
+        "Той в отбо́ра ли е сега́?",
+        "Той в отбора ли е сега?",
+        "Той сега́ в отбо́ра ли е?",
+        "Той сега в отбора ли е?",
+        "Сега́ той в отбо́ра ли е?",
+        "Сега той в отбора ли е?",
+        "В отбо́ра ли е сега́?",
+        "В отбора ли е сега?",
+        "Сега́ в отбо́ра ли е?",
+        "Сега в отбора ли е?"
+      ],
+      "options": [
+        "Той в отбо́ра ли е сега́?",
+        "Той в отбо́ра ли съм сега́?",
+        "Той ще бъ́де ли в отбо́ра у́тре?",
+        "Той бе́ше ли в отбо́ра вче́ра?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-m-e2-bg-ru",
+      "exampleId": "vm-sam-present-question-p3sg-m-e2",
+      "formId": "vm-sam-present-question-p3sg-m",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-m",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о мужчине. Состав команды.",
+      "sourceText": "Той в отбо́ра ли е сега́?",
+      "prompt": "Переведи на русский: Той в отбо́ра ли е сега́? [Контекст: Речь о мужчине. Состав команды.]",
+      "answers": [
+        "Он сейчас в команде?",
+        "Он в команде сейчас?",
+        "Сейчас он в команде?",
+        "В команде ли он сейчас?"
+      ],
+      "options": [
+        "Он сейчас в команде?",
+        "Он завтра будет в команде?",
+        "Он вчера был в команде?",
+        "Он сейчас дома?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-m-e3-ru-bg",
+      "exampleId": "vm-sam-present-question-p3sg-m-e3",
+      "formId": "vm-sam-present-question-p3sg-m",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-m",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о мужчине. Местонахождение дома.",
+      "sourceText": "Он сейчас дома?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Он сейчас дома? [Контекст: Речь о мужчине. Местонахождение дома.]",
+      "answers": [
+        "Той вкъ́щи ли е сега́?",
+        "Той вкъщи ли е сега?",
+        "Той сега́ вкъ́щи ли е?",
+        "Той сега вкъщи ли е?",
+        "Сега́ той вкъ́щи ли е?",
+        "Сега той вкъщи ли е?",
+        "Вкъ́щи ли е сега́?",
+        "Вкъщи ли е сега?",
+        "Сега́ вкъ́щи ли е?",
+        "Сега вкъщи ли е?"
+      ],
+      "options": [
+        "Той вкъ́щи ли съм сега́?",
+        "Той ще бъ́де ли вкъ́щи у́тре?",
+        "Той бе́ше ли вкъ́щи вче́ра?",
+        "Той вкъ́щи ли е сега́?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-m-e3-bg-ru",
+      "exampleId": "vm-sam-present-question-p3sg-m-e3",
+      "formId": "vm-sam-present-question-p3sg-m",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-m",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о мужчине. Местонахождение дома.",
+      "sourceText": "Той вкъ́щи ли е сега́?",
+      "prompt": "Переведи на русский: Той вкъ́щи ли е сега́? [Контекст: Речь о мужчине. Местонахождение дома.]",
+      "answers": [
+        "Он сейчас дома?",
+        "Он дома сейчас?",
+        "Сейчас он дома?",
+        "Дома ли он сейчас?"
+      ],
+      "options": [
+        "Он завтра будет дома?",
+        "Он вчера был дома?",
+        "Он сейчас здесь?",
+        "Он сейчас дома?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-f-e1-ru-bg",
+      "exampleId": "vm-sam-present-question-p3sg-f-e1",
+      "formId": "vm-sam-present-question-p3sg-f",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-f",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о женщине. Местонахождение дома.",
+      "sourceText": "Она сейчас дома?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Она сейчас дома? [Контекст: Речь о женщине. Местонахождение дома.]",
+      "answers": [
+        "Тя вкъ́щи ли е сега́?",
+        "Тя вкъщи ли е сега?",
+        "Тя сега́ вкъ́щи ли е?",
+        "Тя сега вкъщи ли е?",
+        "Сега́ тя вкъ́щи ли е?",
+        "Сега тя вкъщи ли е?",
+        "Вкъ́щи ли е сега́?",
+        "Вкъщи ли е сега?",
+        "Сега́ вкъ́щи ли е?",
+        "Сега вкъщи ли е?"
+      ],
+      "options": [
+        "Тя ще бъ́де ли вкъ́щи у́тре?",
+        "Тя бе́ше ли вкъ́щи вче́ра?",
+        "Тя вкъ́щи ли е сега́?",
+        "Тя вкъ́щи ли съм сега́?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-f-e1-bg-ru",
+      "exampleId": "vm-sam-present-question-p3sg-f-e1",
+      "formId": "vm-sam-present-question-p3sg-f",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-f",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о женщине. Местонахождение дома.",
+      "sourceText": "Тя вкъ́щи ли е сега́?",
+      "prompt": "Переведи на русский: Тя вкъ́щи ли е сега́? [Контекст: Речь о женщине. Местонахождение дома.]",
+      "answers": [
+        "Она сейчас дома?",
+        "Она дома сейчас?",
+        "Сейчас она дома?",
+        "Дома ли она сейчас?"
+      ],
+      "options": [
+        "Она вчера была дома?",
+        "Она сейчас здесь?",
+        "Она сейчас дома?",
+        "Она завтра будет дома?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-f-e2-ru-bg",
+      "exampleId": "vm-sam-present-question-p3sg-f-e2",
+      "formId": "vm-sam-present-question-p3sg-f",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-f",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о женщине. Место, где находится говорящий.",
+      "sourceText": "Она сейчас здесь?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Она сейчас здесь? [Контекст: Речь о женщине. Место, где находится говорящий.]",
+      "answers": [
+        "Тя тук ли е сега́?",
+        "Тя тук ли е сега?",
+        "Тя сега́ тук ли е?",
+        "Тя сега тук ли е?",
+        "Сега́ тя тук ли е?",
+        "Сега тя тук ли е?",
+        "Тук ли е сега́?",
+        "Тук ли е сега?",
+        "Сега́ тук ли е?",
+        "Сега тук ли е?"
+      ],
+      "options": [
+        "Тя бе́ше ли тук вче́ра?",
+        "Тя тук ли е сега́?",
+        "Тя тук ли съм сега́?",
+        "Тя ще бъ́де ли тук у́тре?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-f-e2-bg-ru",
+      "exampleId": "vm-sam-present-question-p3sg-f-e2",
+      "formId": "vm-sam-present-question-p3sg-f",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-f",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о женщине. Место, где находится говорящий.",
+      "sourceText": "Тя тук ли е сега́?",
+      "prompt": "Переведи на русский: Тя тук ли е сега́? [Контекст: Речь о женщине. Место, где находится говорящий.]",
+      "answers": [
+        "Она сейчас здесь?",
+        "Она здесь сейчас?",
+        "Сейчас она здесь?",
+        "Здесь ли она сейчас?"
+      ],
+      "options": [
+        "Она сейчас дома?",
+        "Она сейчас здесь?",
+        "Она завтра будет здесь?",
+        "Она вчера была здесь?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-f-e3-ru-bg",
+      "exampleId": "vm-sam-present-question-p3sg-f-e3",
+      "formId": "vm-sam-present-question-p3sg-f",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-f",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о женщине. Речь об уже названном месте.",
+      "sourceText": "Она сейчас там?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Она сейчас там? [Контекст: Речь о женщине. Речь об уже названном месте.]",
+      "answers": [
+        "Тя там ли е сега́?",
+        "Тя там ли е сега?",
+        "Тя сега́ там ли е?",
+        "Тя сега там ли е?",
+        "Сега́ тя там ли е?",
+        "Сега тя там ли е?",
+        "Там ли е сега́?",
+        "Там ли е сега?",
+        "Сега́ там ли е?",
+        "Сега там ли е?"
+      ],
+      "options": [
+        "Тя там ли е сега́?",
+        "Тя там ли съм сега́?",
+        "Тя ще бъ́де ли там у́тре?",
+        "Тя бе́ше ли там вче́ра?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-f-e3-bg-ru",
+      "exampleId": "vm-sam-present-question-p3sg-f-e3",
+      "formId": "vm-sam-present-question-p3sg-f",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-f",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о женщине. Речь об уже названном месте.",
+      "sourceText": "Тя там ли е сега́?",
+      "prompt": "Переведи на русский: Тя там ли е сега́? [Контекст: Речь о женщине. Речь об уже названном месте.]",
+      "answers": [
+        "Она сейчас там?",
+        "Она там сейчас?",
+        "Сейчас она там?",
+        "Там ли она сейчас?"
+      ],
+      "options": [
+        "Она сейчас там?",
+        "Она завтра будет там?",
+        "Она вчера была там?",
+        "Она сейчас дома?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-n-e1-ru-bg",
+      "exampleId": "vm-sam-present-question-p3sg-n-e1",
+      "formId": "vm-sam-present-question-p3sg-n",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-n",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Речь об уже названном месте.",
+      "sourceText": "Оно сейчас там?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Оно сейчас там? [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Речь об уже названном месте.]",
+      "answers": [
+        "То там ли е сега́?",
+        "То там ли е сега?",
+        "То сега́ там ли е?",
+        "То сега там ли е?",
+        "Сега́ то там ли е?",
+        "Сега то там ли е?",
+        "Там ли е сега́?",
+        "Там ли е сега?",
+        "Сега́ там ли е?",
+        "Сега там ли е?"
+      ],
+      "options": [
+        "То ще бъ́де ли там у́тре?",
+        "То бе́ше ли там вче́ра?",
+        "То там ли е сега́?",
+        "То там ли съм сега́?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-n-e1-bg-ru",
+      "exampleId": "vm-sam-present-question-p3sg-n-e1",
+      "formId": "vm-sam-present-question-p3sg-n",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-n",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Речь об уже названном месте.",
+      "sourceText": "То там ли е сега́?",
+      "prompt": "Переведи на русский: То там ли е сега́? [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Речь об уже названном месте.]",
+      "answers": [
+        "Оно сейчас там?",
+        "Оно там сейчас?",
+        "Сейчас оно там?",
+        "Там ли оно сейчас?"
+      ],
+      "options": [
+        "Оно вчера было там?",
+        "Оно сейчас здесь?",
+        "Оно сейчас там?",
+        "Оно завтра будет там?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-n-e2-ru-bg",
+      "exampleId": "vm-sam-present-question-p3sg-n-e2",
+      "formId": "vm-sam-present-question-p3sg-n",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-n",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо лежит на столе.",
+      "sourceText": "Оно сейчас на столе?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Оно сейчас на столе? [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Письмо лежит на столе.]",
+      "answers": [
+        "То на ма́сата ли е сега́?",
+        "То на масата ли е сега?",
+        "То сега́ на ма́сата ли е?",
+        "То сега на масата ли е?",
+        "Сега́ то на ма́сата ли е?",
+        "Сега то на масата ли е?",
+        "На ма́сата ли е сега́?",
+        "На масата ли е сега?",
+        "Сега́ на ма́сата ли е?",
+        "Сега на масата ли е?"
+      ],
+      "options": [
+        "То бе́ше ли на ма́сата вче́ра?",
+        "То на ма́сата ли е сега́?",
+        "То на ма́сата ли съм сега́?",
+        "То ще бъ́де ли на ма́сата у́тре?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-n-e2-bg-ru",
+      "exampleId": "vm-sam-present-question-p3sg-n-e2",
+      "formId": "vm-sam-present-question-p3sg-n",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-n",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо лежит на столе.",
+      "sourceText": "То на ма́сата ли е сега́?",
+      "prompt": "Переведи на русский: То на ма́сата ли е сега́? [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Письмо лежит на столе.]",
+      "answers": [
+        "Оно сейчас на столе?",
+        "Оно на столе сейчас?",
+        "Сейчас оно на столе?",
+        "На столе ли оно сейчас?"
+      ],
+      "options": [
+        "Оно сейчас здесь?",
+        "Оно сейчас на столе?",
+        "Оно завтра будет на столе?",
+        "Оно вчера было на столе?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-n-e3-ru-bg",
+      "exampleId": "vm-sam-present-question-p3sg-n-e3",
+      "formId": "vm-sam-present-question-p3sg-n",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-n",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.",
+      "sourceText": "Оно сейчас в папке?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Оно сейчас в папке? [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.]",
+      "answers": [
+        "То в па́пката ли е сега́?",
+        "То в папката ли е сега?",
+        "То сега́ в па́пката ли е?",
+        "То сега в папката ли е?",
+        "Сега́ то в па́пката ли е?",
+        "Сега то в папката ли е?",
+        "В па́пката ли е сега́?",
+        "В папката ли е сега?",
+        "Сега́ в па́пката ли е?",
+        "Сега в папката ли е?"
+      ],
+      "options": [
+        "То в па́пката ли е сега́?",
+        "То в па́пката ли съм сега́?",
+        "То ще бъ́де ли в па́пката у́тре?",
+        "То бе́ше ли в па́пката вче́ра?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3sg-n-e3-bg-ru",
+      "exampleId": "vm-sam-present-question-p3sg-n-e3",
+      "formId": "vm-sam-present-question-p3sg-n",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3sg-n",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.",
+      "sourceText": "То в па́пката ли е сега́?",
+      "prompt": "Переведи на русский: То в па́пката ли е сега́? [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.]",
+      "answers": [
+        "Оно сейчас в папке?",
+        "Оно в папке сейчас?",
+        "Сейчас оно в папке?",
+        "В папке ли оно сейчас?"
+      ],
+      "options": [
+        "Оно сейчас в папке?",
+        "Оно завтра будет в папке?",
+        "Оно вчера было в папке?",
+        "Оно сейчас здесь?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p1pl-e1-ru-bg",
+      "exampleId": "vm-sam-present-question-p1pl-e1",
+      "formId": "vm-sam-present-question-p1pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p1pl",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий и другие люди. Занятие, расписание.",
+      "sourceText": "Мы сейчас на уроке?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Мы сейчас на уроке? [Контекст: Говорящий и другие люди. Занятие, расписание.]",
+      "answers": [
+        "Ни́е на уро́к ли сме сега́?",
+        "Ние на урок ли сме сега?",
+        "Ни́е сега́ на уро́к ли сме?",
+        "Ние сега на урок ли сме?",
+        "Сега́ ни́е на уро́к ли сме?",
+        "Сега ние на урок ли сме?",
+        "На уро́к ли сме сега́?",
+        "На урок ли сме сега?",
+        "Сега́ на уро́к ли сме?",
+        "Сега на урок ли сме?"
+      ],
+      "options": [
+        "Ни́е на уро́к ли съм сега́?",
+        "Ни́е ще бъ́дем ли на уро́к у́тре?",
+        "Ни́е бя́хме ли на уро́к вче́ра?",
+        "Ни́е на уро́к ли сме сега́?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p1pl-e1-bg-ru",
+      "exampleId": "vm-sam-present-question-p1pl-e1",
+      "formId": "vm-sam-present-question-p1pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p1pl",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий и другие люди. Занятие, расписание.",
+      "sourceText": "Ни́е на уро́к ли сме сега́?",
+      "prompt": "Переведи на русский: Ни́е на уро́к ли сме сега́? [Контекст: Говорящий и другие люди. Занятие, расписание.]",
+      "answers": [
+        "Мы сейчас на уроке?",
+        "Мы на уроке сейчас?",
+        "Сейчас мы на уроке?",
+        "На уроке ли мы сейчас?"
+      ],
+      "options": [
+        "Мы завтра будем на уроке?",
+        "Мы вчера были на уроке?",
+        "Мы сейчас дома?",
+        "Мы сейчас на уроке?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p1pl-e2-ru-bg",
+      "exampleId": "vm-sam-present-question-p1pl-e2",
+      "formId": "vm-sam-present-question-p1pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p1pl",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий и другие люди. Музыкальная репетиция.",
+      "sourceText": "Мы сейчас на репетиции?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Мы сейчас на репетиции? [Контекст: Говорящий и другие люди. Музыкальная репетиция.]",
+      "answers": [
+        "Ни́е на репети́ция ли сме сега́?",
+        "Ние на репетиция ли сме сега?",
+        "Ни́е сега́ на репети́ция ли сме?",
+        "Ние сега на репетиция ли сме?",
+        "Сега́ ни́е на репети́ция ли сме?",
+        "Сега ние на репетиция ли сме?",
+        "На репети́ция ли сме сега́?",
+        "На репетиция ли сме сега?",
+        "Сега́ на репети́ция ли сме?",
+        "Сега на репетиция ли сме?"
+      ],
+      "options": [
+        "Ни́е ще бъ́дем ли на репети́ция у́тре?",
+        "Ни́е бя́хме ли на репети́ция вче́ра?",
+        "Ни́е на репети́ция ли сме сега́?",
+        "Ни́е на репети́ция ли съм сега́?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p1pl-e2-bg-ru",
+      "exampleId": "vm-sam-present-question-p1pl-e2",
+      "formId": "vm-sam-present-question-p1pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p1pl",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий и другие люди. Музыкальная репетиция.",
+      "sourceText": "Ни́е на репети́ция ли сме сега́?",
+      "prompt": "Переведи на русский: Ни́е на репети́ция ли сме сега́? [Контекст: Говорящий и другие люди. Музыкальная репетиция.]",
+      "answers": [
+        "Мы сейчас на репетиции?",
+        "Мы на репетиции сейчас?",
+        "Сейчас мы на репетиции?",
+        "На репетиции ли мы сейчас?"
+      ],
+      "options": [
+        "Мы вчера были на репетиции?",
+        "Мы сейчас дома?",
+        "Мы сейчас на репетиции?",
+        "Мы завтра будем на репетиции?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p1pl-e3-ru-bg",
+      "exampleId": "vm-sam-present-question-p1pl-e3",
+      "formId": "vm-sam-present-question-p1pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p1pl",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий и другие люди. Список участников.",
+      "sourceText": "Мы сейчас в списке?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Мы сейчас в списке? [Контекст: Говорящий и другие люди. Список участников.]",
+      "answers": [
+        "Ни́е в спи́съка ли сме сега́?",
+        "Ние в списъка ли сме сега?",
+        "Ни́е сега́ в спи́съка ли сме?",
+        "Ние сега в списъка ли сме?",
+        "Сега́ ни́е в спи́съка ли сме?",
+        "Сега ние в списъка ли сме?",
+        "В спи́съка ли сме сега́?",
+        "В списъка ли сме сега?",
+        "Сега́ в спи́съка ли сме?",
+        "Сега в списъка ли сме?"
+      ],
+      "options": [
+        "Ни́е бя́хме ли в спи́съка вче́ра?",
+        "Ни́е в спи́съка ли сме сега́?",
+        "Ни́е в спи́съка ли съм сега́?",
+        "Ни́е ще бъ́дем ли в спи́съка у́тре?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p1pl-e3-bg-ru",
+      "exampleId": "vm-sam-present-question-p1pl-e3",
+      "formId": "vm-sam-present-question-p1pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p1pl",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий и другие люди. Список участников.",
+      "sourceText": "Ни́е в спи́съка ли сме сега́?",
+      "prompt": "Переведи на русский: Ни́е в спи́съка ли сме сега́? [Контекст: Говорящий и другие люди. Список участников.]",
+      "answers": [
+        "Мы сейчас в списке?",
+        "Мы в списке сейчас?",
+        "Сейчас мы в списке?",
+        "В списке ли мы сейчас?"
+      ],
+      "options": [
+        "Мы сейчас дома?",
+        "Мы сейчас в списке?",
+        "Мы завтра будем в списке?",
+        "Мы вчера были в списке?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2pl-e1-ru-bg",
+      "exampleId": "vm-sam-present-question-p2pl-e1",
+      "formId": "vm-sam-present-question-p2pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2pl",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Несколько собеседников. Список участников.",
+      "sourceText": "Вы сейчас в списке?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Вы сейчас в списке? [Контекст: Несколько собеседников. Список участников.]",
+      "answers": [
+        "Ви́е в спи́съка ли сте сега́?",
+        "Вие в списъка ли сте сега?",
+        "Ви́е сега́ в спи́съка ли сте?",
+        "Вие сега в списъка ли сте?",
+        "Сега́ ви́е в спи́съка ли сте?",
+        "Сега вие в списъка ли сте?",
+        "В спи́съка ли сте сега́?",
+        "В списъка ли сте сега?",
+        "Сега́ в спи́съка ли сте?",
+        "Сега в списъка ли сте?"
+      ],
+      "options": [
+        "Ви́е в спи́съка ли сте сега́?",
+        "Ви́е в спи́съка ли съм сега́?",
+        "Ви́е ще бъ́дете ли в спи́съка у́тре?",
+        "Ви́е бя́хте ли в спи́съка вче́ра?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2pl-e1-bg-ru",
+      "exampleId": "vm-sam-present-question-p2pl-e1",
+      "formId": "vm-sam-present-question-p2pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2pl",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Несколько собеседников. Список участников.",
+      "sourceText": "Ви́е в спи́съка ли сте сега́?",
+      "prompt": "Переведи на русский: Ви́е в спи́съка ли сте сега́? [Контекст: Несколько собеседников. Список участников.]",
+      "answers": [
+        "Вы сейчас в списке?",
+        "Вы в списке сейчас?",
+        "Сейчас вы в списке?",
+        "В списке ли вы сейчас?"
+      ],
+      "options": [
+        "Вы сейчас в списке?",
+        "Вы завтра будете в списке?",
+        "Вы вчера были в списке?",
+        "Вы сейчас дома?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2pl-e2-ru-bg",
+      "exampleId": "vm-sam-present-question-p2pl-e2",
+      "formId": "vm-sam-present-question-p2pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2pl",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Несколько собеседников. Состав учебной группы.",
+      "sourceText": "Вы сейчас в группе?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Вы сейчас в группе? [Контекст: Несколько собеседников. Состав учебной группы.]",
+      "answers": [
+        "Ви́е в гру́пата ли сте сега́?",
+        "Вие в групата ли сте сега?",
+        "Ви́е сега́ в гру́пата ли сте?",
+        "Вие сега в групата ли сте?",
+        "Сега́ ви́е в гру́пата ли сте?",
+        "Сега вие в групата ли сте?",
+        "В гру́пата ли сте сега́?",
+        "В групата ли сте сега?",
+        "Сега́ в гру́пата ли сте?",
+        "Сега в групата ли сте?"
+      ],
+      "options": [
+        "Ви́е в гру́пата ли съм сега́?",
+        "Ви́е ще бъ́дете ли в гру́пата у́тре?",
+        "Ви́е бя́хте ли в гру́пата вче́ра?",
+        "Ви́е в гру́пата ли сте сега́?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2pl-e2-bg-ru",
+      "exampleId": "vm-sam-present-question-p2pl-e2",
+      "formId": "vm-sam-present-question-p2pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2pl",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Несколько собеседников. Состав учебной группы.",
+      "sourceText": "Ви́е в гру́пата ли сте сега́?",
+      "prompt": "Переведи на русский: Ви́е в гру́пата ли сте сега́? [Контекст: Несколько собеседников. Состав учебной группы.]",
+      "answers": [
+        "Вы сейчас в группе?",
+        "Вы в группе сейчас?",
+        "Сейчас вы в группе?",
+        "В группе ли вы сейчас?"
+      ],
+      "options": [
+        "Вы завтра будете в группе?",
+        "Вы вчера были в группе?",
+        "Вы сейчас дома?",
+        "Вы сейчас в группе?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2pl-e3-ru-bg",
+      "exampleId": "vm-sam-present-question-p2pl-e3",
+      "formId": "vm-sam-present-question-p2pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2pl",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Несколько собеседников. Состав команды.",
+      "sourceText": "Вы сейчас в команде?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Вы сейчас в команде? [Контекст: Несколько собеседников. Состав команды.]",
+      "answers": [
+        "Ви́е в отбо́ра ли сте сега́?",
+        "Вие в отбора ли сте сега?",
+        "Ви́е сега́ в отбо́ра ли сте?",
+        "Вие сега в отбора ли сте?",
+        "Сега́ ви́е в отбо́ра ли сте?",
+        "Сега вие в отбора ли сте?",
+        "В отбо́ра ли сте сега́?",
+        "В отбора ли сте сега?",
+        "Сега́ в отбо́ра ли сте?",
+        "Сега в отбора ли сте?"
+      ],
+      "options": [
+        "Ви́е ще бъ́дете ли в отбо́ра у́тре?",
+        "Ви́е бя́хте ли в отбо́ра вче́ра?",
+        "Ви́е в отбо́ра ли сте сега́?",
+        "Ви́е в отбо́ра ли съм сега́?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2pl-e3-bg-ru",
+      "exampleId": "vm-sam-present-question-p2pl-e3",
+      "formId": "vm-sam-present-question-p2pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2pl",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Несколько собеседников. Состав команды.",
+      "sourceText": "Ви́е в отбо́ра ли сте сега́?",
+      "prompt": "Переведи на русский: Ви́е в отбо́ра ли сте сега́? [Контекст: Несколько собеседников. Состав команды.]",
+      "answers": [
+        "Вы сейчас в команде?",
+        "Вы в команде сейчас?",
+        "Сейчас вы в команде?",
+        "В команде ли вы сейчас?"
+      ],
+      "options": [
+        "Вы вчера были в команде?",
+        "Вы сейчас дома?",
+        "Вы сейчас в команде?",
+        "Вы завтра будете в команде?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3pl-e1-ru-bg",
+      "exampleId": "vm-sam-present-question-p3pl-e1",
+      "formId": "vm-sam-present-question-p3pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3pl",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о нескольких людях. Состав команды.",
+      "sourceText": "Они сейчас в команде?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Они сейчас в команде? [Контекст: Речь о нескольких людях. Состав команды.]",
+      "answers": [
+        "Те в отбо́ра ли са сега́?",
+        "Те в отбора ли са сега?",
+        "Те сега́ в отбо́ра ли са?",
+        "Те сега в отбора ли са?",
+        "Сега́ те в отбо́ра ли са?",
+        "Сега те в отбора ли са?",
+        "В отбо́ра ли са сега́?",
+        "В отбора ли са сега?",
+        "Сега́ в отбо́ра ли са?",
+        "Сега в отбора ли са?"
+      ],
+      "options": [
+        "Те бя́ха ли в отбо́ра вче́ра?",
+        "Те в отбо́ра ли са сега́?",
+        "Те в отбо́ра ли съм сега́?",
+        "Те ще бъ́дат ли в отбо́ра у́тре?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3pl-e1-bg-ru",
+      "exampleId": "vm-sam-present-question-p3pl-e1",
+      "formId": "vm-sam-present-question-p3pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3pl",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о нескольких людях. Состав команды.",
+      "sourceText": "Те в отбо́ра ли са сега́?",
+      "prompt": "Переведи на русский: Те в отбо́ра ли са сега́? [Контекст: Речь о нескольких людях. Состав команды.]",
+      "answers": [
+        "Они сейчас в команде?",
+        "Они в команде сейчас?",
+        "Сейчас они в команде?",
+        "В команде ли они сейчас?"
+      ],
+      "options": [
+        "Они сейчас дома?",
+        "Они сейчас в команде?",
+        "Они завтра будут в команде?",
+        "Они вчера были в команде?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3pl-e2-ru-bg",
+      "exampleId": "vm-sam-present-question-p3pl-e2",
+      "formId": "vm-sam-present-question-p3pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3pl",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о нескольких людях. Местонахождение дома.",
+      "sourceText": "Они сейчас дома?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Они сейчас дома? [Контекст: Речь о нескольких людях. Местонахождение дома.]",
+      "answers": [
+        "Те вкъ́щи ли са сега́?",
+        "Те вкъщи ли са сега?",
+        "Те сега́ вкъ́щи ли са?",
+        "Те сега вкъщи ли са?",
+        "Сега́ те вкъ́щи ли са?",
+        "Сега те вкъщи ли са?",
+        "Вкъ́щи ли са сега́?",
+        "Вкъщи ли са сега?",
+        "Сега́ вкъ́щи ли са?",
+        "Сега вкъщи ли са?"
+      ],
+      "options": [
+        "Те вкъ́щи ли са сега́?",
+        "Те вкъ́щи ли съм сега́?",
+        "Те ще бъ́дат ли вкъ́щи у́тре?",
+        "Те бя́ха ли вкъ́щи вче́ра?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3pl-e2-bg-ru",
+      "exampleId": "vm-sam-present-question-p3pl-e2",
+      "formId": "vm-sam-present-question-p3pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3pl",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о нескольких людях. Местонахождение дома.",
+      "sourceText": "Те вкъ́щи ли са сега́?",
+      "prompt": "Переведи на русский: Те вкъ́щи ли са сега́? [Контекст: Речь о нескольких людях. Местонахождение дома.]",
+      "answers": [
+        "Они сейчас дома?",
+        "Они дома сейчас?",
+        "Сейчас они дома?",
+        "Дома ли они сейчас?"
+      ],
+      "options": [
+        "Они сейчас дома?",
+        "Они завтра будут дома?",
+        "Они вчера были дома?",
+        "Они сейчас здесь?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3pl-e3-ru-bg",
+      "exampleId": "vm-sam-present-question-p3pl-e3",
+      "formId": "vm-sam-present-question-p3pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3pl",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о нескольких людях. Место, где находится говорящий.",
+      "sourceText": "Они сейчас здесь?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Они сейчас здесь? [Контекст: Речь о нескольких людях. Место, где находится говорящий.]",
+      "answers": [
+        "Те тук ли са сега́?",
+        "Те тук ли са сега?",
+        "Те сега́ тук ли са?",
+        "Те сега тук ли са?",
+        "Сега́ те тук ли са?",
+        "Сега те тук ли са?",
+        "Тук ли са сега́?",
+        "Тук ли са сега?",
+        "Сега́ тук ли са?",
+        "Сега тук ли са?"
+      ],
+      "options": [
+        "Те тук ли съм сега́?",
+        "Те ще бъ́дат ли тук у́тре?",
+        "Те бя́ха ли тук вче́ра?",
+        "Те тук ли са сега́?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p3pl-e3-bg-ru",
+      "exampleId": "vm-sam-present-question-p3pl-e3",
+      "formId": "vm-sam-present-question-p3pl",
+      "cellId": "vm-sam-present-question",
+      "personId": "p3pl",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о нескольких людях. Место, где находится говорящий.",
+      "sourceText": "Те тук ли са сега́?",
+      "prompt": "Переведи на русский: Те тук ли са сега́? [Контекст: Речь о нескольких людях. Место, где находится говорящий.]",
+      "answers": [
+        "Они сейчас здесь?",
+        "Они здесь сейчас?",
+        "Сейчас они здесь?",
+        "Здесь ли они сейчас?"
+      ],
+      "options": [
+        "Они завтра будут здесь?",
+        "Они вчера были здесь?",
+        "Они сейчас дома?",
+        "Они сейчас здесь?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2pol-e1-ru-bg",
+      "exampleId": "vm-sam-present-question-p2pol-e1",
+      "formId": "vm-sam-present-question-p2pol",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2pol",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Вежливое обращение к одному собеседнику. Место, где находится говорящий.",
+      "sourceText": "Вы сейчас здесь?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Вы сейчас здесь? [Контекст: Вежливое обращение к одному собеседнику. Место, где находится говорящий.]",
+      "answers": [
+        "Ви́е тук ли сте сега́?",
+        "Вие тук ли сте сега?",
+        "Ви́е сега́ тук ли сте?",
+        "Вие сега тук ли сте?",
+        "Сега́ Ви́е тук ли сте?",
+        "Сега Вие тук ли сте?",
+        "Тук ли сте сега́?",
+        "Тук ли сте сега?",
+        "Сега́ тук ли сте?",
+        "Сега тук ли сте?"
+      ],
+      "options": [
+        "Ви́е тук ли съм сега́?",
+        "Ви́е ще бъ́дете ли тук у́тре?",
+        "Ви́е бя́хте ли тук вче́ра?",
+        "Ви́е тук ли сте сега́?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2pol-e1-bg-ru",
+      "exampleId": "vm-sam-present-question-p2pol-e1",
+      "formId": "vm-sam-present-question-p2pol",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2pol",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Вежливое обращение к одному собеседнику. Место, где находится говорящий.",
+      "sourceText": "Ви́е тук ли сте сега́?",
+      "prompt": "Переведи на русский: Ви́е тук ли сте сега́? [Контекст: Вежливое обращение к одному собеседнику. Место, где находится говорящий.]",
+      "answers": [
+        "Вы сейчас здесь?",
+        "Вы здесь сейчас?",
+        "Сейчас Вы здесь?",
+        "Здесь ли Вы сейчас?"
+      ],
+      "options": [
+        "Вы завтра будете здесь?",
+        "Вы вчера были здесь?",
+        "Вы сейчас дома?",
+        "Вы сейчас здесь?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2pol-e2-ru-bg",
+      "exampleId": "vm-sam-present-question-p2pol-e2",
+      "formId": "vm-sam-present-question-p2pol",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2pol",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Вежливое обращение к одному собеседнику. Речь об уже названном месте.",
+      "sourceText": "Вы сейчас там?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Вы сейчас там? [Контекст: Вежливое обращение к одному собеседнику. Речь об уже названном месте.]",
+      "answers": [
+        "Ви́е там ли сте сега́?",
+        "Вие там ли сте сега?",
+        "Ви́е сега́ там ли сте?",
+        "Вие сега там ли сте?",
+        "Сега́ Ви́е там ли сте?",
+        "Сега Вие там ли сте?",
+        "Там ли сте сега́?",
+        "Там ли сте сега?",
+        "Сега́ там ли сте?",
+        "Сега там ли сте?"
+      ],
+      "options": [
+        "Ви́е ще бъ́дете ли там у́тре?",
+        "Ви́е бя́хте ли там вче́ра?",
+        "Ви́е там ли сте сега́?",
+        "Ви́е там ли съм сега́?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2pol-e2-bg-ru",
+      "exampleId": "vm-sam-present-question-p2pol-e2",
+      "formId": "vm-sam-present-question-p2pol",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2pol",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Вежливое обращение к одному собеседнику. Речь об уже названном месте.",
+      "sourceText": "Ви́е там ли сте сега́?",
+      "prompt": "Переведи на русский: Ви́е там ли сте сега́? [Контекст: Вежливое обращение к одному собеседнику. Речь об уже названном месте.]",
+      "answers": [
+        "Вы сейчас там?",
+        "Вы там сейчас?",
+        "Сейчас Вы там?",
+        "Там ли Вы сейчас?"
+      ],
+      "options": [
+        "Вы вчера были там?",
+        "Вы сейчас дома?",
+        "Вы сейчас там?",
+        "Вы завтра будете там?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2pol-e3-ru-bg",
+      "exampleId": "vm-sam-present-question-p2pol-e3",
+      "formId": "vm-sam-present-question-p2pol",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2pol",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Вежливое обращение к одному собеседнику. Местонахождение в городе.",
+      "sourceText": "Вы сейчас в Софии?",
+      "prompt": "Переведи на болгарский (вопрос с ли): Вы сейчас в Софии? [Контекст: Вежливое обращение к одному собеседнику. Местонахождение в городе.]",
+      "answers": [
+        "Ви́е в Со́фия ли сте сега́?",
+        "Вие в София ли сте сега?",
+        "Ви́е сега́ в Со́фия ли сте?",
+        "Вие сега в София ли сте?",
+        "Сега́ Ви́е в Со́фия ли сте?",
+        "Сега Вие в София ли сте?",
+        "В Со́фия ли сте сега́?",
+        "В София ли сте сега?",
+        "Сега́ в Со́фия ли сте?",
+        "Сега в София ли сте?"
+      ],
+      "options": [
+        "Ви́е бя́хте ли в Со́фия вче́ра?",
+        "Ви́е в Со́фия ли сте сега́?",
+        "Ви́е в Со́фия ли съм сега́?",
+        "Ви́е ще бъ́дете ли в Со́фия у́тре?"
+      ]
+    },
+    {
+      "id": "vm-sam-present-question-p2pol-e3-bg-ru",
+      "exampleId": "vm-sam-present-question-p2pol-e3",
+      "formId": "vm-sam-present-question-p2pol",
+      "cellId": "vm-sam-present-question",
+      "personId": "p2pol",
+      "tenseId": "present",
+      "speechAct": "question",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Вежливое обращение к одному собеседнику. Местонахождение в городе.",
+      "sourceText": "Ви́е в Со́фия ли сте сега́?",
+      "prompt": "Переведи на русский: Ви́е в Со́фия ли сте сега́? [Контекст: Вежливое обращение к одному собеседнику. Местонахождение в городе.]",
+      "answers": [
+        "Вы сейчас в Софии?",
+        "Вы в Софии сейчас?",
+        "Сейчас Вы в Софии?",
+        "В Софии ли Вы сейчас?"
+      ],
+      "options": [
+        "Вы сейчас дома?",
+        "Вы сейчас в Софии?",
+        "Вы завтра будете в Софии?",
+        "Вы вчера были в Софии?"
+      ]
+    }
+  ]
+}
