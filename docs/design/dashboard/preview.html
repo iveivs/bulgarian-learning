@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Главная — просмотр макетов Issue №15</title>
+  <link rel="stylesheet" href="../../../css/tokens.css">
+  <style>
+    *{box-sizing:border-box} body{margin:0;padding:var(--space-4);font:var(--font-size-base)/var(--line-body) var(--font-family);background:var(--color-bg);color:var(--color-text)}
+    h1{font-size:var(--font-size-xl);line-height:var(--line-tight);margin:0 0 var(--space-2)} p{margin:0 0 var(--space-4)}
+    .controls{display:flex;flex-wrap:wrap;gap:var(--space-3);margin-bottom:var(--space-4)} label{display:grid;gap:var(--space-1);font-size:var(--font-size-sm)}
+    select{font:inherit;min-height:var(--target-min);padding:var(--space-2);max-width:100%;border:var(--border-width) solid var(--color-control-border);border-radius:var(--radius-sm);background:var(--color-surface);color:var(--color-text)}
+    select:focus-visible{outline:var(--focus-width) solid var(--color-focus);outline-offset:var(--focus-offset)}
+    .frame-shell{overflow:auto;padding-bottom:var(--space-2)} iframe{box-sizing:content-box;display:block;width:390px;height:844px;border:var(--border-width) solid var(--color-control-border);border-radius:var(--radius-md);background:var(--color-surface)}
+  </style>
+</head>
+<body>
+  <h1>Макеты главной · Issue №15</h1>
+  <p>Панель просмотра не входит в продукт. Статистика вымышлена; названия занятия и домашней работы взяты из текущего каталога.</p>
+  <div class="controls">
+    <label>Экран <select id="viewport"><option value="390,844">iPhone · 390 × 844</option><option value="320,720">Узкий · 320 × 720</option><option value="1280,900">Компьютер · 1280 × 900</option></select></label>
+    <label>Тема <select id="theme"><option value="light">Светлая</option><option value="dark">Тёмная</option></select></label>
+    <label>Состояние <select id="state"><option value="filled">Есть данные и ошибки</option><option value="new-learner">Новый ученик, есть занятия</option><option value="empty">Пустой каталог и прогресс</option><option value="no-homework">Нет домашки и ошибок</option><option value="no-bank">Занятие без доступного банка</option><option value="progress-unavailable">Прогресс недоступен</option><option value="unavailable">Каталог и прогресс недоступны</option></select></label>
+  </div>
+  <div class="frame-shell"><iframe id="preview" title="Адаптивный макет главной" src="dashboard.html"></iframe></div>
+  <script>
+    const viewport = document.querySelector("#viewport"), theme = document.querySelector("#theme"), state = document.querySelector("#state"), frame = document.querySelector("#preview");
+    function refresh() {
+      const [width,height] = viewport.value.split(",");
+      frame.style.width = width + "px"; frame.style.height = height + "px";
+      frame.src = "dashboard.html?theme=" + theme.value + "&state=" + state.value;
+    }
+    viewport.addEventListener("change",refresh); theme.addEventListener("change",refresh); state.addEventListener("change",refresh);
+  </script>
+</body>
+</html>
