@@ -1,0 +1,2309 @@
+{
+  "schemaVersion": 1,
+  "id": "verb-matrix-sam",
+  "title": "Съм — глагольная матрица (A1, пилот)",
+  "verb": {
+    "id": "sam",
+    "lemma": "съм",
+    "ru": "быть",
+    "usage": "Связка и описание состояния / местонахождения; не безличные конструкции и не вспомогательные функции."
+  },
+  "tenses": [
+    {
+      "id": "future",
+      "label": "Будущее",
+      "grammar": "Простое будущее",
+      "markerBg": "у́тре",
+      "markerRu": "завтра"
+    },
+    {
+      "id": "present",
+      "label": "Настоящее",
+      "grammar": "Настоящее изъявительное",
+      "markerBg": "сега́",
+      "markerRu": "сейчас"
+    },
+    {
+      "id": "past-imperfect",
+      "label": "Прошедшее",
+      "grammar": "Прошедшее несвершенное (имперфект): состояние в прошлом",
+      "markerBg": "вче́ра",
+      "markerRu": "вчера"
+    }
+  ],
+  "speechActs": [
+    {
+      "id": "question",
+      "label": "Вопрос",
+      "polarity": "positive",
+      "focus": "predicate-or-state",
+      "questionMark": true
+    },
+    {
+      "id": "affirmative",
+      "label": "Утверждение",
+      "polarity": "positive"
+    },
+    {
+      "id": "negative",
+      "label": "Отрицание",
+      "polarity": "negative"
+    }
+  ],
+  "persons": [
+    {
+      "id": "p1sg",
+      "bg": "аз",
+      "ru": "я",
+      "person": 1,
+      "number": "singular",
+      "agreementKey": "1sg",
+      "pastRu": [
+        "был",
+        "была"
+      ],
+      "futureRu": "буду",
+      "contextRu": "Говорящий о себе; род определяется ситуацией."
+    },
+    {
+      "id": "p2sg",
+      "bg": "ти",
+      "ru": "ты",
+      "person": 2,
+      "number": "singular",
+      "agreementKey": "2sg",
+      "pastRu": [
+        "был",
+        "была"
+      ],
+      "futureRu": "будешь",
+      "contextRu": "Один собеседник, обращение на «ты»."
+    },
+    {
+      "id": "p3sg-m",
+      "bg": "той",
+      "ru": "он",
+      "person": 3,
+      "number": "singular",
+      "gender": "masculine",
+      "agreementKey": "3sg",
+      "pastRu": [
+        "был"
+      ],
+      "futureRu": "будет",
+      "contextRu": "Речь о мужчине."
+    },
+    {
+      "id": "p3sg-f",
+      "bg": "тя",
+      "ru": "она",
+      "person": 3,
+      "number": "singular",
+      "gender": "feminine",
+      "agreementKey": "3sg",
+      "pastRu": [
+        "была"
+      ],
+      "futureRu": "будет",
+      "contextRu": "Речь о женщине."
+    },
+    {
+      "id": "p3sg-n",
+      "bg": "то",
+      "ru": "оно",
+      "person": 3,
+      "number": "singular",
+      "gender": "neuter",
+      "agreementKey": "3sg",
+      "pastRu": [
+        "было"
+      ],
+      "futureRu": "будет",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре."
+    },
+    {
+      "id": "p1pl",
+      "bg": "ни́е",
+      "ru": "мы",
+      "person": 1,
+      "number": "plural",
+      "agreementKey": "1pl",
+      "pastRu": [
+        "были"
+      ],
+      "futureRu": "будем",
+      "contextRu": "Говорящий и другие люди."
+    },
+    {
+      "id": "p2pl",
+      "bg": "ви́е",
+      "ru": "вы",
+      "person": 2,
+      "number": "plural",
+      "agreementKey": "2pl",
+      "pastRu": [
+        "были"
+      ],
+      "futureRu": "будете",
+      "contextRu": "Несколько собеседников."
+    },
+    {
+      "id": "p3pl",
+      "bg": "те",
+      "ru": "они",
+      "person": 3,
+      "number": "plural",
+      "agreementKey": "3pl",
+      "pastRu": [
+        "были"
+      ],
+      "futureRu": "будут",
+      "contextRu": "Речь о нескольких людях."
+    },
+    {
+      "id": "p2pol",
+      "bg": "Ви́е",
+      "ru": "Вы",
+      "person": 2,
+      "number": "singular-address",
+      "agreementKey": "2pl",
+      "pastRu": [
+        "были"
+      ],
+      "futureRu": "будете",
+      "polite": true,
+      "contextRu": "Вежливое обращение к одному собеседнику."
+    }
+  ],
+  "formsByAgreement": {
+    "1sg": {
+      "present": "съм",
+      "past": "бях",
+      "future": "бъ́да"
+    },
+    "2sg": {
+      "present": "си",
+      "past": "бе́ше",
+      "future": "бъ́деш"
+    },
+    "3sg": {
+      "present": "е",
+      "past": "бе́ше",
+      "future": "бъ́де"
+    },
+    "1pl": {
+      "present": "сме",
+      "past": "бя́хме",
+      "future": "бъ́дем"
+    },
+    "2pl": {
+      "present": "сте",
+      "past": "бя́хте",
+      "future": "бъ́дете"
+    },
+    "3pl": {
+      "present": "са",
+      "past": "бя́ха",
+      "future": "бъ́дат"
+    }
+  },
+  "contexts": [
+    {
+      "id": "home",
+      "bg": "вкъ́щи",
+      "ru": "дома",
+      "note": "Местонахождение дома."
+    },
+    {
+      "id": "here",
+      "bg": "тук",
+      "ru": "здесь",
+      "note": "Место, где находится говорящий."
+    },
+    {
+      "id": "there",
+      "bg": "там",
+      "ru": "там",
+      "note": "Речь об уже названном месте."
+    },
+    {
+      "id": "sofia",
+      "bg": "в Со́фия",
+      "ru": "в Софии",
+      "note": "Местонахождение в городе."
+    },
+    {
+      "id": "lesson",
+      "bg": "на уро́к",
+      "ru": "на уроке",
+      "note": "Занятие, расписание."
+    },
+    {
+      "id": "rehearsal",
+      "bg": "на репети́ция",
+      "ru": "на репетиции",
+      "note": "Музыкальная репетиция."
+    },
+    {
+      "id": "list",
+      "bg": "в спи́съка",
+      "ru": "в списке",
+      "note": "Список участников."
+    },
+    {
+      "id": "group",
+      "bg": "в гру́пата",
+      "ru": "в группе",
+      "note": "Состав учебной группы."
+    },
+    {
+      "id": "team",
+      "bg": "в отбо́ра",
+      "ru": "в команде",
+      "note": "Состав команды."
+    },
+    {
+      "id": "table",
+      "bg": "на ма́сата",
+      "ru": "на столе",
+      "note": "Письмо лежит на столе."
+    },
+    {
+      "id": "folder",
+      "bg": "в па́пката",
+      "ru": "в папке",
+      "note": "Письмо находится в папке."
+    }
+  ],
+  "matrix": {
+    "rowOrder": [
+      "future",
+      "present",
+      "past-imperfect"
+    ],
+    "columnOrder": [
+      "question",
+      "affirmative",
+      "negative"
+    ],
+    "cells": [
+      {
+        "id": "vm-sam-future-question",
+        "tenseId": "future",
+        "speechAct": "question",
+        "rows": [
+          {
+            "id": "vm-sam-future-question-p1sg",
+            "personId": "p1sg",
+            "verbForms": [
+              "ще бъ́да",
+              "ще съм"
+            ],
+            "primaryPattern": "Аз ще бъ́да ли {сказуемое}?",
+            "alternativePatterns": [
+              "Ще бъ́да ли {сказуемое}?",
+              "Аз {сказуемое} ли ще бъ́да?",
+              "{сказуемое} ли ще бъ́да?",
+              "Аз ще съм ли {сказуемое}?",
+              "Ще съм ли {сказуемое}?",
+              "Аз {сказуемое} ли ще съм?",
+              "{сказуемое} ли ще съм?"
+            ],
+            "ruPattern": "Я буду {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-future-question-p1sg-e1",
+              "vm-sam-future-question-p1sg-e2",
+              "vm-sam-future-question-p1sg-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-question-p2sg",
+            "personId": "p2sg",
+            "verbForms": [
+              "ще бъ́деш",
+              "ще си"
+            ],
+            "primaryPattern": "Ти ще бъ́деш ли {сказуемое}?",
+            "alternativePatterns": [
+              "Ще бъ́деш ли {сказуемое}?",
+              "Ти {сказуемое} ли ще бъ́деш?",
+              "{сказуемое} ли ще бъ́деш?",
+              "Ти ще си ли {сказуемое}?",
+              "Ще си ли {сказуемое}?",
+              "Ти {сказуемое} ли ще си?",
+              "{сказуемое} ли ще си?"
+            ],
+            "ruPattern": "Ты будешь {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-future-question-p2sg-e1",
+              "vm-sam-future-question-p2sg-e2",
+              "vm-sam-future-question-p2sg-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-question-p3sg-m",
+            "personId": "p3sg-m",
+            "verbForms": [
+              "ще бъ́де",
+              "ще е"
+            ],
+            "primaryPattern": "Той ще бъ́де ли {сказуемое}?",
+            "alternativePatterns": [
+              "Ще бъ́де ли {сказуемое}?",
+              "Той {сказуемое} ли ще бъ́де?",
+              "{сказуемое} ли ще бъ́де?",
+              "Той ще е ли {сказуемое}?",
+              "Ще е ли {сказуемое}?",
+              "Той {сказуемое} ли ще е?",
+              "{сказуемое} ли ще е?"
+            ],
+            "ruPattern": "Он будет {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-future-question-p3sg-m-e1",
+              "vm-sam-future-question-p3sg-m-e2",
+              "vm-sam-future-question-p3sg-m-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-question-p3sg-f",
+            "personId": "p3sg-f",
+            "verbForms": [
+              "ще бъ́де",
+              "ще е"
+            ],
+            "primaryPattern": "Тя ще бъ́де ли {сказуемое}?",
+            "alternativePatterns": [
+              "Ще бъ́де ли {сказуемое}?",
+              "Тя {сказуемое} ли ще бъ́де?",
+              "{сказуемое} ли ще бъ́де?",
+              "Тя ще е ли {сказуемое}?",
+              "Ще е ли {сказуемое}?",
+              "Тя {сказуемое} ли ще е?",
+              "{сказуемое} ли ще е?"
+            ],
+            "ruPattern": "Она будет {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-future-question-p3sg-f-e1",
+              "vm-sam-future-question-p3sg-f-e2",
+              "vm-sam-future-question-p3sg-f-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-question-p3sg-n",
+            "personId": "p3sg-n",
+            "verbForms": [
+              "ще бъ́де",
+              "ще е"
+            ],
+            "primaryPattern": "То ще бъ́де ли {сказуемое}?",
+            "alternativePatterns": [
+              "Ще бъ́де ли {сказуемое}?",
+              "То {сказуемое} ли ще бъ́де?",
+              "{сказуемое} ли ще бъ́де?",
+              "То ще е ли {сказуемое}?",
+              "Ще е ли {сказуемое}?",
+              "То {сказуемое} ли ще е?",
+              "{сказуемое} ли ще е?"
+            ],
+            "ruPattern": "Оно будет {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-future-question-p3sg-n-e1",
+              "vm-sam-future-question-p3sg-n-e2",
+              "vm-sam-future-question-p3sg-n-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-question-p1pl",
+            "personId": "p1pl",
+            "verbForms": [
+              "ще бъ́дем",
+              "ще сме"
+            ],
+            "primaryPattern": "Ни́е ще бъ́дем ли {сказуемое}?",
+            "alternativePatterns": [
+              "Ще бъ́дем ли {сказуемое}?",
+              "Ни́е {сказуемое} ли ще бъ́дем?",
+              "{сказуемое} ли ще бъ́дем?",
+              "Ни́е ще сме ли {сказуемое}?",
+              "Ще сме ли {сказуемое}?",
+              "Ни́е {сказуемое} ли ще сме?",
+              "{сказуемое} ли ще сме?"
+            ],
+            "ruPattern": "Мы будем {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-future-question-p1pl-e1",
+              "vm-sam-future-question-p1pl-e2",
+              "vm-sam-future-question-p1pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-question-p2pl",
+            "personId": "p2pl",
+            "verbForms": [
+              "ще бъ́дете",
+              "ще сте"
+            ],
+            "primaryPattern": "Ви́е ще бъ́дете ли {сказуемое}?",
+            "alternativePatterns": [
+              "Ще бъ́дете ли {сказуемое}?",
+              "Ви́е {сказуемое} ли ще бъ́дете?",
+              "{сказуемое} ли ще бъ́дете?",
+              "Ви́е ще сте ли {сказуемое}?",
+              "Ще сте ли {сказуемое}?",
+              "Ви́е {сказуемое} ли ще сте?",
+              "{сказуемое} ли ще сте?"
+            ],
+            "ruPattern": "Вы будете {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-future-question-p2pl-e1",
+              "vm-sam-future-question-p2pl-e2",
+              "vm-sam-future-question-p2pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-question-p3pl",
+            "personId": "p3pl",
+            "verbForms": [
+              "ще бъ́дат",
+              "ще са"
+            ],
+            "primaryPattern": "Те ще бъ́дат ли {сказуемое}?",
+            "alternativePatterns": [
+              "Ще бъ́дат ли {сказуемое}?",
+              "Те {сказуемое} ли ще бъ́дат?",
+              "{сказуемое} ли ще бъ́дат?",
+              "Те ще са ли {сказуемое}?",
+              "Ще са ли {сказуемое}?",
+              "Те {сказуемое} ли ще са?",
+              "{сказуемое} ли ще са?"
+            ],
+            "ruPattern": "Они будут {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-future-question-p3pl-e1",
+              "vm-sam-future-question-p3pl-e2",
+              "vm-sam-future-question-p3pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-question-p2pol",
+            "personId": "p2pol",
+            "verbForms": [
+              "ще бъ́дете",
+              "ще сте"
+            ],
+            "primaryPattern": "Ви́е ще бъ́дете ли {сказуемое}?",
+            "alternativePatterns": [
+              "Ще бъ́дете ли {сказуемое}?",
+              "Ви́е {сказуемое} ли ще бъ́дете?",
+              "{сказуемое} ли ще бъ́дете?",
+              "Ви́е ще сте ли {сказуемое}?",
+              "Ще сте ли {сказуемое}?",
+              "Ви́е {сказуемое} ли ще сте?",
+              "{сказуемое} ли ще сте?"
+            ],
+            "ruPattern": "Вы будете {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-future-question-p2pol-e1",
+              "vm-sam-future-question-p2pol-e2",
+              "vm-sam-future-question-p2pol-e3"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vm-sam-future-affirmative",
+        "tenseId": "future",
+        "speechAct": "affirmative",
+        "rows": [
+          {
+            "id": "vm-sam-future-affirmative-p1sg",
+            "personId": "p1sg",
+            "verbForms": [
+              "ще бъ́да",
+              "ще съм"
+            ],
+            "primaryPattern": "Аз ще бъ́да {сказуемое}.",
+            "alternativePatterns": [
+              "Ще бъ́да {сказуемое}.",
+              "Аз ще съм {сказуемое}.",
+              "Ще съм {сказуемое}."
+            ],
+            "ruPattern": "Я буду {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-future-affirmative-p1sg-e1",
+              "vm-sam-future-affirmative-p1sg-e2",
+              "vm-sam-future-affirmative-p1sg-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-affirmative-p2sg",
+            "personId": "p2sg",
+            "verbForms": [
+              "ще бъ́деш",
+              "ще си"
+            ],
+            "primaryPattern": "Ти ще бъ́деш {сказуемое}.",
+            "alternativePatterns": [
+              "Ще бъ́деш {сказуемое}.",
+              "Ти ще си {сказуемое}.",
+              "Ще си {сказуемое}."
+            ],
+            "ruPattern": "Ты будешь {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-future-affirmative-p2sg-e1",
+              "vm-sam-future-affirmative-p2sg-e2",
+              "vm-sam-future-affirmative-p2sg-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-affirmative-p3sg-m",
+            "personId": "p3sg-m",
+            "verbForms": [
+              "ще бъ́де",
+              "ще е"
+            ],
+            "primaryPattern": "Той ще бъ́де {сказуемое}.",
+            "alternativePatterns": [
+              "Ще бъ́де {сказуемое}.",
+              "Той ще е {сказуемое}.",
+              "Ще е {сказуемое}."
+            ],
+            "ruPattern": "Он будет {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-future-affirmative-p3sg-m-e1",
+              "vm-sam-future-affirmative-p3sg-m-e2",
+              "vm-sam-future-affirmative-p3sg-m-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-affirmative-p3sg-f",
+            "personId": "p3sg-f",
+            "verbForms": [
+              "ще бъ́де",
+              "ще е"
+            ],
+            "primaryPattern": "Тя ще бъ́де {сказуемое}.",
+            "alternativePatterns": [
+              "Ще бъ́де {сказуемое}.",
+              "Тя ще е {сказуемое}.",
+              "Ще е {сказуемое}."
+            ],
+            "ruPattern": "Она будет {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-future-affirmative-p3sg-f-e1",
+              "vm-sam-future-affirmative-p3sg-f-e2",
+              "vm-sam-future-affirmative-p3sg-f-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-affirmative-p3sg-n",
+            "personId": "p3sg-n",
+            "verbForms": [
+              "ще бъ́де",
+              "ще е"
+            ],
+            "primaryPattern": "То ще бъ́де {сказуемое}.",
+            "alternativePatterns": [
+              "Ще бъ́де {сказуемое}.",
+              "То ще е {сказуемое}.",
+              "Ще е {сказуемое}."
+            ],
+            "ruPattern": "Оно будет {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-future-affirmative-p3sg-n-e1",
+              "vm-sam-future-affirmative-p3sg-n-e2",
+              "vm-sam-future-affirmative-p3sg-n-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-affirmative-p1pl",
+            "personId": "p1pl",
+            "verbForms": [
+              "ще бъ́дем",
+              "ще сме"
+            ],
+            "primaryPattern": "Ни́е ще бъ́дем {сказуемое}.",
+            "alternativePatterns": [
+              "Ще бъ́дем {сказуемое}.",
+              "Ни́е ще сме {сказуемое}.",
+              "Ще сме {сказуемое}."
+            ],
+            "ruPattern": "Мы будем {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-future-affirmative-p1pl-e1",
+              "vm-sam-future-affirmative-p1pl-e2",
+              "vm-sam-future-affirmative-p1pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-affirmative-p2pl",
+            "personId": "p2pl",
+            "verbForms": [
+              "ще бъ́дете",
+              "ще сте"
+            ],
+            "primaryPattern": "Ви́е ще бъ́дете {сказуемое}.",
+            "alternativePatterns": [
+              "Ще бъ́дете {сказуемое}.",
+              "Ви́е ще сте {сказуемое}.",
+              "Ще сте {сказуемое}."
+            ],
+            "ruPattern": "Вы будете {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-future-affirmative-p2pl-e1",
+              "vm-sam-future-affirmative-p2pl-e2",
+              "vm-sam-future-affirmative-p2pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-affirmative-p3pl",
+            "personId": "p3pl",
+            "verbForms": [
+              "ще бъ́дат",
+              "ще са"
+            ],
+            "primaryPattern": "Те ще бъ́дат {сказуемое}.",
+            "alternativePatterns": [
+              "Ще бъ́дат {сказуемое}.",
+              "Те ще са {сказуемое}.",
+              "Ще са {сказуемое}."
+            ],
+            "ruPattern": "Они будут {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-future-affirmative-p3pl-e1",
+              "vm-sam-future-affirmative-p3pl-e2",
+              "vm-sam-future-affirmative-p3pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-affirmative-p2pol",
+            "personId": "p2pol",
+            "verbForms": [
+              "ще бъ́дете",
+              "ще сте"
+            ],
+            "primaryPattern": "Ви́е ще бъ́дете {сказуемое}.",
+            "alternativePatterns": [
+              "Ще бъ́дете {сказуемое}.",
+              "Ви́е ще сте {сказуемое}.",
+              "Ще сте {сказуемое}."
+            ],
+            "ruPattern": "Вы будете {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-future-affirmative-p2pol-e1",
+              "vm-sam-future-affirmative-p2pol-e2",
+              "vm-sam-future-affirmative-p2pol-e3"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vm-sam-future-negative",
+        "tenseId": "future",
+        "speechAct": "negative",
+        "rows": [
+          {
+            "id": "vm-sam-future-negative-p1sg",
+            "personId": "p1sg",
+            "verbForms": [
+              "ня́ма да бъ́да",
+              "ня́ма да съм"
+            ],
+            "primaryPattern": "Аз ня́ма да бъ́да {сказуемое}.",
+            "alternativePatterns": [
+              "Ня́ма да бъ́да {сказуемое}.",
+              "Аз ня́ма да съм {сказуемое}.",
+              "Ня́ма да съм {сказуемое}."
+            ],
+            "ruPattern": "Я не буду {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-future-negative-p1sg-e1",
+              "vm-sam-future-negative-p1sg-e2",
+              "vm-sam-future-negative-p1sg-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-negative-p2sg",
+            "personId": "p2sg",
+            "verbForms": [
+              "ня́ма да бъ́деш",
+              "ня́ма да си"
+            ],
+            "primaryPattern": "Ти ня́ма да бъ́деш {сказуемое}.",
+            "alternativePatterns": [
+              "Ня́ма да бъ́деш {сказуемое}.",
+              "Ти ня́ма да си {сказуемое}.",
+              "Ня́ма да си {сказуемое}."
+            ],
+            "ruPattern": "Ты не будешь {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-future-negative-p2sg-e1",
+              "vm-sam-future-negative-p2sg-e2",
+              "vm-sam-future-negative-p2sg-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-negative-p3sg-m",
+            "personId": "p3sg-m",
+            "verbForms": [
+              "ня́ма да бъ́де",
+              "ня́ма да е"
+            ],
+            "primaryPattern": "Той ня́ма да бъ́де {сказуемое}.",
+            "alternativePatterns": [
+              "Ня́ма да бъ́де {сказуемое}.",
+              "Той ня́ма да е {сказуемое}.",
+              "Ня́ма да е {сказуемое}."
+            ],
+            "ruPattern": "Он не будет {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-future-negative-p3sg-m-e1",
+              "vm-sam-future-negative-p3sg-m-e2",
+              "vm-sam-future-negative-p3sg-m-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-negative-p3sg-f",
+            "personId": "p3sg-f",
+            "verbForms": [
+              "ня́ма да бъ́де",
+              "ня́ма да е"
+            ],
+            "primaryPattern": "Тя ня́ма да бъ́де {сказуемое}.",
+            "alternativePatterns": [
+              "Ня́ма да бъ́де {сказуемое}.",
+              "Тя ня́ма да е {сказуемое}.",
+              "Ня́ма да е {сказуемое}."
+            ],
+            "ruPattern": "Она не будет {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-future-negative-p3sg-f-e1",
+              "vm-sam-future-negative-p3sg-f-e2",
+              "vm-sam-future-negative-p3sg-f-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-negative-p3sg-n",
+            "personId": "p3sg-n",
+            "verbForms": [
+              "ня́ма да бъ́де",
+              "ня́ма да е"
+            ],
+            "primaryPattern": "То ня́ма да бъ́де {сказуемое}.",
+            "alternativePatterns": [
+              "Ня́ма да бъ́де {сказуемое}.",
+              "То ня́ма да е {сказуемое}.",
+              "Ня́ма да е {сказуемое}."
+            ],
+            "ruPattern": "Оно не будет {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-future-negative-p3sg-n-e1",
+              "vm-sam-future-negative-p3sg-n-e2",
+              "vm-sam-future-negative-p3sg-n-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-negative-p1pl",
+            "personId": "p1pl",
+            "verbForms": [
+              "ня́ма да бъ́дем",
+              "ня́ма да сме"
+            ],
+            "primaryPattern": "Ни́е ня́ма да бъ́дем {сказуемое}.",
+            "alternativePatterns": [
+              "Ня́ма да бъ́дем {сказуемое}.",
+              "Ни́е ня́ма да сме {сказуемое}.",
+              "Ня́ма да сме {сказуемое}."
+            ],
+            "ruPattern": "Мы не будем {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-future-negative-p1pl-e1",
+              "vm-sam-future-negative-p1pl-e2",
+              "vm-sam-future-negative-p1pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-negative-p2pl",
+            "personId": "p2pl",
+            "verbForms": [
+              "ня́ма да бъ́дете",
+              "ня́ма да сте"
+            ],
+            "primaryPattern": "Ви́е ня́ма да бъ́дете {сказуемое}.",
+            "alternativePatterns": [
+              "Ня́ма да бъ́дете {сказуемое}.",
+              "Ви́е ня́ма да сте {сказуемое}.",
+              "Ня́ма да сте {сказуемое}."
+            ],
+            "ruPattern": "Вы не будете {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-future-negative-p2pl-e1",
+              "vm-sam-future-negative-p2pl-e2",
+              "vm-sam-future-negative-p2pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-negative-p3pl",
+            "personId": "p3pl",
+            "verbForms": [
+              "ня́ма да бъ́дат",
+              "ня́ма да са"
+            ],
+            "primaryPattern": "Те ня́ма да бъ́дат {сказуемое}.",
+            "alternativePatterns": [
+              "Ня́ма да бъ́дат {сказуемое}.",
+              "Те ня́ма да са {сказуемое}.",
+              "Ня́ма да са {сказуемое}."
+            ],
+            "ruPattern": "Они не будут {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-future-negative-p3pl-e1",
+              "vm-sam-future-negative-p3pl-e2",
+              "vm-sam-future-negative-p3pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-future-negative-p2pol",
+            "personId": "p2pol",
+            "verbForms": [
+              "ня́ма да бъ́дете",
+              "ня́ма да сте"
+            ],
+            "primaryPattern": "Ви́е ня́ма да бъ́дете {сказуемое}.",
+            "alternativePatterns": [
+              "Ня́ма да бъ́дете {сказуемое}.",
+              "Ви́е ня́ма да сте {сказуемое}.",
+              "Ня́ма да сте {сказуемое}."
+            ],
+            "ruPattern": "Вы не будете {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-future-negative-p2pol-e1",
+              "vm-sam-future-negative-p2pol-e2",
+              "vm-sam-future-negative-p2pol-e3"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vm-sam-present-question",
+        "tenseId": "present",
+        "speechAct": "question",
+        "rows": [
+          {
+            "id": "vm-sam-present-question-p1sg",
+            "personId": "p1sg",
+            "verbForms": [
+              "съм"
+            ],
+            "primaryPattern": "Аз {сказуемое} ли съм?",
+            "alternativePatterns": [
+              "{сказуемое} ли съм?"
+            ],
+            "ruPattern": "Я {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-present-question-p1sg-e1",
+              "vm-sam-present-question-p1sg-e2",
+              "vm-sam-present-question-p1sg-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-question-p2sg",
+            "personId": "p2sg",
+            "verbForms": [
+              "си"
+            ],
+            "primaryPattern": "Ти {сказуемое} ли си?",
+            "alternativePatterns": [
+              "{сказуемое} ли си?"
+            ],
+            "ruPattern": "Ты {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-present-question-p2sg-e1",
+              "vm-sam-present-question-p2sg-e2",
+              "vm-sam-present-question-p2sg-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-question-p3sg-m",
+            "personId": "p3sg-m",
+            "verbForms": [
+              "е"
+            ],
+            "primaryPattern": "Той {сказуемое} ли е?",
+            "alternativePatterns": [
+              "{сказуемое} ли е?"
+            ],
+            "ruPattern": "Он {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-present-question-p3sg-m-e1",
+              "vm-sam-present-question-p3sg-m-e2",
+              "vm-sam-present-question-p3sg-m-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-question-p3sg-f",
+            "personId": "p3sg-f",
+            "verbForms": [
+              "е"
+            ],
+            "primaryPattern": "Тя {сказуемое} ли е?",
+            "alternativePatterns": [
+              "{сказуемое} ли е?"
+            ],
+            "ruPattern": "Она {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-present-question-p3sg-f-e1",
+              "vm-sam-present-question-p3sg-f-e2",
+              "vm-sam-present-question-p3sg-f-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-question-p3sg-n",
+            "personId": "p3sg-n",
+            "verbForms": [
+              "е"
+            ],
+            "primaryPattern": "То {сказуемое} ли е?",
+            "alternativePatterns": [
+              "{сказуемое} ли е?"
+            ],
+            "ruPattern": "Оно {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-present-question-p3sg-n-e1",
+              "vm-sam-present-question-p3sg-n-e2",
+              "vm-sam-present-question-p3sg-n-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-question-p1pl",
+            "personId": "p1pl",
+            "verbForms": [
+              "сме"
+            ],
+            "primaryPattern": "Ни́е {сказуемое} ли сме?",
+            "alternativePatterns": [
+              "{сказуемое} ли сме?"
+            ],
+            "ruPattern": "Мы {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-present-question-p1pl-e1",
+              "vm-sam-present-question-p1pl-e2",
+              "vm-sam-present-question-p1pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-question-p2pl",
+            "personId": "p2pl",
+            "verbForms": [
+              "сте"
+            ],
+            "primaryPattern": "Ви́е {сказуемое} ли сте?",
+            "alternativePatterns": [
+              "{сказуемое} ли сте?"
+            ],
+            "ruPattern": "Вы {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-present-question-p2pl-e1",
+              "vm-sam-present-question-p2pl-e2",
+              "vm-sam-present-question-p2pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-question-p3pl",
+            "personId": "p3pl",
+            "verbForms": [
+              "са"
+            ],
+            "primaryPattern": "Те {сказуемое} ли са?",
+            "alternativePatterns": [
+              "{сказуемое} ли са?"
+            ],
+            "ruPattern": "Они {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-present-question-p3pl-e1",
+              "vm-sam-present-question-p3pl-e2",
+              "vm-sam-present-question-p3pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-question-p2pol",
+            "personId": "p2pol",
+            "verbForms": [
+              "сте"
+            ],
+            "primaryPattern": "Ви́е {сказуемое} ли сте?",
+            "alternativePatterns": [
+              "{сказуемое} ли сте?"
+            ],
+            "ruPattern": "Вы {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-present-question-p2pol-e1",
+              "vm-sam-present-question-p2pol-e2",
+              "vm-sam-present-question-p2pol-e3"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vm-sam-present-affirmative",
+        "tenseId": "present",
+        "speechAct": "affirmative",
+        "rows": [
+          {
+            "id": "vm-sam-present-affirmative-p1sg",
+            "personId": "p1sg",
+            "verbForms": [
+              "съм"
+            ],
+            "primaryPattern": "Аз съм {сказуемое}.",
+            "alternativePatterns": [
+              "{сказуемое} съм.",
+              "{время} съм {сказуемое}."
+            ],
+            "ruPattern": "Я {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-present-affirmative-p1sg-e1",
+              "vm-sam-present-affirmative-p1sg-e2",
+              "vm-sam-present-affirmative-p1sg-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-affirmative-p2sg",
+            "personId": "p2sg",
+            "verbForms": [
+              "си"
+            ],
+            "primaryPattern": "Ти си {сказуемое}.",
+            "alternativePatterns": [
+              "{сказуемое} си.",
+              "{время} си {сказуемое}."
+            ],
+            "ruPattern": "Ты {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-present-affirmative-p2sg-e1",
+              "vm-sam-present-affirmative-p2sg-e2",
+              "vm-sam-present-affirmative-p2sg-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-affirmative-p3sg-m",
+            "personId": "p3sg-m",
+            "verbForms": [
+              "е"
+            ],
+            "primaryPattern": "Той е {сказуемое}.",
+            "alternativePatterns": [
+              "{сказуемое} е.",
+              "{время} е {сказуемое}."
+            ],
+            "ruPattern": "Он {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-present-affirmative-p3sg-m-e1",
+              "vm-sam-present-affirmative-p3sg-m-e2",
+              "vm-sam-present-affirmative-p3sg-m-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-affirmative-p3sg-f",
+            "personId": "p3sg-f",
+            "verbForms": [
+              "е"
+            ],
+            "primaryPattern": "Тя е {сказуемое}.",
+            "alternativePatterns": [
+              "{сказуемое} е.",
+              "{время} е {сказуемое}."
+            ],
+            "ruPattern": "Она {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-present-affirmative-p3sg-f-e1",
+              "vm-sam-present-affirmative-p3sg-f-e2",
+              "vm-sam-present-affirmative-p3sg-f-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-affirmative-p3sg-n",
+            "personId": "p3sg-n",
+            "verbForms": [
+              "е"
+            ],
+            "primaryPattern": "То е {сказуемое}.",
+            "alternativePatterns": [
+              "{сказуемое} е.",
+              "{время} е {сказуемое}."
+            ],
+            "ruPattern": "Оно {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-present-affirmative-p3sg-n-e1",
+              "vm-sam-present-affirmative-p3sg-n-e2",
+              "vm-sam-present-affirmative-p3sg-n-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-affirmative-p1pl",
+            "personId": "p1pl",
+            "verbForms": [
+              "сме"
+            ],
+            "primaryPattern": "Ни́е сме {сказуемое}.",
+            "alternativePatterns": [
+              "{сказуемое} сме.",
+              "{время} сме {сказуемое}."
+            ],
+            "ruPattern": "Мы {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-present-affirmative-p1pl-e1",
+              "vm-sam-present-affirmative-p1pl-e2",
+              "vm-sam-present-affirmative-p1pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-affirmative-p2pl",
+            "personId": "p2pl",
+            "verbForms": [
+              "сте"
+            ],
+            "primaryPattern": "Ви́е сте {сказуемое}.",
+            "alternativePatterns": [
+              "{сказуемое} сте.",
+              "{время} сте {сказуемое}."
+            ],
+            "ruPattern": "Вы {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-present-affirmative-p2pl-e1",
+              "vm-sam-present-affirmative-p2pl-e2",
+              "vm-sam-present-affirmative-p2pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-affirmative-p3pl",
+            "personId": "p3pl",
+            "verbForms": [
+              "са"
+            ],
+            "primaryPattern": "Те са {сказуемое}.",
+            "alternativePatterns": [
+              "{сказуемое} са.",
+              "{время} са {сказуемое}."
+            ],
+            "ruPattern": "Они {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-present-affirmative-p3pl-e1",
+              "vm-sam-present-affirmative-p3pl-e2",
+              "vm-sam-present-affirmative-p3pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-affirmative-p2pol",
+            "personId": "p2pol",
+            "verbForms": [
+              "сте"
+            ],
+            "primaryPattern": "Ви́е сте {сказуемое}.",
+            "alternativePatterns": [
+              "{сказуемое} сте.",
+              "{время} сте {сказуемое}."
+            ],
+            "ruPattern": "Вы {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-present-affirmative-p2pol-e1",
+              "vm-sam-present-affirmative-p2pol-e2",
+              "vm-sam-present-affirmative-p2pol-e3"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vm-sam-present-negative",
+        "tenseId": "present",
+        "speechAct": "negative",
+        "rows": [
+          {
+            "id": "vm-sam-present-negative-p1sg",
+            "personId": "p1sg",
+            "verbForms": [
+              "не съм"
+            ],
+            "primaryPattern": "Аз не съм {сказуемое}.",
+            "alternativePatterns": [
+              "Не съм {сказуемое}."
+            ],
+            "ruPattern": "Я не {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-present-negative-p1sg-e1",
+              "vm-sam-present-negative-p1sg-e2",
+              "vm-sam-present-negative-p1sg-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-negative-p2sg",
+            "personId": "p2sg",
+            "verbForms": [
+              "не си"
+            ],
+            "primaryPattern": "Ти не си {сказуемое}.",
+            "alternativePatterns": [
+              "Не си {сказуемое}."
+            ],
+            "ruPattern": "Ты не {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-present-negative-p2sg-e1",
+              "vm-sam-present-negative-p2sg-e2",
+              "vm-sam-present-negative-p2sg-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-negative-p3sg-m",
+            "personId": "p3sg-m",
+            "verbForms": [
+              "не е"
+            ],
+            "primaryPattern": "Той не е {сказуемое}.",
+            "alternativePatterns": [
+              "Не е {сказуемое}."
+            ],
+            "ruPattern": "Он не {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-present-negative-p3sg-m-e1",
+              "vm-sam-present-negative-p3sg-m-e2",
+              "vm-sam-present-negative-p3sg-m-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-negative-p3sg-f",
+            "personId": "p3sg-f",
+            "verbForms": [
+              "не е"
+            ],
+            "primaryPattern": "Тя не е {сказуемое}.",
+            "alternativePatterns": [
+              "Не е {сказуемое}."
+            ],
+            "ruPattern": "Она не {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-present-negative-p3sg-f-e1",
+              "vm-sam-present-negative-p3sg-f-e2",
+              "vm-sam-present-negative-p3sg-f-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-negative-p3sg-n",
+            "personId": "p3sg-n",
+            "verbForms": [
+              "не е"
+            ],
+            "primaryPattern": "То не е {сказуемое}.",
+            "alternativePatterns": [
+              "Не е {сказуемое}."
+            ],
+            "ruPattern": "Оно не {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-present-negative-p3sg-n-e1",
+              "vm-sam-present-negative-p3sg-n-e2",
+              "vm-sam-present-negative-p3sg-n-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-negative-p1pl",
+            "personId": "p1pl",
+            "verbForms": [
+              "не сме"
+            ],
+            "primaryPattern": "Ни́е не сме {сказуемое}.",
+            "alternativePatterns": [
+              "Не сме {сказуемое}."
+            ],
+            "ruPattern": "Мы не {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-present-negative-p1pl-e1",
+              "vm-sam-present-negative-p1pl-e2",
+              "vm-sam-present-negative-p1pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-negative-p2pl",
+            "personId": "p2pl",
+            "verbForms": [
+              "не сте"
+            ],
+            "primaryPattern": "Ви́е не сте {сказуемое}.",
+            "alternativePatterns": [
+              "Не сте {сказуемое}."
+            ],
+            "ruPattern": "Вы не {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-present-negative-p2pl-e1",
+              "vm-sam-present-negative-p2pl-e2",
+              "vm-sam-present-negative-p2pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-negative-p3pl",
+            "personId": "p3pl",
+            "verbForms": [
+              "не са"
+            ],
+            "primaryPattern": "Те не са {сказуемое}.",
+            "alternativePatterns": [
+              "Не са {сказуемое}."
+            ],
+            "ruPattern": "Они не {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-present-negative-p3pl-e1",
+              "vm-sam-present-negative-p3pl-e2",
+              "vm-sam-present-negative-p3pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-present-negative-p2pol",
+            "personId": "p2pol",
+            "verbForms": [
+              "не сте"
+            ],
+            "primaryPattern": "Ви́е не сте {сказуемое}.",
+            "alternativePatterns": [
+              "Не сте {сказуемое}."
+            ],
+            "ruPattern": "Вы не {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-present-negative-p2pol-e1",
+              "vm-sam-present-negative-p2pol-e2",
+              "vm-sam-present-negative-p2pol-e3"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vm-sam-past-imperfect-question",
+        "tenseId": "past-imperfect",
+        "speechAct": "question",
+        "rows": [
+          {
+            "id": "vm-sam-past-imperfect-question-p1sg",
+            "personId": "p1sg",
+            "verbForms": [
+              "бях"
+            ],
+            "primaryPattern": "Аз бях ли {сказуемое}?",
+            "alternativePatterns": [
+              "Бях ли {сказуемое}?",
+              "Аз {сказуемое} ли бях?",
+              "{сказуемое} ли бях?"
+            ],
+            "ruPattern": "Я был / была {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-past-imperfect-question-p1sg-e1",
+              "vm-sam-past-imperfect-question-p1sg-e2",
+              "vm-sam-past-imperfect-question-p1sg-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-question-p2sg",
+            "personId": "p2sg",
+            "verbForms": [
+              "бе́ше"
+            ],
+            "primaryPattern": "Ти бе́ше ли {сказуемое}?",
+            "alternativePatterns": [
+              "Бе́ше ли {сказуемое}?",
+              "Ти {сказуемое} ли бе́ше?",
+              "{сказуемое} ли бе́ше?"
+            ],
+            "ruPattern": "Ты был / была {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-past-imperfect-question-p2sg-e1",
+              "vm-sam-past-imperfect-question-p2sg-e2",
+              "vm-sam-past-imperfect-question-p2sg-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-question-p3sg-m",
+            "personId": "p3sg-m",
+            "verbForms": [
+              "бе́ше"
+            ],
+            "primaryPattern": "Той бе́ше ли {сказуемое}?",
+            "alternativePatterns": [
+              "Бе́ше ли {сказуемое}?",
+              "Той {сказуемое} ли бе́ше?",
+              "{сказуемое} ли бе́ше?"
+            ],
+            "ruPattern": "Он был {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-past-imperfect-question-p3sg-m-e1",
+              "vm-sam-past-imperfect-question-p3sg-m-e2",
+              "vm-sam-past-imperfect-question-p3sg-m-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-question-p3sg-f",
+            "personId": "p3sg-f",
+            "verbForms": [
+              "бе́ше"
+            ],
+            "primaryPattern": "Тя бе́ше ли {сказуемое}?",
+            "alternativePatterns": [
+              "Бе́ше ли {сказуемое}?",
+              "Тя {сказуемое} ли бе́ше?",
+              "{сказуемое} ли бе́ше?"
+            ],
+            "ruPattern": "Она была {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-past-imperfect-question-p3sg-f-e1",
+              "vm-sam-past-imperfect-question-p3sg-f-e2",
+              "vm-sam-past-imperfect-question-p3sg-f-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-question-p3sg-n",
+            "personId": "p3sg-n",
+            "verbForms": [
+              "бе́ше"
+            ],
+            "primaryPattern": "То бе́ше ли {сказуемое}?",
+            "alternativePatterns": [
+              "Бе́ше ли {сказуемое}?",
+              "То {сказуемое} ли бе́ше?",
+              "{сказуемое} ли бе́ше?"
+            ],
+            "ruPattern": "Оно было {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-past-imperfect-question-p3sg-n-e1",
+              "vm-sam-past-imperfect-question-p3sg-n-e2",
+              "vm-sam-past-imperfect-question-p3sg-n-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-question-p1pl",
+            "personId": "p1pl",
+            "verbForms": [
+              "бя́хме"
+            ],
+            "primaryPattern": "Ни́е бя́хме ли {сказуемое}?",
+            "alternativePatterns": [
+              "Бя́хме ли {сказуемое}?",
+              "Ни́е {сказуемое} ли бя́хме?",
+              "{сказуемое} ли бя́хме?"
+            ],
+            "ruPattern": "Мы были {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-past-imperfect-question-p1pl-e1",
+              "vm-sam-past-imperfect-question-p1pl-e2",
+              "vm-sam-past-imperfect-question-p1pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-question-p2pl",
+            "personId": "p2pl",
+            "verbForms": [
+              "бя́хте"
+            ],
+            "primaryPattern": "Ви́е бя́хте ли {сказуемое}?",
+            "alternativePatterns": [
+              "Бя́хте ли {сказуемое}?",
+              "Ви́е {сказуемое} ли бя́хте?",
+              "{сказуемое} ли бя́хте?"
+            ],
+            "ruPattern": "Вы были {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-past-imperfect-question-p2pl-e1",
+              "vm-sam-past-imperfect-question-p2pl-e2",
+              "vm-sam-past-imperfect-question-p2pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-question-p3pl",
+            "personId": "p3pl",
+            "verbForms": [
+              "бя́ха"
+            ],
+            "primaryPattern": "Те бя́ха ли {сказуемое}?",
+            "alternativePatterns": [
+              "Бя́ха ли {сказуемое}?",
+              "Те {сказуемое} ли бя́ха?",
+              "{сказуемое} ли бя́ха?"
+            ],
+            "ruPattern": "Они были {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-past-imperfect-question-p3pl-e1",
+              "vm-sam-past-imperfect-question-p3pl-e2",
+              "vm-sam-past-imperfect-question-p3pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-question-p2pol",
+            "personId": "p2pol",
+            "verbForms": [
+              "бя́хте"
+            ],
+            "primaryPattern": "Ви́е бя́хте ли {сказуемое}?",
+            "alternativePatterns": [
+              "Бя́хте ли {сказуемое}?",
+              "Ви́е {сказуемое} ли бя́хте?",
+              "{сказуемое} ли бя́хте?"
+            ],
+            "ruPattern": "Вы были {сказуемое}?",
+            "exampleIds": [
+              "vm-sam-past-imperfect-question-p2pol-e1",
+              "vm-sam-past-imperfect-question-p2pol-e2",
+              "vm-sam-past-imperfect-question-p2pol-e3"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vm-sam-past-imperfect-affirmative",
+        "tenseId": "past-imperfect",
+        "speechAct": "affirmative",
+        "rows": [
+          {
+            "id": "vm-sam-past-imperfect-affirmative-p1sg",
+            "personId": "p1sg",
+            "verbForms": [
+              "бях"
+            ],
+            "primaryPattern": "Аз бях {сказуемое}.",
+            "alternativePatterns": [
+              "Бях {сказуемое}."
+            ],
+            "ruPattern": "Я был / была {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-past-imperfect-affirmative-p1sg-e1",
+              "vm-sam-past-imperfect-affirmative-p1sg-e2",
+              "vm-sam-past-imperfect-affirmative-p1sg-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-affirmative-p2sg",
+            "personId": "p2sg",
+            "verbForms": [
+              "бе́ше"
+            ],
+            "primaryPattern": "Ти бе́ше {сказуемое}.",
+            "alternativePatterns": [
+              "Бе́ше {сказуемое}."
+            ],
+            "ruPattern": "Ты был / была {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-past-imperfect-affirmative-p2sg-e1",
+              "vm-sam-past-imperfect-affirmative-p2sg-e2",
+              "vm-sam-past-imperfect-affirmative-p2sg-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-affirmative-p3sg-m",
+            "personId": "p3sg-m",
+            "verbForms": [
+              "бе́ше"
+            ],
+            "primaryPattern": "Той бе́ше {сказуемое}.",
+            "alternativePatterns": [
+              "Бе́ше {сказуемое}."
+            ],
+            "ruPattern": "Он был {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-past-imperfect-affirmative-p3sg-m-e1",
+              "vm-sam-past-imperfect-affirmative-p3sg-m-e2",
+              "vm-sam-past-imperfect-affirmative-p3sg-m-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-affirmative-p3sg-f",
+            "personId": "p3sg-f",
+            "verbForms": [
+              "бе́ше"
+            ],
+            "primaryPattern": "Тя бе́ше {сказуемое}.",
+            "alternativePatterns": [
+              "Бе́ше {сказуемое}."
+            ],
+            "ruPattern": "Она была {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-past-imperfect-affirmative-p3sg-f-e1",
+              "vm-sam-past-imperfect-affirmative-p3sg-f-e2",
+              "vm-sam-past-imperfect-affirmative-p3sg-f-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-affirmative-p3sg-n",
+            "personId": "p3sg-n",
+            "verbForms": [
+              "бе́ше"
+            ],
+            "primaryPattern": "То бе́ше {сказуемое}.",
+            "alternativePatterns": [
+              "Бе́ше {сказуемое}."
+            ],
+            "ruPattern": "Оно было {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-past-imperfect-affirmative-p3sg-n-e1",
+              "vm-sam-past-imperfect-affirmative-p3sg-n-e2",
+              "vm-sam-past-imperfect-affirmative-p3sg-n-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-affirmative-p1pl",
+            "personId": "p1pl",
+            "verbForms": [
+              "бя́хме"
+            ],
+            "primaryPattern": "Ни́е бя́хме {сказуемое}.",
+            "alternativePatterns": [
+              "Бя́хме {сказуемое}."
+            ],
+            "ruPattern": "Мы были {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-past-imperfect-affirmative-p1pl-e1",
+              "vm-sam-past-imperfect-affirmative-p1pl-e2",
+              "vm-sam-past-imperfect-affirmative-p1pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-affirmative-p2pl",
+            "personId": "p2pl",
+            "verbForms": [
+              "бя́хте"
+            ],
+            "primaryPattern": "Ви́е бя́хте {сказуемое}.",
+            "alternativePatterns": [
+              "Бя́хте {сказуемое}."
+            ],
+            "ruPattern": "Вы были {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-past-imperfect-affirmative-p2pl-e1",
+              "vm-sam-past-imperfect-affirmative-p2pl-e2",
+              "vm-sam-past-imperfect-affirmative-p2pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-affirmative-p3pl",
+            "personId": "p3pl",
+            "verbForms": [
+              "бя́ха"
+            ],
+            "primaryPattern": "Те бя́ха {сказуемое}.",
+            "alternativePatterns": [
+              "Бя́ха {сказуемое}."
+            ],
+            "ruPattern": "Они были {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-past-imperfect-affirmative-p3pl-e1",
+              "vm-sam-past-imperfect-affirmative-p3pl-e2",
+              "vm-sam-past-imperfect-affirmative-p3pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-affirmative-p2pol",
+            "personId": "p2pol",
+            "verbForms": [
+              "бя́хте"
+            ],
+            "primaryPattern": "Ви́е бя́хте {сказуемое}.",
+            "alternativePatterns": [
+              "Бя́хте {сказуемое}."
+            ],
+            "ruPattern": "Вы были {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-past-imperfect-affirmative-p2pol-e1",
+              "vm-sam-past-imperfect-affirmative-p2pol-e2",
+              "vm-sam-past-imperfect-affirmative-p2pol-e3"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vm-sam-past-imperfect-negative",
+        "tenseId": "past-imperfect",
+        "speechAct": "negative",
+        "rows": [
+          {
+            "id": "vm-sam-past-imperfect-negative-p1sg",
+            "personId": "p1sg",
+            "verbForms": [
+              "не бях"
+            ],
+            "primaryPattern": "Аз не бях {сказуемое}.",
+            "alternativePatterns": [
+              "Не бях {сказуемое}."
+            ],
+            "ruPattern": "Я не был / была {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-past-imperfect-negative-p1sg-e1",
+              "vm-sam-past-imperfect-negative-p1sg-e2",
+              "vm-sam-past-imperfect-negative-p1sg-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-negative-p2sg",
+            "personId": "p2sg",
+            "verbForms": [
+              "не бе́ше"
+            ],
+            "primaryPattern": "Ти не бе́ше {сказуемое}.",
+            "alternativePatterns": [
+              "Не бе́ше {сказуемое}."
+            ],
+            "ruPattern": "Ты не был / была {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-past-imperfect-negative-p2sg-e1",
+              "vm-sam-past-imperfect-negative-p2sg-e2",
+              "vm-sam-past-imperfect-negative-p2sg-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-negative-p3sg-m",
+            "personId": "p3sg-m",
+            "verbForms": [
+              "не бе́ше"
+            ],
+            "primaryPattern": "Той не бе́ше {сказуемое}.",
+            "alternativePatterns": [
+              "Не бе́ше {сказуемое}."
+            ],
+            "ruPattern": "Он не был {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-past-imperfect-negative-p3sg-m-e1",
+              "vm-sam-past-imperfect-negative-p3sg-m-e2",
+              "vm-sam-past-imperfect-negative-p3sg-m-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-negative-p3sg-f",
+            "personId": "p3sg-f",
+            "verbForms": [
+              "не бе́ше"
+            ],
+            "primaryPattern": "Тя не бе́ше {сказуемое}.",
+            "alternativePatterns": [
+              "Не бе́ше {сказуемое}."
+            ],
+            "ruPattern": "Она не была {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-past-imperfect-negative-p3sg-f-e1",
+              "vm-sam-past-imperfect-negative-p3sg-f-e2",
+              "vm-sam-past-imperfect-negative-p3sg-f-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-negative-p3sg-n",
+            "personId": "p3sg-n",
+            "verbForms": [
+              "не бе́ше"
+            ],
+            "primaryPattern": "То не бе́ше {сказуемое}.",
+            "alternativePatterns": [
+              "Не бе́ше {сказуемое}."
+            ],
+            "ruPattern": "Оно не было {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-past-imperfect-negative-p3sg-n-e1",
+              "vm-sam-past-imperfect-negative-p3sg-n-e2",
+              "vm-sam-past-imperfect-negative-p3sg-n-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-negative-p1pl",
+            "personId": "p1pl",
+            "verbForms": [
+              "не бя́хме"
+            ],
+            "primaryPattern": "Ни́е не бя́хме {сказуемое}.",
+            "alternativePatterns": [
+              "Не бя́хме {сказуемое}."
+            ],
+            "ruPattern": "Мы не были {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-past-imperfect-negative-p1pl-e1",
+              "vm-sam-past-imperfect-negative-p1pl-e2",
+              "vm-sam-past-imperfect-negative-p1pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-negative-p2pl",
+            "personId": "p2pl",
+            "verbForms": [
+              "не бя́хте"
+            ],
+            "primaryPattern": "Ви́е не бя́хте {сказуемое}.",
+            "alternativePatterns": [
+              "Не бя́хте {сказуемое}."
+            ],
+            "ruPattern": "Вы не были {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-past-imperfect-negative-p2pl-e1",
+              "vm-sam-past-imperfect-negative-p2pl-e2",
+              "vm-sam-past-imperfect-negative-p2pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-negative-p3pl",
+            "personId": "p3pl",
+            "verbForms": [
+              "не бя́ха"
+            ],
+            "primaryPattern": "Те не бя́ха {сказуемое}.",
+            "alternativePatterns": [
+              "Не бя́ха {сказуемое}."
+            ],
+            "ruPattern": "Они не были {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-past-imperfect-negative-p3pl-e1",
+              "vm-sam-past-imperfect-negative-p3pl-e2",
+              "vm-sam-past-imperfect-negative-p3pl-e3"
+            ]
+          },
+          {
+            "id": "vm-sam-past-imperfect-negative-p2pol",
+            "personId": "p2pol",
+            "verbForms": [
+              "не бя́хте"
+            ],
+            "primaryPattern": "Ви́е не бя́хте {сказуемое}.",
+            "alternativePatterns": [
+              "Не бя́хте {сказуемое}."
+            ],
+            "ruPattern": "Вы не были {сказуемое}.",
+            "exampleIds": [
+              "vm-sam-past-imperfect-negative-p2pol-e1",
+              "vm-sam-past-imperfect-negative-p2pol-e2",
+              "vm-sam-past-imperfect-negative-p2pol-e3"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "words": [
+    [
+      "вкъ́щи",
+      "дома"
+    ],
+    [
+      "тук",
+      "здесь"
+    ],
+    [
+      "там",
+      "там"
+    ],
+    [
+      "в Со́фия",
+      "в Софии"
+    ],
+    [
+      "на уро́к",
+      "на уроке"
+    ],
+    [
+      "на репети́ция",
+      "на репетиции"
+    ],
+    [
+      "в спи́съка",
+      "в списке"
+    ],
+    [
+      "в гру́пата",
+      "в группе"
+    ],
+    [
+      "в отбо́ра",
+      "в команде"
+    ],
+    [
+      "на ма́сата",
+      "на столе"
+    ],
+    [
+      "в па́пката",
+      "в папке"
+    ],
+    [
+      "писмо́",
+      "письмо"
+    ],
+    [
+      "сега́",
+      "сейчас"
+    ],
+    [
+      "вче́ра",
+      "вчера"
+    ],
+    [
+      "у́тре",
+      "завтра"
+    ],
+    [
+      "ли",
+      "ли (вопросительная частица)"
+    ],
+    [
+      "ще",
+      "частица будущего времени"
+    ],
+    [
+      "ня́ма да",
+      "не буду / не будет и т. п."
+    ]
+  ],
+  "rules": [
+    "Матрица 3×3 — учебная модель, а не исчерпывающая система времён болгарского. В этой версии три времени и три речевых действия; 8 личных местоимений, дополнительно вежливое Ви́е. Той/тя/то имеют одну форму 3-го лица единственного числа, но различную референцию. Вежливое обращение к одному лицу использует глагольные формы множественного числа.",
+    "Настоящее: Аз съм в гру́пата. / В гру́пата съм. Краткие формы съм/си/е/сме/сте/са в нейтральной фразе не ставят в начало без опоры. Отрицание: не + форма съм. Не съм в гру́пата. В русском переводе связка в настоящем обычно не выражается: Я в группе.",
+    "В прошлом здесь учим описывать состояние в определённое прошедшее время: Вче́ра тя бе́ше вкъ́щи. Для этого пилота выбрана парадигма имперфекта (минувшее несвершенное). Отрицание: не + форма. У съм формы аориста частично совпадают, но короткое бе во 2/3 лице ед. ч. относится к аористной парадигме в словаре ИБЕ–БАН; оно не является целевой формой упражнения на имперфект. Не переносить это автоматически на другие глаголы и не говорить, что все другие формы неверны. Перфект (бил съм и т. п.) изучается отдельно.",
+    "Будущее: ще + личная форма бъ́да либо ще + личная форма съм: У́тре ще бъ́да в гру́пата. / У́тре ще съм в гру́пата. Оба варианта нормативны. Для отрицания здесь ня́ма да + та же личная форма: У́тре ня́ма да бъ́да в гру́пата. / У́тре ня́ма да съм в гру́пата. Не образовывать целевое отрицание добавлением не к ще.",
+    "Общий вопрос с ли (положительная форма): частица следует за тем, что спрашивается. В настоящем при краткой связке обычный порядок: Той вкъ́щи ли е? В прошлом и будущем: Той бе́ше ли вкъ́щи вче́ра? / Той ще бъ́де ли вкъ́щи у́тре? Допустим и фокус на сказуемом: Вкъ́щи ли ще бъ́де? (с нужным личным окончанием). Для тренировки с ли не принимаем только вопросительную интонацию или дали вместо ли, хотя такие вопросы возможны в языке.",
+    "Не смешивать вопрос о состоянии с вопросом о подлежащем: Той вкъ́щи ли е? — Он дома?; Той ли е вкъ́щи? — Это он дома? (подтверждение личности); Кой е вкъ́щи? — Кто дома? (открытый вопрос с вопросительным словом, ли не требуется). Последние два типа тренируются отдельно и не входят в 3×3. Отрицательный общий вопрос тоже не входит в эту матрицу; отдельная тема по согласованию.",
+    "Местоимение опускается, если лицо и референт ясны из контекста; каждое задание задаёт этот контекст. Не предъявлять фразу без местоимения на обратный перевод, если нужно различить он/она/оно. В русском прошедшем грамматический род указан контекстом для я/ты и различается только для единственного числа; в болгарской целевой форме нет родового окончания.",
+    "Ударения: знак acute в словах с подтверждённой лексической позицией; односложные слова и безударные частицы отдельно не размечаются. Речевое (логическое) ударение может зависеть от контекста. Учебные ответы содержат размеченные и обычные орфографические варианты; не менять й/и или ѝ/и. Частично размеченная запись и эквивалентный свободный порядок слов требуют согласованного расширения проверки (FEATURE-002); не считать приведённый список исчерпывающим словарём всего языка.",
+    "Поля primaryPattern и alternativePatterns — схемы со слотами в фигурных скобках, не готовые предложения для проверки. Употреблять образцы и ответы из конкретного банка. Варианты с опущенным местоимением допустимы только при заданном контексте. В настоящем при опущении местоимения краткие формы не должны оставаться без опоры."
+  ],
+  "scope": {
+    "confirmedTask": 5,
+    "pilotOnly": true,
+    "status": "prepared-not-integrated",
+    "pastPolicy": "past-imperfect-context-state",
+    "questionPolicy": "positive-yes-no-with-li",
+    "futurePolicy": "buda-or-sam",
+    "explicitlyExcluded": [
+      "Другие прошедшие времена и видовые пары",
+      "Отрицательный вопрос в основной матрице",
+      "Безличные конструкции",
+      "Иные употребления съм как вспомогательного глагола",
+      "Новые глаголы до согласования с пользователем"
+    ]
+  },
+  "banks": [
+    {
+      "cellId": "vm-sam-future-question",
+      "tenseId": "future",
+      "speechAct": "question",
+      "path": "./data/verb-matrices/sam/future-question.json",
+      "examples": 27,
+      "questions": 54
+    },
+    {
+      "cellId": "vm-sam-future-affirmative",
+      "tenseId": "future",
+      "speechAct": "affirmative",
+      "path": "./data/verb-matrices/sam/future-affirmative.json",
+      "examples": 27,
+      "questions": 54
+    },
+    {
+      "cellId": "vm-sam-future-negative",
+      "tenseId": "future",
+      "speechAct": "negative",
+      "path": "./data/verb-matrices/sam/future-negative.json",
+      "examples": 27,
+      "questions": 54
+    },
+    {
+      "cellId": "vm-sam-present-question",
+      "tenseId": "present",
+      "speechAct": "question",
+      "path": "./data/verb-matrices/sam/present-question.json",
+      "examples": 27,
+      "questions": 54
+    },
+    {
+      "cellId": "vm-sam-present-affirmative",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "path": "./data/verb-matrices/sam/present-affirmative.json",
+      "examples": 27,
+      "questions": 54
+    },
+    {
+      "cellId": "vm-sam-present-negative",
+      "tenseId": "present",
+      "speechAct": "negative",
+      "path": "./data/verb-matrices/sam/present-negative.json",
+      "examples": 27,
+      "questions": 54
+    },
+    {
+      "cellId": "vm-sam-past-imperfect-question",
+      "tenseId": "past-imperfect",
+      "speechAct": "question",
+      "path": "./data/verb-matrices/sam/past-imperfect-question.json",
+      "examples": 27,
+      "questions": 54
+    },
+    {
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "path": "./data/verb-matrices/sam/past-imperfect-affirmative.json",
+      "examples": 27,
+      "questions": 54
+    },
+    {
+      "cellId": "vm-sam-past-imperfect-negative",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "path": "./data/verb-matrices/sam/past-imperfect-negative.json",
+      "examples": 27,
+      "questions": 54
+    }
+  ],
+  "focusContrastFile": "./data/verb-matrices/sam/focus-contrast.json",
+  "proposedSequence": {
+    "basis": "Педагогический порядок по коммуникативной полезности и типовым ситуациям A1–A2, не частотный рейтинг по корпусу; после съм последующие глаголы — только предложения, сверить с очередностью репетитора.",
+    "verbs": [
+      {
+        "id": "sam",
+        "lemma": "съм",
+        "ru": "быть",
+        "level": "A1",
+        "reason": "Базовая связка; пилот готов.",
+        "order": 1,
+        "status": "pilot-prepared"
+      },
+      {
+        "id": "kazvam-se",
+        "lemma": "ка́звам се",
+        "ru": "называться",
+        "level": "A1",
+        "reason": "Пройденная тема знакомства; положение се и личные окончания.",
+        "order": 2,
+        "status": "proposed-not-authorized"
+      },
+      {
+        "id": "imam",
+        "lemma": "и́мам",
+        "ru": "иметь",
+        "level": "A1",
+        "reason": "Владение; отдельное отрицание ня́мам.",
+        "order": 3,
+        "status": "proposed-not-authorized"
+      },
+      {
+        "id": "iskam",
+        "lemma": "и́скам",
+        "ru": "хотеть",
+        "level": "A1",
+        "reason": "Желания и просьбы; позднее да + глагол.",
+        "order": 4,
+        "status": "proposed-not-authorized"
+      },
+      {
+        "id": "moga",
+        "lemma": "мо́га",
+        "ru": "мочь, уметь",
+        "level": "A1",
+        "reason": "Способность; позднее да + глагол.",
+        "order": 5,
+        "status": "proposed-not-authorized"
+      },
+      {
+        "id": "zhiveya",
+        "lemma": "живе́я",
+        "ru": "жить",
+        "level": "A1",
+        "reason": "Место проживания.",
+        "order": 6,
+        "status": "proposed-not-authorized"
+      },
+      {
+        "id": "rabotya",
+        "lemma": "рабо́тя",
+        "ru": "работать",
+        "level": "A1",
+        "reason": "Работа и профессия.",
+        "order": 7,
+        "status": "proposed-not-authorized"
+      },
+      {
+        "id": "ucha",
+        "lemma": "у́ча",
+        "ru": "учить, учиться (в зависимости от контекста)",
+        "level": "A1",
+        "reason": "Учёба.",
+        "order": 8,
+        "status": "proposed-not-authorized"
+      },
+      {
+        "id": "govorya",
+        "lemma": "гово́ря",
+        "ru": "говорить",
+        "level": "A1",
+        "reason": "Коммуникация.",
+        "order": 9,
+        "status": "proposed-not-authorized"
+      },
+      {
+        "id": "razbiram",
+        "lemma": "разби́рам",
+        "ru": "понимать",
+        "level": "A1",
+        "reason": "Понимание речи.",
+        "order": 10,
+        "status": "proposed-not-authorized"
+      },
+      {
+        "id": "pravya",
+        "lemma": "пра́вя",
+        "ru": "делать",
+        "level": "A1",
+        "reason": "Базовые действия.",
+        "order": 11,
+        "status": "proposed-not-authorized"
+      },
+      {
+        "id": "znam",
+        "lemma": "знам",
+        "ru": "знать",
+        "level": "A1",
+        "reason": "Знания, информация.",
+        "order": 12,
+        "status": "proposed-not-authorized"
+      },
+      {
+        "id": "cheta",
+        "lemma": "че́та",
+        "ru": "читать",
+        "level": "A1",
+        "reason": "Повседневные и учебные действия.",
+        "order": 13,
+        "status": "proposed-not-authorized"
+      },
+      {
+        "id": "pisha",
+        "lemma": "пи́ша",
+        "ru": "писать",
+        "level": "A1",
+        "reason": "Письменная коммуникация.",
+        "order": 14,
+        "status": "proposed-not-authorized"
+      },
+      {
+        "id": "slusham",
+        "lemma": "слу́шам",
+        "ru": "слушать",
+        "level": "A1",
+        "reason": "Музыка и аудирование.",
+        "order": 15,
+        "status": "proposed-not-authorized"
+      },
+      {
+        "id": "gledam",
+        "lemma": "гле́дам",
+        "ru": "смотреть",
+        "level": "A1",
+        "reason": "Повседневные действия.",
+        "order": 16,
+        "status": "proposed-not-authorized"
+      },
+      {
+        "id": "yam",
+        "lemma": "ям",
+        "ru": "есть",
+        "level": "A1",
+        "reason": "Еда.",
+        "order": 17,
+        "status": "proposed-not-authorized"
+      },
+      {
+        "id": "piya",
+        "lemma": "пи́я",
+        "ru": "пить",
+        "level": "A1",
+        "reason": "Напитки.",
+        "order": 18,
+        "status": "proposed-not-authorized"
+      },
+      {
+        "id": "otivam",
+        "lemma": "оти́вам",
+        "ru": "идти, отправляться",
+        "level": "A1–A2",
+        "reason": "Движение; различать направление и вид.",
+        "order": 19,
+        "status": "proposed-not-authorized"
+      },
+      {
+        "id": "idvam",
+        "lemma": "и́двам",
+        "ru": "приходить, приезжать",
+        "level": "A1–A2",
+        "reason": "Движение к ориентиру.",
+        "order": 20,
+        "status": "proposed-not-authorized"
+      },
+      {
+        "id": "kupuvam",
+        "lemma": "купу́вам",
+        "ru": "покупать",
+        "level": "A1–A2",
+        "reason": "Покупки; затем видовая пара.",
+        "order": 21,
+        "status": "proposed-not-authorized"
+      },
+      {
+        "id": "patuvam",
+        "lemma": "пъту́вам",
+        "ru": "путешествовать, ездить",
+        "level": "A1–A2",
+        "reason": "Поездки; контекст выбора прошедшего.",
+        "order": 22,
+        "status": "proposed-not-authorized"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "ban-sam",
+      "name": "ИБЕ–БАН, LexIT: съм",
+      "url": "https://ibl.bas.bg/dictionary_portal/lang/en/съм",
+      "supports": "Настоящее, имперфект и совпадение форм с аористом; ударения прошедших форм."
+    },
+    {
+      "id": "ban-future",
+      "name": "ИБЕ–БАН, Езикови справки: глаголни форми",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/glagolni-formi-8",
+      "supports": "Нормативность обоих вариантов будущего."
+    },
+    {
+      "id": "mu-sofia",
+      "name": "Медицинский университет Софии, учебные материалы: Verb to be — Future and Past",
+      "url": "https://deos.mu-sofia.bg/remote_edu_bulgarian/todorova/VERB%20to%20be%20Future%20and%20Past.pdf",
+      "supports": "Личные формы во всех трёх временах, отрицание будущего, в том числе вежливое обращение."
+    },
+    {
+      "id": "su-tense",
+      "name": "Софийский университет, грамматика: система глагольных времён",
+      "url": "https://www.slav.uni-sofia.bg/grammar/morf30.html",
+      "supports": "Различение имперфекта, аориста, перфекта и других времён."
+    },
+    {
+      "id": "questions",
+      "name": "Colloquial Bulgarian — The Complete Course for Beginners, Unit 1 (издательский фрагмент)",
+      "url": "https://api.pageplace.de/preview/DT0400.9781317306764_A25638580/preview-9781317306764_A25638580.pdf",
+      "supports": "Положение ли после фокусируемого компонента; особая позиция краткой связки в настоящем, вопросительные слова."
+    },
+    {
+      "id": "caritas-a1",
+      "name": "Учебные материалы Caritas, Bulgarian A1, раздел 14",
+      "url": "https://caritas.bg/cms/wp-content/uploads/2019/01/A1-English_2nd-edtition.pdf",
+      "supports": "Вопрос с ли, вопросы с вопросительными словами, опущение местоимения."
+    },
+    {
+      "id": "dictionary",
+      "name": "Речник на българския език (Читанка)",
+      "url": "https://rechnik.chitanka.info/",
+      "supports": "Ударения в используемой лексике и рекомендуемых глаголах."
+    },
+    {
+      "id": "buda-stress",
+      "name": "Wiktionary: бъда, парадигма",
+      "url": "https://en.wiktionary.org/wiki/бъда#Bulgarian",
+      "supports": "Ударение во всех формах бъ́да, ня́ма да и прошедших формах; дополнительно к нормативным источникам."
+    }
+  ],
+  "supplemental": {
+    "examples": 9,
+    "questions": 18,
+    "note": "Отдельно от 3×3: общий вопрос, выделение подлежащего с ли и открытый вопрос с кой."
+  }
+}

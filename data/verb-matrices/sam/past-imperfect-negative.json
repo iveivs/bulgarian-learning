@@ -1,0 +1,2037 @@
+{
+  "schemaVersion": 1,
+  "id": "vm-sam-past-imperfect-negative-practice",
+  "matrixId": "verb-matrix-sam",
+  "cellId": "vm-sam-past-imperfect-negative",
+  "tenseId": "past-imperfect",
+  "speechAct": "negative",
+  "examples": [
+    {
+      "id": "vm-sam-past-imperfect-negative-p1sg-e1",
+      "formId": "vm-sam-past-imperfect-negative-p1sg",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p1sg",
+      "contextId": "team",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Состав команды. Русский род: мужской.",
+      "bg": "Аз не бях в отбо́ра вче́ра.",
+      "ru": "Я вчера не был в команде.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p1sg-e1-ru-bg",
+        "vm-sam-past-imperfect-negative-p1sg-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p1sg-e2",
+      "formId": "vm-sam-past-imperfect-negative-p1sg",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p1sg",
+      "contextId": "home",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Местонахождение дома. Русский род: женский.",
+      "bg": "Аз не бях вкъ́щи вче́ра.",
+      "ru": "Я вчера не была дома.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p1sg-e2-ru-bg",
+        "vm-sam-past-imperfect-negative-p1sg-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p1sg-e3",
+      "formId": "vm-sam-past-imperfect-negative-p1sg",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p1sg",
+      "contextId": "here",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Место, где находится говорящий. Русский род: мужской.",
+      "bg": "Аз не бях тук вче́ра.",
+      "ru": "Я вчера не был здесь.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p1sg-e3-ru-bg",
+        "vm-sam-past-imperfect-negative-p1sg-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2sg-e1",
+      "formId": "vm-sam-past-imperfect-negative-p2sg",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2sg",
+      "contextId": "here",
+      "contextRu": "Один собеседник, обращение на «ты». Место, где находится говорящий. Русский род: мужской.",
+      "bg": "Ти не бе́ше тук вче́ра.",
+      "ru": "Ты вчера не был здесь.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p2sg-e1-ru-bg",
+        "vm-sam-past-imperfect-negative-p2sg-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2sg-e2",
+      "formId": "vm-sam-past-imperfect-negative-p2sg",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2sg",
+      "contextId": "there",
+      "contextRu": "Один собеседник, обращение на «ты». Речь об уже названном месте. Русский род: женский.",
+      "bg": "Ти не бе́ше там вче́ра.",
+      "ru": "Ты вчера не была там.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p2sg-e2-ru-bg",
+        "vm-sam-past-imperfect-negative-p2sg-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2sg-e3",
+      "formId": "vm-sam-past-imperfect-negative-p2sg",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2sg",
+      "contextId": "sofia",
+      "contextRu": "Один собеседник, обращение на «ты». Местонахождение в городе. Русский род: мужской.",
+      "bg": "Ти не бе́ше в Со́фия вче́ра.",
+      "ru": "Ты вчера не был в Софии.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p2sg-e3-ru-bg",
+        "vm-sam-past-imperfect-negative-p2sg-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-m-e1",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-m",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-m",
+      "contextId": "sofia",
+      "contextRu": "Речь о мужчине. Местонахождение в городе.",
+      "bg": "Той не бе́ше в Со́фия вче́ра.",
+      "ru": "Он вчера не был в Софии.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p3sg-m-e1-ru-bg",
+        "vm-sam-past-imperfect-negative-p3sg-m-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-m-e2",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-m",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-m",
+      "contextId": "lesson",
+      "contextRu": "Речь о мужчине. Занятие, расписание.",
+      "bg": "Той не бе́ше на уро́к вче́ра.",
+      "ru": "Он вчера не был на уроке.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p3sg-m-e2-ru-bg",
+        "vm-sam-past-imperfect-negative-p3sg-m-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-m-e3",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-m",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-m",
+      "contextId": "rehearsal",
+      "contextRu": "Речь о мужчине. Музыкальная репетиция.",
+      "bg": "Той не бе́ше на репети́ция вче́ра.",
+      "ru": "Он вчера не был на репетиции.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p3sg-m-e3-ru-bg",
+        "vm-sam-past-imperfect-negative-p3sg-m-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-f-e1",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-f",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-f",
+      "contextId": "rehearsal",
+      "contextRu": "Речь о женщине. Музыкальная репетиция.",
+      "bg": "Тя не бе́ше на репети́ция вче́ра.",
+      "ru": "Она вчера не была на репетиции.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p3sg-f-e1-ru-bg",
+        "vm-sam-past-imperfect-negative-p3sg-f-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-f-e2",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-f",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-f",
+      "contextId": "list",
+      "contextRu": "Речь о женщине. Список участников.",
+      "bg": "Тя не бе́ше в спи́съка вче́ра.",
+      "ru": "Она вчера не была в списке.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p3sg-f-e2-ru-bg",
+        "vm-sam-past-imperfect-negative-p3sg-f-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-f-e3",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-f",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-f",
+      "contextId": "group",
+      "contextRu": "Речь о женщине. Состав учебной группы.",
+      "bg": "Тя не бе́ше в гру́пата вче́ра.",
+      "ru": "Она вчера не была в группе.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p3sg-f-e3-ru-bg",
+        "vm-sam-past-imperfect-negative-p3sg-f-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-n-e1",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-n",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-n",
+      "contextId": "table",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо лежит на столе.",
+      "bg": "То не бе́ше на ма́сата вче́ра.",
+      "ru": "Оно вчера не было на столе.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p3sg-n-e1-ru-bg",
+        "vm-sam-past-imperfect-negative-p3sg-n-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-n-e2",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-n",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-n",
+      "contextId": "folder",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.",
+      "bg": "То не бе́ше в па́пката вче́ра.",
+      "ru": "Оно вчера не было в папке.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p3sg-n-e2-ru-bg",
+        "vm-sam-past-imperfect-negative-p3sg-n-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-n-e3",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-n",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-n",
+      "contextId": "here",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Место, где находится говорящий.",
+      "bg": "То не бе́ше тук вче́ра.",
+      "ru": "Оно вчера не было здесь.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p3sg-n-e3-ru-bg",
+        "vm-sam-past-imperfect-negative-p3sg-n-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p1pl-e1",
+      "formId": "vm-sam-past-imperfect-negative-p1pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p1pl",
+      "contextId": "home",
+      "contextRu": "Говорящий и другие люди. Местонахождение дома.",
+      "bg": "Ни́е не бя́хме вкъ́щи вче́ра.",
+      "ru": "Мы вчера не были дома.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p1pl-e1-ru-bg",
+        "vm-sam-past-imperfect-negative-p1pl-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p1pl-e2",
+      "formId": "vm-sam-past-imperfect-negative-p1pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p1pl",
+      "contextId": "here",
+      "contextRu": "Говорящий и другие люди. Место, где находится говорящий.",
+      "bg": "Ни́е не бя́хме тук вче́ра.",
+      "ru": "Мы вчера не были здесь.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p1pl-e2-ru-bg",
+        "vm-sam-past-imperfect-negative-p1pl-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p1pl-e3",
+      "formId": "vm-sam-past-imperfect-negative-p1pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p1pl",
+      "contextId": "there",
+      "contextRu": "Говорящий и другие люди. Речь об уже названном месте.",
+      "bg": "Ни́е не бя́хме там вче́ра.",
+      "ru": "Мы вчера не были там.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p1pl-e3-ru-bg",
+        "vm-sam-past-imperfect-negative-p1pl-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2pl-e1",
+      "formId": "vm-sam-past-imperfect-negative-p2pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2pl",
+      "contextId": "there",
+      "contextRu": "Несколько собеседников. Речь об уже названном месте.",
+      "bg": "Ви́е не бя́хте там вче́ра.",
+      "ru": "Вы вчера не были там.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p2pl-e1-ru-bg",
+        "vm-sam-past-imperfect-negative-p2pl-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2pl-e2",
+      "formId": "vm-sam-past-imperfect-negative-p2pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2pl",
+      "contextId": "sofia",
+      "contextRu": "Несколько собеседников. Местонахождение в городе.",
+      "bg": "Ви́е не бя́хте в Со́фия вче́ра.",
+      "ru": "Вы вчера не были в Софии.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p2pl-e2-ru-bg",
+        "vm-sam-past-imperfect-negative-p2pl-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2pl-e3",
+      "formId": "vm-sam-past-imperfect-negative-p2pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2pl",
+      "contextId": "lesson",
+      "contextRu": "Несколько собеседников. Занятие, расписание.",
+      "bg": "Ви́е не бя́хте на уро́к вче́ра.",
+      "ru": "Вы вчера не были на уроке.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p2pl-e3-ru-bg",
+        "vm-sam-past-imperfect-negative-p2pl-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3pl-e1",
+      "formId": "vm-sam-past-imperfect-negative-p3pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3pl",
+      "contextId": "lesson",
+      "contextRu": "Речь о нескольких людях. Занятие, расписание.",
+      "bg": "Те не бя́ха на уро́к вче́ра.",
+      "ru": "Они вчера не были на уроке.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p3pl-e1-ru-bg",
+        "vm-sam-past-imperfect-negative-p3pl-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3pl-e2",
+      "formId": "vm-sam-past-imperfect-negative-p3pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3pl",
+      "contextId": "rehearsal",
+      "contextRu": "Речь о нескольких людях. Музыкальная репетиция.",
+      "bg": "Те не бя́ха на репети́ция вче́ра.",
+      "ru": "Они вчера не были на репетиции.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p3pl-e2-ru-bg",
+        "vm-sam-past-imperfect-negative-p3pl-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3pl-e3",
+      "formId": "vm-sam-past-imperfect-negative-p3pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3pl",
+      "contextId": "list",
+      "contextRu": "Речь о нескольких людях. Список участников.",
+      "bg": "Те не бя́ха в спи́съка вче́ра.",
+      "ru": "Они вчера не были в списке.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p3pl-e3-ru-bg",
+        "vm-sam-past-imperfect-negative-p3pl-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2pol-e1",
+      "formId": "vm-sam-past-imperfect-negative-p2pol",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2pol",
+      "contextId": "list",
+      "contextRu": "Вежливое обращение к одному собеседнику. Список участников.",
+      "bg": "Ви́е не бя́хте в спи́съка вче́ра.",
+      "ru": "Вы вчера не были в списке.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p2pol-e1-ru-bg",
+        "vm-sam-past-imperfect-negative-p2pol-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2pol-e2",
+      "formId": "vm-sam-past-imperfect-negative-p2pol",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2pol",
+      "contextId": "group",
+      "contextRu": "Вежливое обращение к одному собеседнику. Состав учебной группы.",
+      "bg": "Ви́е не бя́хте в гру́пата вче́ра.",
+      "ru": "Вы вчера не были в группе.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p2pol-e2-ru-bg",
+        "vm-sam-past-imperfect-negative-p2pol-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2pol-e3",
+      "formId": "vm-sam-past-imperfect-negative-p2pol",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2pol",
+      "contextId": "team",
+      "contextRu": "Вежливое обращение к одному собеседнику. Состав команды.",
+      "bg": "Ви́е не бя́хте в отбо́ра вче́ра.",
+      "ru": "Вы вчера не были в команде.",
+      "questionIds": [
+        "vm-sam-past-imperfect-negative-p2pol-e3-ru-bg",
+        "vm-sam-past-imperfect-negative-p2pol-e3-bg-ru"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "vm-sam-past-imperfect-negative-p1sg-e1-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p1sg-e1",
+      "formId": "vm-sam-past-imperfect-negative-p1sg",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p1sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Состав команды. Русский род: мужской.",
+      "sourceText": "Я вчера не был в команде.",
+      "prompt": "Переведи на болгарский: Я вчера не был в команде. [Контекст: Говорящий о себе; род определяется ситуацией. Состав команды. Русский род: мужской.]",
+      "answers": [
+        "Аз не бях в отбо́ра вче́ра.",
+        "Аз не бях в отбора вчера.",
+        "Аз вче́ра не бях в отбо́ра.",
+        "Аз вчера не бях в отбора.",
+        "Вче́ра аз не бях в отбо́ра.",
+        "Вчера аз не бях в отбора.",
+        "Не бях в отбо́ра вче́ра.",
+        "Не бях в отбора вчера.",
+        "Вче́ра не бях в отбо́ра.",
+        "Вчера не бях в отбора.",
+        "В отбо́ра не бях вче́ра.",
+        "В отбора не бях вчера."
+      ],
+      "options": [
+        "Аз не бе́ше в отбо́ра вче́ра.",
+        "Аз ня́ма да бъ́да в отбо́ра у́тре.",
+        "Аз не съм в отбо́ра сега́.",
+        "Аз не бях в отбо́ра вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p1sg-e1-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p1sg-e1",
+      "formId": "vm-sam-past-imperfect-negative-p1sg",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p1sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Состав команды. Русский род: мужской.",
+      "sourceText": "Аз не бях в отбо́ра вче́ра.",
+      "prompt": "Переведи на русский: Аз не бях в отбо́ра вче́ра. [Контекст: Говорящий о себе; род определяется ситуацией. Состав команды. Русский род: мужской.]",
+      "answers": [
+        "Я вчера не был в команде.",
+        "Я не был в команде вчера.",
+        "Вчера я не был в команде."
+      ],
+      "options": [
+        "Я завтра не буду в команде.",
+        "Я сейчас не в команде.",
+        "Я вчера не был дома.",
+        "Я вчера не был в команде."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p1sg-e2-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p1sg-e2",
+      "formId": "vm-sam-past-imperfect-negative-p1sg",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p1sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Местонахождение дома. Русский род: женский.",
+      "sourceText": "Я вчера не была дома.",
+      "prompt": "Переведи на болгарский: Я вчера не была дома. [Контекст: Говорящий о себе; род определяется ситуацией. Местонахождение дома. Русский род: женский.]",
+      "answers": [
+        "Аз не бях вкъ́щи вче́ра.",
+        "Аз не бях вкъщи вчера.",
+        "Аз вче́ра не бях вкъ́щи.",
+        "Аз вчера не бях вкъщи.",
+        "Вче́ра аз не бях вкъ́щи.",
+        "Вчера аз не бях вкъщи.",
+        "Не бях вкъ́щи вче́ра.",
+        "Не бях вкъщи вчера.",
+        "Вче́ра не бях вкъ́щи.",
+        "Вчера не бях вкъщи.",
+        "Вкъ́щи не бях вче́ра.",
+        "Вкъщи не бях вчера."
+      ],
+      "options": [
+        "Аз ня́ма да бъ́да вкъ́щи у́тре.",
+        "Аз не съм вкъ́щи сега́.",
+        "Аз не бях вкъ́щи вче́ра.",
+        "Аз не бе́ше вкъ́щи вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p1sg-e2-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p1sg-e2",
+      "formId": "vm-sam-past-imperfect-negative-p1sg",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p1sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Местонахождение дома. Русский род: женский.",
+      "sourceText": "Аз не бях вкъ́щи вче́ра.",
+      "prompt": "Переведи на русский: Аз не бях вкъ́щи вче́ра. [Контекст: Говорящий о себе; род определяется ситуацией. Местонахождение дома. Русский род: женский.]",
+      "answers": [
+        "Я вчера не была дома.",
+        "Я не была дома вчера.",
+        "Вчера я не была дома."
+      ],
+      "options": [
+        "Я сейчас не дома.",
+        "Я вчера не была здесь.",
+        "Я вчера не была дома.",
+        "Я завтра не буду дома."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p1sg-e3-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p1sg-e3",
+      "formId": "vm-sam-past-imperfect-negative-p1sg",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p1sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Место, где находится говорящий. Русский род: мужской.",
+      "sourceText": "Я вчера не был здесь.",
+      "prompt": "Переведи на болгарский: Я вчера не был здесь. [Контекст: Говорящий о себе; род определяется ситуацией. Место, где находится говорящий. Русский род: мужской.]",
+      "answers": [
+        "Аз не бях тук вче́ра.",
+        "Аз не бях тук вчера.",
+        "Аз вче́ра не бях тук.",
+        "Аз вчера не бях тук.",
+        "Вче́ра аз не бях тук.",
+        "Вчера аз не бях тук.",
+        "Не бях тук вче́ра.",
+        "Не бях тук вчера.",
+        "Вче́ра не бях тук.",
+        "Вчера не бях тук.",
+        "Тук не бях вче́ра.",
+        "Тук не бях вчера."
+      ],
+      "options": [
+        "Аз не съм тук сега́.",
+        "Аз не бях тук вче́ра.",
+        "Аз не бе́ше тук вче́ра.",
+        "Аз ня́ма да бъ́да тук у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p1sg-e3-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p1sg-e3",
+      "formId": "vm-sam-past-imperfect-negative-p1sg",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p1sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Место, где находится говорящий. Русский род: мужской.",
+      "sourceText": "Аз не бях тук вче́ра.",
+      "prompt": "Переведи на русский: Аз не бях тук вче́ра. [Контекст: Говорящий о себе; род определяется ситуацией. Место, где находится говорящий. Русский род: мужской.]",
+      "answers": [
+        "Я вчера не был здесь.",
+        "Я не был здесь вчера.",
+        "Вчера я не был здесь."
+      ],
+      "options": [
+        "Я вчера не был дома.",
+        "Я вчера не был здесь.",
+        "Я завтра не буду здесь.",
+        "Я сейчас не здесь."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2sg-e1-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p2sg-e1",
+      "formId": "vm-sam-past-imperfect-negative-p2sg",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Один собеседник, обращение на «ты». Место, где находится говорящий. Русский род: мужской.",
+      "sourceText": "Ты вчера не был здесь.",
+      "prompt": "Переведи на болгарский: Ты вчера не был здесь. [Контекст: Один собеседник, обращение на «ты». Место, где находится говорящий. Русский род: мужской.]",
+      "answers": [
+        "Ти не бе́ше тук вче́ра.",
+        "Ти не беше тук вчера.",
+        "Ти вче́ра не бе́ше тук.",
+        "Ти вчера не беше тук.",
+        "Вче́ра ти не бе́ше тук.",
+        "Вчера ти не беше тук.",
+        "Не бе́ше тук вче́ра.",
+        "Не беше тук вчера.",
+        "Вче́ра не бе́ше тук.",
+        "Вчера не беше тук.",
+        "Тук не бе́ше вче́ра.",
+        "Тук не беше вчера."
+      ],
+      "options": [
+        "Ти не бе́ше тук вче́ра.",
+        "Ти не бях тук вче́ра.",
+        "Ти ня́ма да бъ́деш тук у́тре.",
+        "Ти не си тук сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2sg-e1-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p2sg-e1",
+      "formId": "vm-sam-past-imperfect-negative-p2sg",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Один собеседник, обращение на «ты». Место, где находится говорящий. Русский род: мужской.",
+      "sourceText": "Ти не бе́ше тук вче́ра.",
+      "prompt": "Переведи на русский: Ти не бе́ше тук вче́ра. [Контекст: Один собеседник, обращение на «ты». Место, где находится говорящий. Русский род: мужской.]",
+      "answers": [
+        "Ты вчера не был здесь.",
+        "Ты не был здесь вчера.",
+        "Вчера ты не был здесь."
+      ],
+      "options": [
+        "Ты вчера не был здесь.",
+        "Ты завтра не будешь здесь.",
+        "Ты сейчас не здесь.",
+        "Ты вчера не был дома."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2sg-e2-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p2sg-e2",
+      "formId": "vm-sam-past-imperfect-negative-p2sg",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Один собеседник, обращение на «ты». Речь об уже названном месте. Русский род: женский.",
+      "sourceText": "Ты вчера не была там.",
+      "prompt": "Переведи на болгарский: Ты вчера не была там. [Контекст: Один собеседник, обращение на «ты». Речь об уже названном месте. Русский род: женский.]",
+      "answers": [
+        "Ти не бе́ше там вче́ра.",
+        "Ти не беше там вчера.",
+        "Ти вче́ра не бе́ше там.",
+        "Ти вчера не беше там.",
+        "Вче́ра ти не бе́ше там.",
+        "Вчера ти не беше там.",
+        "Не бе́ше там вче́ра.",
+        "Не беше там вчера.",
+        "Вче́ра не бе́ше там.",
+        "Вчера не беше там.",
+        "Там не бе́ше вче́ра.",
+        "Там не беше вчера."
+      ],
+      "options": [
+        "Ти не бях там вче́ра.",
+        "Ти ня́ма да бъ́деш там у́тре.",
+        "Ти не си там сега́.",
+        "Ти не бе́ше там вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2sg-e2-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p2sg-e2",
+      "formId": "vm-sam-past-imperfect-negative-p2sg",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Один собеседник, обращение на «ты». Речь об уже названном месте. Русский род: женский.",
+      "sourceText": "Ти не бе́ше там вче́ра.",
+      "prompt": "Переведи на русский: Ти не бе́ше там вче́ра. [Контекст: Один собеседник, обращение на «ты». Речь об уже названном месте. Русский род: женский.]",
+      "answers": [
+        "Ты вчера не была там.",
+        "Ты не была там вчера.",
+        "Вчера ты не была там."
+      ],
+      "options": [
+        "Ты завтра не будешь там.",
+        "Ты сейчас не там.",
+        "Ты вчера не была дома.",
+        "Ты вчера не была там."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2sg-e3-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p2sg-e3",
+      "formId": "vm-sam-past-imperfect-negative-p2sg",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Один собеседник, обращение на «ты». Местонахождение в городе. Русский род: мужской.",
+      "sourceText": "Ты вчера не был в Софии.",
+      "prompt": "Переведи на болгарский: Ты вчера не был в Софии. [Контекст: Один собеседник, обращение на «ты». Местонахождение в городе. Русский род: мужской.]",
+      "answers": [
+        "Ти не бе́ше в Со́фия вче́ра.",
+        "Ти не беше в София вчера.",
+        "Ти вче́ра не бе́ше в Со́фия.",
+        "Ти вчера не беше в София.",
+        "Вче́ра ти не бе́ше в Со́фия.",
+        "Вчера ти не беше в София.",
+        "Не бе́ше в Со́фия вче́ра.",
+        "Не беше в София вчера.",
+        "Вче́ра не бе́ше в Со́фия.",
+        "Вчера не беше в София.",
+        "В Со́фия не бе́ше вче́ра.",
+        "В София не беше вчера."
+      ],
+      "options": [
+        "Ти ня́ма да бъ́деш в Со́фия у́тре.",
+        "Ти не си в Со́фия сега́.",
+        "Ти не бе́ше в Со́фия вче́ра.",
+        "Ти не бях в Со́фия вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2sg-e3-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p2sg-e3",
+      "formId": "vm-sam-past-imperfect-negative-p2sg",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Один собеседник, обращение на «ты». Местонахождение в городе. Русский род: мужской.",
+      "sourceText": "Ти не бе́ше в Со́фия вче́ра.",
+      "prompt": "Переведи на русский: Ти не бе́ше в Со́фия вче́ра. [Контекст: Один собеседник, обращение на «ты». Местонахождение в городе. Русский род: мужской.]",
+      "answers": [
+        "Ты вчера не был в Софии.",
+        "Ты не был в Софии вчера.",
+        "Вчера ты не был в Софии."
+      ],
+      "options": [
+        "Ты сейчас не в Софии.",
+        "Ты вчера не был дома.",
+        "Ты вчера не был в Софии.",
+        "Ты завтра не будешь в Софии."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-m-e1-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p3sg-m-e1",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-m",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-m",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о мужчине. Местонахождение в городе.",
+      "sourceText": "Он вчера не был в Софии.",
+      "prompt": "Переведи на болгарский: Он вчера не был в Софии. [Контекст: Речь о мужчине. Местонахождение в городе.]",
+      "answers": [
+        "Той не бе́ше в Со́фия вче́ра.",
+        "Той не беше в София вчера.",
+        "Той вче́ра не бе́ше в Со́фия.",
+        "Той вчера не беше в София.",
+        "Вче́ра той не бе́ше в Со́фия.",
+        "Вчера той не беше в София.",
+        "Не бе́ше в Со́фия вче́ра.",
+        "Не беше в София вчера.",
+        "Вче́ра не бе́ше в Со́фия.",
+        "Вчера не беше в София.",
+        "В Со́фия не бе́ше вче́ра.",
+        "В София не беше вчера."
+      ],
+      "options": [
+        "Той не е в Со́фия сега́.",
+        "Той не бе́ше в Со́фия вче́ра.",
+        "Той не бях в Со́фия вче́ра.",
+        "Той ня́ма да бъ́де в Со́фия у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-m-e1-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p3sg-m-e1",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-m",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-m",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о мужчине. Местонахождение в городе.",
+      "sourceText": "Той не бе́ше в Со́фия вче́ра.",
+      "prompt": "Переведи на русский: Той не бе́ше в Со́фия вче́ра. [Контекст: Речь о мужчине. Местонахождение в городе.]",
+      "answers": [
+        "Он вчера не был в Софии.",
+        "Он не был в Софии вчера.",
+        "Вчера он не был в Софии."
+      ],
+      "options": [
+        "Он вчера не был дома.",
+        "Он вчера не был в Софии.",
+        "Он завтра не будет в Софии.",
+        "Он сейчас не в Софии."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-m-e2-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p3sg-m-e2",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-m",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-m",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о мужчине. Занятие, расписание.",
+      "sourceText": "Он вчера не был на уроке.",
+      "prompt": "Переведи на болгарский: Он вчера не был на уроке. [Контекст: Речь о мужчине. Занятие, расписание.]",
+      "answers": [
+        "Той не бе́ше на уро́к вче́ра.",
+        "Той не беше на урок вчера.",
+        "Той вче́ра не бе́ше на уро́к.",
+        "Той вчера не беше на урок.",
+        "Вче́ра той не бе́ше на уро́к.",
+        "Вчера той не беше на урок.",
+        "Не бе́ше на уро́к вче́ра.",
+        "Не беше на урок вчера.",
+        "Вче́ра не бе́ше на уро́к.",
+        "Вчера не беше на урок.",
+        "На уро́к не бе́ше вче́ра.",
+        "На урок не беше вчера."
+      ],
+      "options": [
+        "Той не бе́ше на уро́к вче́ра.",
+        "Той не бях на уро́к вче́ра.",
+        "Той ня́ма да бъ́де на уро́к у́тре.",
+        "Той не е на уро́к сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-m-e2-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p3sg-m-e2",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-m",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-m",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о мужчине. Занятие, расписание.",
+      "sourceText": "Той не бе́ше на уро́к вче́ра.",
+      "prompt": "Переведи на русский: Той не бе́ше на уро́к вче́ра. [Контекст: Речь о мужчине. Занятие, расписание.]",
+      "answers": [
+        "Он вчера не был на уроке.",
+        "Он не был на уроке вчера.",
+        "Вчера он не был на уроке."
+      ],
+      "options": [
+        "Он вчера не был на уроке.",
+        "Он завтра не будет на уроке.",
+        "Он сейчас не на уроке.",
+        "Он вчера не был дома."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-m-e3-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p3sg-m-e3",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-m",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-m",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о мужчине. Музыкальная репетиция.",
+      "sourceText": "Он вчера не был на репетиции.",
+      "prompt": "Переведи на болгарский: Он вчера не был на репетиции. [Контекст: Речь о мужчине. Музыкальная репетиция.]",
+      "answers": [
+        "Той не бе́ше на репети́ция вче́ра.",
+        "Той не беше на репетиция вчера.",
+        "Той вче́ра не бе́ше на репети́ция.",
+        "Той вчера не беше на репетиция.",
+        "Вче́ра той не бе́ше на репети́ция.",
+        "Вчера той не беше на репетиция.",
+        "Не бе́ше на репети́ция вче́ра.",
+        "Не беше на репетиция вчера.",
+        "Вче́ра не бе́ше на репети́ция.",
+        "Вчера не беше на репетиция.",
+        "На репети́ция не бе́ше вче́ра.",
+        "На репетиция не беше вчера."
+      ],
+      "options": [
+        "Той не бях на репети́ция вче́ра.",
+        "Той ня́ма да бъ́де на репети́ция у́тре.",
+        "Той не е на репети́ция сега́.",
+        "Той не бе́ше на репети́ция вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-m-e3-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p3sg-m-e3",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-m",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-m",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о мужчине. Музыкальная репетиция.",
+      "sourceText": "Той не бе́ше на репети́ция вче́ра.",
+      "prompt": "Переведи на русский: Той не бе́ше на репети́ция вче́ра. [Контекст: Речь о мужчине. Музыкальная репетиция.]",
+      "answers": [
+        "Он вчера не был на репетиции.",
+        "Он не был на репетиции вчера.",
+        "Вчера он не был на репетиции."
+      ],
+      "options": [
+        "Он завтра не будет на репетиции.",
+        "Он сейчас не на репетиции.",
+        "Он вчера не был дома.",
+        "Он вчера не был на репетиции."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-f-e1-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p3sg-f-e1",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-f",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-f",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о женщине. Музыкальная репетиция.",
+      "sourceText": "Она вчера не была на репетиции.",
+      "prompt": "Переведи на болгарский: Она вчера не была на репетиции. [Контекст: Речь о женщине. Музыкальная репетиция.]",
+      "answers": [
+        "Тя не бе́ше на репети́ция вче́ра.",
+        "Тя не беше на репетиция вчера.",
+        "Тя вче́ра не бе́ше на репети́ция.",
+        "Тя вчера не беше на репетиция.",
+        "Вче́ра тя не бе́ше на репети́ция.",
+        "Вчера тя не беше на репетиция.",
+        "Не бе́ше на репети́ция вче́ра.",
+        "Не беше на репетиция вчера.",
+        "Вче́ра не бе́ше на репети́ция.",
+        "Вчера не беше на репетиция.",
+        "На репети́ция не бе́ше вче́ра.",
+        "На репетиция не беше вчера."
+      ],
+      "options": [
+        "Тя ня́ма да бъ́де на репети́ция у́тре.",
+        "Тя не е на репети́ция сега́.",
+        "Тя не бе́ше на репети́ция вче́ра.",
+        "Тя не бях на репети́ция вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-f-e1-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p3sg-f-e1",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-f",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-f",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о женщине. Музыкальная репетиция.",
+      "sourceText": "Тя не бе́ше на репети́ция вче́ра.",
+      "prompt": "Переведи на русский: Тя не бе́ше на репети́ция вче́ра. [Контекст: Речь о женщине. Музыкальная репетиция.]",
+      "answers": [
+        "Она вчера не была на репетиции.",
+        "Она не была на репетиции вчера.",
+        "Вчера она не была на репетиции."
+      ],
+      "options": [
+        "Она сейчас не на репетиции.",
+        "Она вчера не была дома.",
+        "Она вчера не была на репетиции.",
+        "Она завтра не будет на репетиции."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-f-e2-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p3sg-f-e2",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-f",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-f",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о женщине. Список участников.",
+      "sourceText": "Она вчера не была в списке.",
+      "prompt": "Переведи на болгарский: Она вчера не была в списке. [Контекст: Речь о женщине. Список участников.]",
+      "answers": [
+        "Тя не бе́ше в спи́съка вче́ра.",
+        "Тя не беше в списъка вчера.",
+        "Тя вче́ра не бе́ше в спи́съка.",
+        "Тя вчера не беше в списъка.",
+        "Вче́ра тя не бе́ше в спи́съка.",
+        "Вчера тя не беше в списъка.",
+        "Не бе́ше в спи́съка вче́ра.",
+        "Не беше в списъка вчера.",
+        "Вче́ра не бе́ше в спи́съка.",
+        "Вчера не беше в списъка.",
+        "В спи́съка не бе́ше вче́ра.",
+        "В списъка не беше вчера."
+      ],
+      "options": [
+        "Тя не е в спи́съка сега́.",
+        "Тя не бе́ше в спи́съка вче́ра.",
+        "Тя не бях в спи́съка вче́ра.",
+        "Тя ня́ма да бъ́де в спи́съка у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-f-e2-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p3sg-f-e2",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-f",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-f",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о женщине. Список участников.",
+      "sourceText": "Тя не бе́ше в спи́съка вче́ра.",
+      "prompt": "Переведи на русский: Тя не бе́ше в спи́съка вче́ра. [Контекст: Речь о женщине. Список участников.]",
+      "answers": [
+        "Она вчера не была в списке.",
+        "Она не была в списке вчера.",
+        "Вчера она не была в списке."
+      ],
+      "options": [
+        "Она вчера не была дома.",
+        "Она вчера не была в списке.",
+        "Она завтра не будет в списке.",
+        "Она сейчас не в списке."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-f-e3-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p3sg-f-e3",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-f",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-f",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о женщине. Состав учебной группы.",
+      "sourceText": "Она вчера не была в группе.",
+      "prompt": "Переведи на болгарский: Она вчера не была в группе. [Контекст: Речь о женщине. Состав учебной группы.]",
+      "answers": [
+        "Тя не бе́ше в гру́пата вче́ра.",
+        "Тя не беше в групата вчера.",
+        "Тя вче́ра не бе́ше в гру́пата.",
+        "Тя вчера не беше в групата.",
+        "Вче́ра тя не бе́ше в гру́пата.",
+        "Вчера тя не беше в групата.",
+        "Не бе́ше в гру́пата вче́ра.",
+        "Не беше в групата вчера.",
+        "Вче́ра не бе́ше в гру́пата.",
+        "Вчера не беше в групата.",
+        "В гру́пата не бе́ше вче́ра.",
+        "В групата не беше вчера."
+      ],
+      "options": [
+        "Тя не бе́ше в гру́пата вче́ра.",
+        "Тя не бях в гру́пата вче́ра.",
+        "Тя ня́ма да бъ́де в гру́пата у́тре.",
+        "Тя не е в гру́пата сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-f-e3-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p3sg-f-e3",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-f",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-f",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о женщине. Состав учебной группы.",
+      "sourceText": "Тя не бе́ше в гру́пата вче́ра.",
+      "prompt": "Переведи на русский: Тя не бе́ше в гру́пата вче́ра. [Контекст: Речь о женщине. Состав учебной группы.]",
+      "answers": [
+        "Она вчера не была в группе.",
+        "Она не была в группе вчера.",
+        "Вчера она не была в группе."
+      ],
+      "options": [
+        "Она вчера не была в группе.",
+        "Она завтра не будет в группе.",
+        "Она сейчас не в группе.",
+        "Она вчера не была дома."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-n-e1-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p3sg-n-e1",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-n",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-n",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо лежит на столе.",
+      "sourceText": "Оно вчера не было на столе.",
+      "prompt": "Переведи на болгарский: Оно вчера не было на столе. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Письмо лежит на столе.]",
+      "answers": [
+        "То не бе́ше на ма́сата вче́ра.",
+        "То не беше на масата вчера.",
+        "То вче́ра не бе́ше на ма́сата.",
+        "То вчера не беше на масата.",
+        "Вче́ра то не бе́ше на ма́сата.",
+        "Вчера то не беше на масата.",
+        "Не бе́ше на ма́сата вче́ра.",
+        "Не беше на масата вчера.",
+        "Вче́ра не бе́ше на ма́сата.",
+        "Вчера не беше на масата.",
+        "На ма́сата не бе́ше вче́ра.",
+        "На масата не беше вчера."
+      ],
+      "options": [
+        "То ня́ма да бъ́де на ма́сата у́тре.",
+        "То не е на ма́сата сега́.",
+        "То не бе́ше на ма́сата вче́ра.",
+        "То не бях на ма́сата вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-n-e1-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p3sg-n-e1",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-n",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-n",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо лежит на столе.",
+      "sourceText": "То не бе́ше на ма́сата вче́ра.",
+      "prompt": "Переведи на русский: То не бе́ше на ма́сата вче́ра. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Письмо лежит на столе.]",
+      "answers": [
+        "Оно вчера не было на столе.",
+        "Оно не было на столе вчера.",
+        "Вчера оно не было на столе."
+      ],
+      "options": [
+        "Оно сейчас не на столе.",
+        "Оно вчера не было здесь.",
+        "Оно вчера не было на столе.",
+        "Оно завтра не будет на столе."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-n-e2-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p3sg-n-e2",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-n",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-n",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.",
+      "sourceText": "Оно вчера не было в папке.",
+      "prompt": "Переведи на болгарский: Оно вчера не было в папке. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.]",
+      "answers": [
+        "То не бе́ше в па́пката вче́ра.",
+        "То не беше в папката вчера.",
+        "То вче́ра не бе́ше в па́пката.",
+        "То вчера не беше в папката.",
+        "Вче́ра то не бе́ше в па́пката.",
+        "Вчера то не беше в папката.",
+        "Не бе́ше в па́пката вче́ра.",
+        "Не беше в папката вчера.",
+        "Вче́ра не бе́ше в па́пката.",
+        "Вчера не беше в папката.",
+        "В па́пката не бе́ше вче́ра.",
+        "В папката не беше вчера."
+      ],
+      "options": [
+        "То не е в па́пката сега́.",
+        "То не бе́ше в па́пката вче́ра.",
+        "То не бях в па́пката вче́ра.",
+        "То ня́ма да бъ́де в па́пката у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-n-e2-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p3sg-n-e2",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-n",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-n",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.",
+      "sourceText": "То не бе́ше в па́пката вче́ра.",
+      "prompt": "Переведи на русский: То не бе́ше в па́пката вче́ра. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.]",
+      "answers": [
+        "Оно вчера не было в папке.",
+        "Оно не было в папке вчера.",
+        "Вчера оно не было в папке."
+      ],
+      "options": [
+        "Оно вчера не было здесь.",
+        "Оно вчера не было в папке.",
+        "Оно завтра не будет в папке.",
+        "Оно сейчас не в папке."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-n-e3-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p3sg-n-e3",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-n",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-n",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Место, где находится говорящий.",
+      "sourceText": "Оно вчера не было здесь.",
+      "prompt": "Переведи на болгарский: Оно вчера не было здесь. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Место, где находится говорящий.]",
+      "answers": [
+        "То не бе́ше тук вче́ра.",
+        "То не беше тук вчера.",
+        "То вче́ра не бе́ше тук.",
+        "То вчера не беше тук.",
+        "Вче́ра то не бе́ше тук.",
+        "Вчера то не беше тук.",
+        "Не бе́ше тук вче́ра.",
+        "Не беше тук вчера.",
+        "Вче́ра не бе́ше тук.",
+        "Вчера не беше тук.",
+        "Тук не бе́ше вче́ра.",
+        "Тук не беше вчера."
+      ],
+      "options": [
+        "То не бе́ше тук вче́ра.",
+        "То не бях тук вче́ра.",
+        "То ня́ма да бъ́де тук у́тре.",
+        "То не е тук сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3sg-n-e3-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p3sg-n-e3",
+      "formId": "vm-sam-past-imperfect-negative-p3sg-n",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3sg-n",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Место, где находится говорящий.",
+      "sourceText": "То не бе́ше тук вче́ра.",
+      "prompt": "Переведи на русский: То не бе́ше тук вче́ра. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Место, где находится говорящий.]",
+      "answers": [
+        "Оно вчера не было здесь.",
+        "Оно не было здесь вчера.",
+        "Вчера оно не было здесь."
+      ],
+      "options": [
+        "Оно вчера не было здесь.",
+        "Оно завтра не будет здесь.",
+        "Оно сейчас не здесь.",
+        "Оно вчера не было там."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p1pl-e1-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p1pl-e1",
+      "formId": "vm-sam-past-imperfect-negative-p1pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p1pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий и другие люди. Местонахождение дома.",
+      "sourceText": "Мы вчера не были дома.",
+      "prompt": "Переведи на болгарский: Мы вчера не были дома. [Контекст: Говорящий и другие люди. Местонахождение дома.]",
+      "answers": [
+        "Ни́е не бя́хме вкъ́щи вче́ра.",
+        "Ние не бяхме вкъщи вчера.",
+        "Ни́е вче́ра не бя́хме вкъ́щи.",
+        "Ние вчера не бяхме вкъщи.",
+        "Вче́ра ни́е не бя́хме вкъ́щи.",
+        "Вчера ние не бяхме вкъщи.",
+        "Не бя́хме вкъ́щи вче́ра.",
+        "Не бяхме вкъщи вчера.",
+        "Вче́ра не бя́хме вкъ́щи.",
+        "Вчера не бяхме вкъщи.",
+        "Вкъ́щи не бя́хме вче́ра.",
+        "Вкъщи не бяхме вчера."
+      ],
+      "options": [
+        "Ни́е не бях вкъ́щи вче́ра.",
+        "Ни́е ня́ма да бъ́дем вкъ́щи у́тре.",
+        "Ни́е не сме вкъ́щи сега́.",
+        "Ни́е не бя́хме вкъ́щи вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p1pl-e1-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p1pl-e1",
+      "formId": "vm-sam-past-imperfect-negative-p1pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p1pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий и другие люди. Местонахождение дома.",
+      "sourceText": "Ни́е не бя́хме вкъ́щи вче́ра.",
+      "prompt": "Переведи на русский: Ни́е не бя́хме вкъ́щи вче́ра. [Контекст: Говорящий и другие люди. Местонахождение дома.]",
+      "answers": [
+        "Мы вчера не были дома.",
+        "Мы не были дома вчера.",
+        "Вчера мы не были дома."
+      ],
+      "options": [
+        "Мы завтра не будем дома.",
+        "Мы сейчас не дома.",
+        "Мы вчера не были здесь.",
+        "Мы вчера не были дома."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p1pl-e2-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p1pl-e2",
+      "formId": "vm-sam-past-imperfect-negative-p1pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p1pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий и другие люди. Место, где находится говорящий.",
+      "sourceText": "Мы вчера не были здесь.",
+      "prompt": "Переведи на болгарский: Мы вчера не были здесь. [Контекст: Говорящий и другие люди. Место, где находится говорящий.]",
+      "answers": [
+        "Ни́е не бя́хме тук вче́ра.",
+        "Ние не бяхме тук вчера.",
+        "Ни́е вче́ра не бя́хме тук.",
+        "Ние вчера не бяхме тук.",
+        "Вче́ра ни́е не бя́хме тук.",
+        "Вчера ние не бяхме тук.",
+        "Не бя́хме тук вче́ра.",
+        "Не бяхме тук вчера.",
+        "Вче́ра не бя́хме тук.",
+        "Вчера не бяхме тук.",
+        "Тук не бя́хме вче́ра.",
+        "Тук не бяхме вчера."
+      ],
+      "options": [
+        "Ни́е ня́ма да бъ́дем тук у́тре.",
+        "Ни́е не сме тук сега́.",
+        "Ни́е не бя́хме тук вче́ра.",
+        "Ни́е не бях тук вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p1pl-e2-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p1pl-e2",
+      "formId": "vm-sam-past-imperfect-negative-p1pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p1pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий и другие люди. Место, где находится говорящий.",
+      "sourceText": "Ни́е не бя́хме тук вче́ра.",
+      "prompt": "Переведи на русский: Ни́е не бя́хме тук вче́ра. [Контекст: Говорящий и другие люди. Место, где находится говорящий.]",
+      "answers": [
+        "Мы вчера не были здесь.",
+        "Мы не были здесь вчера.",
+        "Вчера мы не были здесь."
+      ],
+      "options": [
+        "Мы сейчас не здесь.",
+        "Мы вчера не были дома.",
+        "Мы вчера не были здесь.",
+        "Мы завтра не будем здесь."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p1pl-e3-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p1pl-e3",
+      "formId": "vm-sam-past-imperfect-negative-p1pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p1pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий и другие люди. Речь об уже названном месте.",
+      "sourceText": "Мы вчера не были там.",
+      "prompt": "Переведи на болгарский: Мы вчера не были там. [Контекст: Говорящий и другие люди. Речь об уже названном месте.]",
+      "answers": [
+        "Ни́е не бя́хме там вче́ра.",
+        "Ние не бяхме там вчера.",
+        "Ни́е вче́ра не бя́хме там.",
+        "Ние вчера не бяхме там.",
+        "Вче́ра ни́е не бя́хме там.",
+        "Вчера ние не бяхме там.",
+        "Не бя́хме там вче́ра.",
+        "Не бяхме там вчера.",
+        "Вче́ра не бя́хме там.",
+        "Вчера не бяхме там.",
+        "Там не бя́хме вче́ра.",
+        "Там не бяхме вчера."
+      ],
+      "options": [
+        "Ни́е не сме там сега́.",
+        "Ни́е не бя́хме там вче́ра.",
+        "Ни́е не бях там вче́ра.",
+        "Ни́е ня́ма да бъ́дем там у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p1pl-e3-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p1pl-e3",
+      "formId": "vm-sam-past-imperfect-negative-p1pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p1pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий и другие люди. Речь об уже названном месте.",
+      "sourceText": "Ни́е не бя́хме там вче́ра.",
+      "prompt": "Переведи на русский: Ни́е не бя́хме там вче́ра. [Контекст: Говорящий и другие люди. Речь об уже названном месте.]",
+      "answers": [
+        "Мы вчера не были там.",
+        "Мы не были там вчера.",
+        "Вчера мы не были там."
+      ],
+      "options": [
+        "Мы вчера не были дома.",
+        "Мы вчера не были там.",
+        "Мы завтра не будем там.",
+        "Мы сейчас не там."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2pl-e1-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p2pl-e1",
+      "formId": "vm-sam-past-imperfect-negative-p2pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Несколько собеседников. Речь об уже названном месте.",
+      "sourceText": "Вы вчера не были там.",
+      "prompt": "Переведи на болгарский: Вы вчера не были там. [Контекст: Несколько собеседников. Речь об уже названном месте.]",
+      "answers": [
+        "Ви́е не бя́хте там вче́ра.",
+        "Вие не бяхте там вчера.",
+        "Ви́е вче́ра не бя́хте там.",
+        "Вие вчера не бяхте там.",
+        "Вче́ра ви́е не бя́хте там.",
+        "Вчера вие не бяхте там.",
+        "Не бя́хте там вче́ра.",
+        "Не бяхте там вчера.",
+        "Вче́ра не бя́хте там.",
+        "Вчера не бяхте там.",
+        "Там не бя́хте вче́ра.",
+        "Там не бяхте вчера."
+      ],
+      "options": [
+        "Ви́е не бя́хте там вче́ра.",
+        "Ви́е не бях там вче́ра.",
+        "Ви́е ня́ма да бъ́дете там у́тре.",
+        "Ви́е не сте там сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2pl-e1-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p2pl-e1",
+      "formId": "vm-sam-past-imperfect-negative-p2pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Несколько собеседников. Речь об уже названном месте.",
+      "sourceText": "Ви́е не бя́хте там вче́ра.",
+      "prompt": "Переведи на русский: Ви́е не бя́хте там вче́ра. [Контекст: Несколько собеседников. Речь об уже названном месте.]",
+      "answers": [
+        "Вы вчера не были там.",
+        "Вы не были там вчера.",
+        "Вчера вы не были там."
+      ],
+      "options": [
+        "Вы вчера не были там.",
+        "Вы завтра не будете там.",
+        "Вы сейчас не там.",
+        "Вы вчера не были дома."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2pl-e2-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p2pl-e2",
+      "formId": "vm-sam-past-imperfect-negative-p2pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Несколько собеседников. Местонахождение в городе.",
+      "sourceText": "Вы вчера не были в Софии.",
+      "prompt": "Переведи на болгарский: Вы вчера не были в Софии. [Контекст: Несколько собеседников. Местонахождение в городе.]",
+      "answers": [
+        "Ви́е не бя́хте в Со́фия вче́ра.",
+        "Вие не бяхте в София вчера.",
+        "Ви́е вче́ра не бя́хте в Со́фия.",
+        "Вие вчера не бяхте в София.",
+        "Вче́ра ви́е не бя́хте в Со́фия.",
+        "Вчера вие не бяхте в София.",
+        "Не бя́хте в Со́фия вче́ра.",
+        "Не бяхте в София вчера.",
+        "Вче́ра не бя́хте в Со́фия.",
+        "Вчера не бяхте в София.",
+        "В Со́фия не бя́хте вче́ра.",
+        "В София не бяхте вчера."
+      ],
+      "options": [
+        "Ви́е не бях в Со́фия вче́ра.",
+        "Ви́е ня́ма да бъ́дете в Со́фия у́тре.",
+        "Ви́е не сте в Со́фия сега́.",
+        "Ви́е не бя́хте в Со́фия вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2pl-e2-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p2pl-e2",
+      "formId": "vm-sam-past-imperfect-negative-p2pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Несколько собеседников. Местонахождение в городе.",
+      "sourceText": "Ви́е не бя́хте в Со́фия вче́ра.",
+      "prompt": "Переведи на русский: Ви́е не бя́хте в Со́фия вче́ра. [Контекст: Несколько собеседников. Местонахождение в городе.]",
+      "answers": [
+        "Вы вчера не были в Софии.",
+        "Вы не были в Софии вчера.",
+        "Вчера вы не были в Софии."
+      ],
+      "options": [
+        "Вы завтра не будете в Софии.",
+        "Вы сейчас не в Софии.",
+        "Вы вчера не были дома.",
+        "Вы вчера не были в Софии."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2pl-e3-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p2pl-e3",
+      "formId": "vm-sam-past-imperfect-negative-p2pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Несколько собеседников. Занятие, расписание.",
+      "sourceText": "Вы вчера не были на уроке.",
+      "prompt": "Переведи на болгарский: Вы вчера не были на уроке. [Контекст: Несколько собеседников. Занятие, расписание.]",
+      "answers": [
+        "Ви́е не бя́хте на уро́к вче́ра.",
+        "Вие не бяхте на урок вчера.",
+        "Ви́е вче́ра не бя́хте на уро́к.",
+        "Вие вчера не бяхте на урок.",
+        "Вче́ра ви́е не бя́хте на уро́к.",
+        "Вчера вие не бяхте на урок.",
+        "Не бя́хте на уро́к вче́ра.",
+        "Не бяхте на урок вчера.",
+        "Вче́ра не бя́хте на уро́к.",
+        "Вчера не бяхте на урок.",
+        "На уро́к не бя́хте вче́ра.",
+        "На урок не бяхте вчера."
+      ],
+      "options": [
+        "Ви́е ня́ма да бъ́дете на уро́к у́тре.",
+        "Ви́е не сте на уро́к сега́.",
+        "Ви́е не бя́хте на уро́к вче́ра.",
+        "Ви́е не бях на уро́к вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2pl-e3-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p2pl-e3",
+      "formId": "vm-sam-past-imperfect-negative-p2pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Несколько собеседников. Занятие, расписание.",
+      "sourceText": "Ви́е не бя́хте на уро́к вче́ра.",
+      "prompt": "Переведи на русский: Ви́е не бя́хте на уро́к вче́ра. [Контекст: Несколько собеседников. Занятие, расписание.]",
+      "answers": [
+        "Вы вчера не были на уроке.",
+        "Вы не были на уроке вчера.",
+        "Вчера вы не были на уроке."
+      ],
+      "options": [
+        "Вы сейчас не на уроке.",
+        "Вы вчера не были дома.",
+        "Вы вчера не были на уроке.",
+        "Вы завтра не будете на уроке."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3pl-e1-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p3pl-e1",
+      "formId": "vm-sam-past-imperfect-negative-p3pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о нескольких людях. Занятие, расписание.",
+      "sourceText": "Они вчера не были на уроке.",
+      "prompt": "Переведи на болгарский: Они вчера не были на уроке. [Контекст: Речь о нескольких людях. Занятие, расписание.]",
+      "answers": [
+        "Те не бя́ха на уро́к вче́ра.",
+        "Те не бяха на урок вчера.",
+        "Те вче́ра не бя́ха на уро́к.",
+        "Те вчера не бяха на урок.",
+        "Вче́ра те не бя́ха на уро́к.",
+        "Вчера те не бяха на урок.",
+        "Не бя́ха на уро́к вче́ра.",
+        "Не бяха на урок вчера.",
+        "Вче́ра не бя́ха на уро́к.",
+        "Вчера не бяха на урок.",
+        "На уро́к не бя́ха вче́ра.",
+        "На урок не бяха вчера."
+      ],
+      "options": [
+        "Те не са на уро́к сега́.",
+        "Те не бя́ха на уро́к вче́ра.",
+        "Те не бях на уро́к вче́ра.",
+        "Те ня́ма да бъ́дат на уро́к у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3pl-e1-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p3pl-e1",
+      "formId": "vm-sam-past-imperfect-negative-p3pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о нескольких людях. Занятие, расписание.",
+      "sourceText": "Те не бя́ха на уро́к вче́ра.",
+      "prompt": "Переведи на русский: Те не бя́ха на уро́к вче́ра. [Контекст: Речь о нескольких людях. Занятие, расписание.]",
+      "answers": [
+        "Они вчера не были на уроке.",
+        "Они не были на уроке вчера.",
+        "Вчера они не были на уроке."
+      ],
+      "options": [
+        "Они вчера не были дома.",
+        "Они вчера не были на уроке.",
+        "Они завтра не будут на уроке.",
+        "Они сейчас не на уроке."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3pl-e2-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p3pl-e2",
+      "formId": "vm-sam-past-imperfect-negative-p3pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о нескольких людях. Музыкальная репетиция.",
+      "sourceText": "Они вчера не были на репетиции.",
+      "prompt": "Переведи на болгарский: Они вчера не были на репетиции. [Контекст: Речь о нескольких людях. Музыкальная репетиция.]",
+      "answers": [
+        "Те не бя́ха на репети́ция вче́ра.",
+        "Те не бяха на репетиция вчера.",
+        "Те вче́ра не бя́ха на репети́ция.",
+        "Те вчера не бяха на репетиция.",
+        "Вче́ра те не бя́ха на репети́ция.",
+        "Вчера те не бяха на репетиция.",
+        "Не бя́ха на репети́ция вче́ра.",
+        "Не бяха на репетиция вчера.",
+        "Вче́ра не бя́ха на репети́ция.",
+        "Вчера не бяха на репетиция.",
+        "На репети́ция не бя́ха вче́ра.",
+        "На репетиция не бяха вчера."
+      ],
+      "options": [
+        "Те не бя́ха на репети́ция вче́ра.",
+        "Те не бях на репети́ция вче́ра.",
+        "Те ня́ма да бъ́дат на репети́ция у́тре.",
+        "Те не са на репети́ция сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3pl-e2-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p3pl-e2",
+      "formId": "vm-sam-past-imperfect-negative-p3pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о нескольких людях. Музыкальная репетиция.",
+      "sourceText": "Те не бя́ха на репети́ция вче́ра.",
+      "prompt": "Переведи на русский: Те не бя́ха на репети́ция вче́ра. [Контекст: Речь о нескольких людях. Музыкальная репетиция.]",
+      "answers": [
+        "Они вчера не были на репетиции.",
+        "Они не были на репетиции вчера.",
+        "Вчера они не были на репетиции."
+      ],
+      "options": [
+        "Они вчера не были на репетиции.",
+        "Они завтра не будут на репетиции.",
+        "Они сейчас не на репетиции.",
+        "Они вчера не были дома."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3pl-e3-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p3pl-e3",
+      "formId": "vm-sam-past-imperfect-negative-p3pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о нескольких людях. Список участников.",
+      "sourceText": "Они вчера не были в списке.",
+      "prompt": "Переведи на болгарский: Они вчера не были в списке. [Контекст: Речь о нескольких людях. Список участников.]",
+      "answers": [
+        "Те не бя́ха в спи́съка вче́ра.",
+        "Те не бяха в списъка вчера.",
+        "Те вче́ра не бя́ха в спи́съка.",
+        "Те вчера не бяха в списъка.",
+        "Вче́ра те не бя́ха в спи́съка.",
+        "Вчера те не бяха в списъка.",
+        "Не бя́ха в спи́съка вче́ра.",
+        "Не бяха в списъка вчера.",
+        "Вче́ра не бя́ха в спи́съка.",
+        "Вчера не бяха в списъка.",
+        "В спи́съка не бя́ха вче́ра.",
+        "В списъка не бяха вчера."
+      ],
+      "options": [
+        "Те не бях в спи́съка вче́ра.",
+        "Те ня́ма да бъ́дат в спи́съка у́тре.",
+        "Те не са в спи́съка сега́.",
+        "Те не бя́ха в спи́съка вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p3pl-e3-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p3pl-e3",
+      "formId": "vm-sam-past-imperfect-negative-p3pl",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p3pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о нескольких людях. Список участников.",
+      "sourceText": "Те не бя́ха в спи́съка вче́ра.",
+      "prompt": "Переведи на русский: Те не бя́ха в спи́съка вче́ра. [Контекст: Речь о нескольких людях. Список участников.]",
+      "answers": [
+        "Они вчера не были в списке.",
+        "Они не были в списке вчера.",
+        "Вчера они не были в списке."
+      ],
+      "options": [
+        "Они завтра не будут в списке.",
+        "Они сейчас не в списке.",
+        "Они вчера не были дома.",
+        "Они вчера не были в списке."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2pol-e1-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p2pol-e1",
+      "formId": "vm-sam-past-imperfect-negative-p2pol",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2pol",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Вежливое обращение к одному собеседнику. Список участников.",
+      "sourceText": "Вы вчера не были в списке.",
+      "prompt": "Переведи на болгарский: Вы вчера не были в списке. [Контекст: Вежливое обращение к одному собеседнику. Список участников.]",
+      "answers": [
+        "Ви́е не бя́хте в спи́съка вче́ра.",
+        "Вие не бяхте в списъка вчера.",
+        "Ви́е вче́ра не бя́хте в спи́съка.",
+        "Вие вчера не бяхте в списъка.",
+        "Вче́ра Ви́е не бя́хте в спи́съка.",
+        "Вчера Вие не бяхте в списъка.",
+        "Не бя́хте в спи́съка вче́ра.",
+        "Не бяхте в списъка вчера.",
+        "Вче́ра не бя́хте в спи́съка.",
+        "Вчера не бяхте в списъка.",
+        "В спи́съка не бя́хте вче́ра.",
+        "В списъка не бяхте вчера."
+      ],
+      "options": [
+        "Ви́е не бях в спи́съка вче́ра.",
+        "Ви́е ня́ма да бъ́дете в спи́съка у́тре.",
+        "Ви́е не сте в спи́съка сега́.",
+        "Ви́е не бя́хте в спи́съка вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2pol-e1-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p2pol-e1",
+      "formId": "vm-sam-past-imperfect-negative-p2pol",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2pol",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Вежливое обращение к одному собеседнику. Список участников.",
+      "sourceText": "Ви́е не бя́хте в спи́съка вче́ра.",
+      "prompt": "Переведи на русский: Ви́е не бя́хте в спи́съка вче́ра. [Контекст: Вежливое обращение к одному собеседнику. Список участников.]",
+      "answers": [
+        "Вы вчера не были в списке.",
+        "Вы не были в списке вчера.",
+        "Вчера Вы не были в списке."
+      ],
+      "options": [
+        "Вы завтра не будете в списке.",
+        "Вы сейчас не в списке.",
+        "Вы вчера не были дома.",
+        "Вы вчера не были в списке."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2pol-e2-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p2pol-e2",
+      "formId": "vm-sam-past-imperfect-negative-p2pol",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2pol",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Вежливое обращение к одному собеседнику. Состав учебной группы.",
+      "sourceText": "Вы вчера не были в группе.",
+      "prompt": "Переведи на болгарский: Вы вчера не были в группе. [Контекст: Вежливое обращение к одному собеседнику. Состав учебной группы.]",
+      "answers": [
+        "Ви́е не бя́хте в гру́пата вче́ра.",
+        "Вие не бяхте в групата вчера.",
+        "Ви́е вче́ра не бя́хте в гру́пата.",
+        "Вие вчера не бяхте в групата.",
+        "Вче́ра Ви́е не бя́хте в гру́пата.",
+        "Вчера Вие не бяхте в групата.",
+        "Не бя́хте в гру́пата вче́ра.",
+        "Не бяхте в групата вчера.",
+        "Вче́ра не бя́хте в гру́пата.",
+        "Вчера не бяхте в групата.",
+        "В гру́пата не бя́хте вче́ра.",
+        "В групата не бяхте вчера."
+      ],
+      "options": [
+        "Ви́е ня́ма да бъ́дете в гру́пата у́тре.",
+        "Ви́е не сте в гру́пата сега́.",
+        "Ви́е не бя́хте в гру́пата вче́ра.",
+        "Ви́е не бях в гру́пата вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2pol-e2-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p2pol-e2",
+      "formId": "vm-sam-past-imperfect-negative-p2pol",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2pol",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Вежливое обращение к одному собеседнику. Состав учебной группы.",
+      "sourceText": "Ви́е не бя́хте в гру́пата вче́ра.",
+      "prompt": "Переведи на русский: Ви́е не бя́хте в гру́пата вче́ра. [Контекст: Вежливое обращение к одному собеседнику. Состав учебной группы.]",
+      "answers": [
+        "Вы вчера не были в группе.",
+        "Вы не были в группе вчера.",
+        "Вчера Вы не были в группе."
+      ],
+      "options": [
+        "Вы сейчас не в группе.",
+        "Вы вчера не были дома.",
+        "Вы вчера не были в группе.",
+        "Вы завтра не будете в группе."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2pol-e3-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-negative-p2pol-e3",
+      "formId": "vm-sam-past-imperfect-negative-p2pol",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2pol",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Вежливое обращение к одному собеседнику. Состав команды.",
+      "sourceText": "Вы вчера не были в команде.",
+      "prompt": "Переведи на болгарский: Вы вчера не были в команде. [Контекст: Вежливое обращение к одному собеседнику. Состав команды.]",
+      "answers": [
+        "Ви́е не бя́хте в отбо́ра вче́ра.",
+        "Вие не бяхте в отбора вчера.",
+        "Ви́е вче́ра не бя́хте в отбо́ра.",
+        "Вие вчера не бяхте в отбора.",
+        "Вче́ра Ви́е не бя́хте в отбо́ра.",
+        "Вчера Вие не бяхте в отбора.",
+        "Не бя́хте в отбо́ра вче́ра.",
+        "Не бяхте в отбора вчера.",
+        "Вче́ра не бя́хте в отбо́ра.",
+        "Вчера не бяхте в отбора.",
+        "В отбо́ра не бя́хте вче́ра.",
+        "В отбора не бяхте вчера."
+      ],
+      "options": [
+        "Ви́е не сте в отбо́ра сега́.",
+        "Ви́е не бя́хте в отбо́ра вче́ра.",
+        "Ви́е не бях в отбо́ра вче́ра.",
+        "Ви́е ня́ма да бъ́дете в отбо́ра у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-negative-p2pol-e3-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-negative-p2pol-e3",
+      "formId": "vm-sam-past-imperfect-negative-p2pol",
+      "cellId": "vm-sam-past-imperfect-negative",
+      "personId": "p2pol",
+      "tenseId": "past-imperfect",
+      "speechAct": "negative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Вежливое обращение к одному собеседнику. Состав команды.",
+      "sourceText": "Ви́е не бя́хте в отбо́ра вче́ра.",
+      "prompt": "Переведи на русский: Ви́е не бя́хте в отбо́ра вче́ра. [Контекст: Вежливое обращение к одному собеседнику. Состав команды.]",
+      "answers": [
+        "Вы вчера не были в команде.",
+        "Вы не были в команде вчера.",
+        "Вчера Вы не были в команде."
+      ],
+      "options": [
+        "Вы вчера не были дома.",
+        "Вы вчера не были в команде.",
+        "Вы завтра не будете в команде.",
+        "Вы сейчас не в команде."
+      ]
+    }
+  ]
+}

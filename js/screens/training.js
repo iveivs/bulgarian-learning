@@ -1,6 +1,6 @@
 import {sequenceControls} from '../ui/sequence-controls.js?v=0.1.21';
 import {answerControls} from '../ui/answer-controls.js?v=0.1.21';
-import {trainingSettings} from '../ui/training-settings.js?v=0.1.21';
+import {trainingSettings} from '../ui/training-settings.js?v=0.1.22';
 import {button, card, element} from '../ui/components.js?v=0.1.20';
 import {sequenceAnswerText, shuffle} from '../training.js?v=0.1.21';
 
@@ -18,7 +18,11 @@ export function renderTraining(root, session, {
 
   // Keep the header, card and every settings button mounted across questions.
   const panel = card(root, 'training-card');
+  const instruction = element(panel, 'p', '', 'muted');
+  instruction.hidden = true;
   const prompt = element(panel, 'h2');
+  const context = element(panel, 'p', '', 'muted');
+  context.hidden = true;
   const reading = element(panel, 'div', '', 'reading-context');
   reading.hidden = true;
   const answerRegion = element(panel, 'div');
@@ -102,7 +106,22 @@ export function renderTraining(root, session, {
     const sequence = question.type === 'sequence';
     reading.replaceChildren();
     reading.hidden = question.type !== 'reading';
-    if (question.type === 'reading') {
+    instruction.hidden = true;
+    context.hidden = true;
+    instruction.textContent = '';
+    context.textContent = '';
+    prompt.lang = '';
+    // Matrix prompts already carry a full instruction, source and context.
+    // Present each once; preserve the authored practice instruction verbatim.
+    const sourceAt = typeof question.sourceText === 'string' ? question.prompt.indexOf(question.sourceText) : -1;
+    if (sourceAt >= 0 && typeof question.contextRu === 'string') {
+      instruction.hidden = false;
+      instruction.textContent = question.prompt.slice(0, sourceAt).trim();
+      prompt.textContent = question.sourceText;
+      prompt.lang = question.answerLang === 'bg' ? 'ru' : 'bg';
+      context.hidden = false;
+      context.textContent = question.contextRu;
+    } else if (question.type === 'reading') {
       prompt.textContent = 'Прочитай текст. Верно ли утверждение?';
       element(reading, 'p', question.passage).lang = 'bg';
       element(reading, 'p', question.statement).lang = 'bg';

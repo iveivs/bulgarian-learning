@@ -1,0 +1,561 @@
+{
+  "schemaVersion": 1,
+  "id": "vm-sam-focus-contrast",
+  "matrixId": "verb-matrix-sam",
+  "scope": "supplemental-not-core-matrix",
+  "title": "Общий вопрос, подтверждение подлежащего и открытый вопрос о подлежащем",
+  "examples": [
+    {
+      "id": "vm-sam-focus-present-predicate-or-state",
+      "tenseId": "present",
+      "focus": "predicate-or-state",
+      "bg": "Той вкъ́щи ли е сега́?",
+      "ru": "Он сейчас дома?",
+      "contextRu": "Речь о мужчине; спрашиваем, дома ли он, не о том, кто дома.",
+      "questionIds": [
+        "vm-sam-focus-present-predicate-or-state-ru-bg",
+        "vm-sam-focus-present-predicate-or-state-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-present-subject-confirmation",
+      "tenseId": "present",
+      "focus": "subject-confirmation",
+      "bg": "Той ли е вкъ́щи сега́?",
+      "ru": "Именно он сейчас дома?",
+      "contextRu": "Проверяем, именно он ли дома; место известно.",
+      "questionIds": [
+        "vm-sam-focus-present-subject-confirmation-ru-bg",
+        "vm-sam-focus-present-subject-confirmation-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-present-subject-wh",
+      "tenseId": "present",
+      "focus": "subject-wh",
+      "bg": "Кой е вкъ́щи сега́?",
+      "ru": "Кто сейчас дома?",
+      "contextRu": "Не знаем, кто дома; открытый вопрос без ли.",
+      "questionIds": [
+        "vm-sam-focus-present-subject-wh-ru-bg",
+        "vm-sam-focus-present-subject-wh-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-past-imperfect-predicate-or-state",
+      "tenseId": "past-imperfect",
+      "focus": "predicate-or-state",
+      "bg": "Той бе́ше ли вкъ́щи вче́ра?",
+      "ru": "Он вчера был дома?",
+      "contextRu": "Речь о мужчине; спрашиваем о местонахождении в прошлом.",
+      "questionIds": [
+        "vm-sam-focus-past-imperfect-predicate-or-state-ru-bg",
+        "vm-sam-focus-past-imperfect-predicate-or-state-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-past-imperfect-subject-confirmation",
+      "tenseId": "past-imperfect",
+      "focus": "subject-confirmation",
+      "bg": "Той ли бе́ше вкъ́щи вче́ра?",
+      "ru": "Именно он вчера был дома?",
+      "contextRu": "Проверяем личность, а не место.",
+      "questionIds": [
+        "vm-sam-focus-past-imperfect-subject-confirmation-ru-bg",
+        "vm-sam-focus-past-imperfect-subject-confirmation-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-past-imperfect-subject-wh",
+      "tenseId": "past-imperfect",
+      "focus": "subject-wh",
+      "bg": "Кой бе́ше вкъ́щи вче́ра?",
+      "ru": "Кто вчера был дома?",
+      "contextRu": "Открытый вопрос о том, кто был дома; имперфект.",
+      "questionIds": [
+        "vm-sam-focus-past-imperfect-subject-wh-ru-bg",
+        "vm-sam-focus-past-imperfect-subject-wh-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-future-predicate-or-state",
+      "tenseId": "future",
+      "focus": "predicate-or-state",
+      "bg": "Той ще бъ́де ли вкъ́щи у́тре?",
+      "ru": "Он завтра будет дома?",
+      "contextRu": "Речь о мужчине; спрашиваем о планируемом местонахождении.",
+      "questionIds": [
+        "vm-sam-focus-future-predicate-or-state-ru-bg",
+        "vm-sam-focus-future-predicate-or-state-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-future-subject-confirmation",
+      "tenseId": "future",
+      "focus": "subject-confirmation",
+      "bg": "Той ли ще бъ́де вкъ́щи у́тре?",
+      "ru": "Именно он завтра будет дома?",
+      "contextRu": "Проверяем, именно он ли будет дома.",
+      "questionIds": [
+        "vm-sam-focus-future-subject-confirmation-ru-bg",
+        "vm-sam-focus-future-subject-confirmation-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-future-subject-wh",
+      "tenseId": "future",
+      "focus": "subject-wh",
+      "bg": "Кой ще бъ́де вкъ́щи у́тре?",
+      "ru": "Кто завтра будет дома?",
+      "contextRu": "Открытый вопрос о личности; без ли.",
+      "questionIds": [
+        "vm-sam-focus-future-subject-wh-ru-bg",
+        "vm-sam-focus-future-subject-wh-bg-ru"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "vm-sam-focus-present-predicate-or-state-ru-bg",
+      "exampleId": "vm-sam-focus-present-predicate-or-state",
+      "speechAct": "question",
+      "tenseId": "present",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о мужчине; спрашиваем, дома ли он, не о том, кто дома.",
+      "sourceText": "Он сейчас дома?",
+      "prompt": "Переведи на болгарский: Он сейчас дома? [Контекст: Речь о мужчине; спрашиваем, дома ли он, не о том, кто дома.]",
+      "answers": [
+        "Той вкъ́щи ли е сега́?",
+        "Той вкъщи ли е сега?",
+        "Вкъ́щи ли е сега́?",
+        "Вкъщи ли е сега?",
+        "Той сега́ вкъ́щи ли е?",
+        "Той сега вкъщи ли е?"
+      ],
+      "options": [
+        "Той ли е вкъ́щи сега́?",
+        "Кой е вкъ́щи сега́?",
+        "Той бе́ше ли вкъ́щи вче́ра?",
+        "Той вкъ́щи ли е сега́?"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-present-predicate-or-state-bg-ru",
+      "exampleId": "vm-sam-focus-present-predicate-or-state",
+      "speechAct": "question",
+      "tenseId": "present",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о мужчине; спрашиваем, дома ли он, не о том, кто дома.",
+      "sourceText": "Той вкъ́щи ли е сега́?",
+      "prompt": "Переведи на русский: Той вкъ́щи ли е сега́? [Контекст: Речь о мужчине; спрашиваем, дома ли он, не о том, кто дома.]",
+      "answers": [
+        "Он сейчас дома?",
+        "Он дома сейчас?",
+        "Дома ли он сейчас?"
+      ],
+      "options": [
+        "Кто сейчас дома?",
+        "Он вчера был дома?",
+        "Он сейчас дома?",
+        "Именно он сейчас дома?"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-present-subject-confirmation-ru-bg",
+      "exampleId": "vm-sam-focus-present-subject-confirmation",
+      "speechAct": "question",
+      "tenseId": "present",
+      "focus": "subject-confirmation",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Проверяем, именно он ли дома; место известно.",
+      "sourceText": "Именно он сейчас дома?",
+      "prompt": "Переведи на болгарский: Именно он сейчас дома? [Контекст: Проверяем, именно он ли дома; место известно.]",
+      "answers": [
+        "Той ли е вкъ́щи сега́?",
+        "Той ли е вкъщи сега?",
+        "Сега́ той ли е вкъ́щи?",
+        "Сега той ли е вкъщи?"
+      ],
+      "options": [
+        "Кой е вкъ́щи сега́?",
+        "Той ли бе́ше вкъ́щи вче́ра?",
+        "Той ли е вкъ́щи сега́?",
+        "Той вкъ́щи ли е сега́?"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-present-subject-confirmation-bg-ru",
+      "exampleId": "vm-sam-focus-present-subject-confirmation",
+      "speechAct": "question",
+      "tenseId": "present",
+      "focus": "subject-confirmation",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Проверяем, именно он ли дома; место известно.",
+      "sourceText": "Той ли е вкъ́щи сега́?",
+      "prompt": "Переведи на русский: Той ли е вкъ́щи сега́? [Контекст: Проверяем, именно он ли дома; место известно.]",
+      "answers": [
+        "Именно он сейчас дома?",
+        "Это он сейчас дома?",
+        "Это он дома сейчас?"
+      ],
+      "options": [
+        "Именно он вчера был дома?",
+        "Именно он сейчас дома?",
+        "Он сейчас дома?",
+        "Кто сейчас дома?"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-present-subject-wh-ru-bg",
+      "exampleId": "vm-sam-focus-present-subject-wh",
+      "speechAct": "question",
+      "tenseId": "present",
+      "focus": "subject-wh",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Не знаем, кто дома; открытый вопрос без ли.",
+      "sourceText": "Кто сейчас дома?",
+      "prompt": "Переведи на болгарский: Кто сейчас дома? [Контекст: Не знаем, кто дома; открытый вопрос без ли.]",
+      "answers": [
+        "Кой е вкъ́щи сега́?",
+        "Кой е вкъщи сега?",
+        "Кой сега́ е вкъ́щи?",
+        "Кой сега е вкъщи?"
+      ],
+      "options": [
+        "Кой бе́ше вкъ́щи вче́ра?",
+        "Кой е вкъ́щи сега́?",
+        "Той вкъ́щи ли е сега́?",
+        "Той ли е вкъ́щи сега́?"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-present-subject-wh-bg-ru",
+      "exampleId": "vm-sam-focus-present-subject-wh",
+      "speechAct": "question",
+      "tenseId": "present",
+      "focus": "subject-wh",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Не знаем, кто дома; открытый вопрос без ли.",
+      "sourceText": "Кой е вкъ́щи сега́?",
+      "prompt": "Переведи на русский: Кой е вкъ́щи сега́? [Контекст: Не знаем, кто дома; открытый вопрос без ли.]",
+      "answers": [
+        "Кто сейчас дома?",
+        "Кто дома сейчас?"
+      ],
+      "options": [
+        "Кто сейчас дома?",
+        "Он сейчас дома?",
+        "Именно он сейчас дома?",
+        "Кто вчера был дома?"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-past-imperfect-predicate-or-state-ru-bg",
+      "exampleId": "vm-sam-focus-past-imperfect-predicate-or-state",
+      "speechAct": "question",
+      "tenseId": "past-imperfect",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о мужчине; спрашиваем о местонахождении в прошлом.",
+      "sourceText": "Он вчера был дома?",
+      "prompt": "Переведи на болгарский: Он вчера был дома? [Контекст: Речь о мужчине; спрашиваем о местонахождении в прошлом.]",
+      "answers": [
+        "Той бе́ше ли вкъ́щи вче́ра?",
+        "Той беше ли вкъщи вчера?",
+        "Той вче́ра бе́ше ли вкъ́щи?",
+        "Той вчера беше ли вкъщи?",
+        "Бе́ше ли вкъ́щи вче́ра?",
+        "Беше ли вкъщи вчера?",
+        "Той вкъ́щи ли бе́ше вче́ра?",
+        "Той вкъщи ли беше вчера?"
+      ],
+      "options": [
+        "Той бе́ше ли вкъ́щи вче́ра?",
+        "Той ли бе́ше вкъ́щи вче́ра?",
+        "Кой бе́ше вкъ́щи вче́ра?",
+        "Той вкъ́щи ли е сега́?"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-past-imperfect-predicate-or-state-bg-ru",
+      "exampleId": "vm-sam-focus-past-imperfect-predicate-or-state",
+      "speechAct": "question",
+      "tenseId": "past-imperfect",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о мужчине; спрашиваем о местонахождении в прошлом.",
+      "sourceText": "Той бе́ше ли вкъ́щи вче́ра?",
+      "prompt": "Переведи на русский: Той бе́ше ли вкъ́щи вче́ра? [Контекст: Речь о мужчине; спрашиваем о местонахождении в прошлом.]",
+      "answers": [
+        "Он вчера был дома?",
+        "Он был дома вчера?",
+        "Был ли он вчера дома?"
+      ],
+      "options": [
+        "Именно он вчера был дома?",
+        "Кто вчера был дома?",
+        "Он сейчас дома?",
+        "Он вчера был дома?"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-past-imperfect-subject-confirmation-ru-bg",
+      "exampleId": "vm-sam-focus-past-imperfect-subject-confirmation",
+      "speechAct": "question",
+      "tenseId": "past-imperfect",
+      "focus": "subject-confirmation",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Проверяем личность, а не место.",
+      "sourceText": "Именно он вчера был дома?",
+      "prompt": "Переведи на болгарский: Именно он вчера был дома? [Контекст: Проверяем личность, а не место.]",
+      "answers": [
+        "Той ли бе́ше вкъ́щи вче́ра?",
+        "Той ли беше вкъщи вчера?",
+        "Вче́ра той ли бе́ше вкъ́щи?",
+        "Вчера той ли беше вкъщи?"
+      ],
+      "options": [
+        "Той бе́ше ли вкъ́щи вче́ра?",
+        "Кой бе́ше вкъ́щи вче́ра?",
+        "Той ли е вкъ́щи сега́?",
+        "Той ли бе́ше вкъ́щи вче́ра?"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-past-imperfect-subject-confirmation-bg-ru",
+      "exampleId": "vm-sam-focus-past-imperfect-subject-confirmation",
+      "speechAct": "question",
+      "tenseId": "past-imperfect",
+      "focus": "subject-confirmation",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Проверяем личность, а не место.",
+      "sourceText": "Той ли бе́ше вкъ́щи вче́ра?",
+      "prompt": "Переведи на русский: Той ли бе́ше вкъ́щи вче́ра? [Контекст: Проверяем личность, а не место.]",
+      "answers": [
+        "Именно он вчера был дома?",
+        "Это он вчера был дома?",
+        "Это он был дома вчера?"
+      ],
+      "options": [
+        "Кто вчера был дома?",
+        "Именно он сейчас дома?",
+        "Именно он вчера был дома?",
+        "Он вчера был дома?"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-past-imperfect-subject-wh-ru-bg",
+      "exampleId": "vm-sam-focus-past-imperfect-subject-wh",
+      "speechAct": "question",
+      "tenseId": "past-imperfect",
+      "focus": "subject-wh",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Открытый вопрос о том, кто был дома; имперфект.",
+      "sourceText": "Кто вчера был дома?",
+      "prompt": "Переведи на болгарский: Кто вчера был дома? [Контекст: Открытый вопрос о том, кто был дома; имперфект.]",
+      "answers": [
+        "Кой бе́ше вкъ́щи вче́ра?",
+        "Кой беше вкъщи вчера?",
+        "Кой вче́ра бе́ше вкъ́щи?",
+        "Кой вчера беше вкъщи?"
+      ],
+      "options": [
+        "Той ли бе́ше вкъ́щи вче́ра?",
+        "Кой е вкъ́щи сега́?",
+        "Кой бе́ше вкъ́щи вче́ра?",
+        "Той бе́ше ли вкъ́щи вче́ра?"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-past-imperfect-subject-wh-bg-ru",
+      "exampleId": "vm-sam-focus-past-imperfect-subject-wh",
+      "speechAct": "question",
+      "tenseId": "past-imperfect",
+      "focus": "subject-wh",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Открытый вопрос о том, кто был дома; имперфект.",
+      "sourceText": "Кой бе́ше вкъ́щи вче́ра?",
+      "prompt": "Переведи на русский: Кой бе́ше вкъ́щи вче́ра? [Контекст: Открытый вопрос о том, кто был дома; имперфект.]",
+      "answers": [
+        "Кто вчера был дома?",
+        "Кто был дома вчера?"
+      ],
+      "options": [
+        "Кто сейчас дома?",
+        "Кто вчера был дома?",
+        "Он вчера был дома?",
+        "Именно он вчера был дома?"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-future-predicate-or-state-ru-bg",
+      "exampleId": "vm-sam-focus-future-predicate-or-state",
+      "speechAct": "question",
+      "tenseId": "future",
+      "focus": "predicate-or-state",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о мужчине; спрашиваем о планируемом местонахождении.",
+      "sourceText": "Он завтра будет дома?",
+      "prompt": "Переведи на болгарский: Он завтра будет дома? [Контекст: Речь о мужчине; спрашиваем о планируемом местонахождении.]",
+      "answers": [
+        "Той ще бъ́де ли вкъ́щи у́тре?",
+        "Той ще бъде ли вкъщи утре?",
+        "Той ще е ли вкъ́щи у́тре?",
+        "Той ще е ли вкъщи утре?",
+        "Ще бъ́де ли вкъ́щи у́тре?",
+        "Ще бъде ли вкъщи утре?",
+        "Ще е ли вкъ́щи у́тре?",
+        "Ще е ли вкъщи утре?",
+        "Той вкъ́щи ли ще бъ́де у́тре?",
+        "Той вкъщи ли ще бъде утре?",
+        "Той вкъ́щи ли ще е у́тре?",
+        "Той вкъщи ли ще е утре?"
+      ],
+      "options": [
+        "Той вкъ́щи ли е сега́?",
+        "Той ще бъ́де ли вкъ́щи у́тре?",
+        "Той ли ще бъ́де вкъ́щи у́тре?",
+        "Кой ще бъ́де вкъ́щи у́тре?"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-future-predicate-or-state-bg-ru",
+      "exampleId": "vm-sam-focus-future-predicate-or-state",
+      "speechAct": "question",
+      "tenseId": "future",
+      "focus": "predicate-or-state",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о мужчине; спрашиваем о планируемом местонахождении.",
+      "sourceText": "Той ще бъ́де ли вкъ́щи у́тре?",
+      "prompt": "Переведи на русский: Той ще бъ́де ли вкъ́щи у́тре? [Контекст: Речь о мужчине; спрашиваем о планируемом местонахождении.]",
+      "answers": [
+        "Он завтра будет дома?",
+        "Он будет дома завтра?",
+        "Будет ли он завтра дома?"
+      ],
+      "options": [
+        "Он завтра будет дома?",
+        "Именно он завтра будет дома?",
+        "Кто завтра будет дома?",
+        "Он сейчас дома?"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-future-subject-confirmation-ru-bg",
+      "exampleId": "vm-sam-focus-future-subject-confirmation",
+      "speechAct": "question",
+      "tenseId": "future",
+      "focus": "subject-confirmation",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Проверяем, именно он ли будет дома.",
+      "sourceText": "Именно он завтра будет дома?",
+      "prompt": "Переведи на болгарский: Именно он завтра будет дома? [Контекст: Проверяем, именно он ли будет дома.]",
+      "answers": [
+        "Той ли ще бъ́де вкъ́щи у́тре?",
+        "Той ли ще бъде вкъщи утре?",
+        "Той ли ще е вкъ́щи у́тре?",
+        "Той ли ще е вкъщи утре?",
+        "У́тре той ли ще бъ́де вкъ́щи?",
+        "Утре той ли ще бъде вкъщи?",
+        "У́тре той ли ще е вкъ́щи?",
+        "Утре той ли ще е вкъщи?"
+      ],
+      "options": [
+        "Той ли ще бъ́де вкъ́щи у́тре?",
+        "Той ще бъ́де ли вкъ́щи у́тре?",
+        "Кой ще бъ́де вкъ́щи у́тре?",
+        "Той ли е вкъ́щи сега́?"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-future-subject-confirmation-bg-ru",
+      "exampleId": "vm-sam-focus-future-subject-confirmation",
+      "speechAct": "question",
+      "tenseId": "future",
+      "focus": "subject-confirmation",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Проверяем, именно он ли будет дома.",
+      "sourceText": "Той ли ще бъ́де вкъ́щи у́тре?",
+      "prompt": "Переведи на русский: Той ли ще бъ́де вкъ́щи у́тре? [Контекст: Проверяем, именно он ли будет дома.]",
+      "answers": [
+        "Именно он завтра будет дома?",
+        "Это он завтра будет дома?",
+        "Это он будет дома завтра?"
+      ],
+      "options": [
+        "Он завтра будет дома?",
+        "Кто завтра будет дома?",
+        "Именно он сейчас дома?",
+        "Именно он завтра будет дома?"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-future-subject-wh-ru-bg",
+      "exampleId": "vm-sam-focus-future-subject-wh",
+      "speechAct": "question",
+      "tenseId": "future",
+      "focus": "subject-wh",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Открытый вопрос о личности; без ли.",
+      "sourceText": "Кто завтра будет дома?",
+      "prompt": "Переведи на болгарский: Кто завтра будет дома? [Контекст: Открытый вопрос о личности; без ли.]",
+      "answers": [
+        "Кой ще бъ́де вкъ́щи у́тре?",
+        "Кой ще бъде вкъщи утре?",
+        "Кой ще е вкъ́щи у́тре?",
+        "Кой ще е вкъщи утре?",
+        "Кой у́тре ще бъ́де вкъ́щи?",
+        "Кой утре ще бъде вкъщи?",
+        "Кой у́тре ще е вкъ́щи?",
+        "Кой утре ще е вкъщи?"
+      ],
+      "options": [
+        "Той ще бъ́де ли вкъ́щи у́тре?",
+        "Той ли ще бъ́де вкъ́щи у́тре?",
+        "Кой е вкъ́щи сега́?",
+        "Кой ще бъ́де вкъ́щи у́тре?"
+      ]
+    },
+    {
+      "id": "vm-sam-focus-future-subject-wh-bg-ru",
+      "exampleId": "vm-sam-focus-future-subject-wh",
+      "speechAct": "question",
+      "tenseId": "future",
+      "focus": "subject-wh",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Открытый вопрос о личности; без ли.",
+      "sourceText": "Кой ще бъ́де вкъ́щи у́тре?",
+      "prompt": "Переведи на русский: Кой ще бъ́де вкъ́щи у́тре? [Контекст: Открытый вопрос о личности; без ли.]",
+      "answers": [
+        "Кто завтра будет дома?",
+        "Кто будет дома завтра?"
+      ],
+      "options": [
+        "Именно он завтра будет дома?",
+        "Кто сейчас дома?",
+        "Кто завтра будет дома?",
+        "Он завтра будет дома?"
+      ]
+    }
+  ]
+}

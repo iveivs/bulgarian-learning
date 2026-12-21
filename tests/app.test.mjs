@@ -87,7 +87,9 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   for(let i=0;i<20&&!routeChanged;i++)await new Promise(resolve=>setImmediate(resolve));
   assert.ok(routeChanged,'app initialized');
   // Shared UI components are used on all regular screens.
-  assert.equal(nav.querySelectorAll('a').length,9);
+  assert.equal(nav.querySelectorAll('a').length,10);
+  assert.ok(navLink('matrix'));
+  assert.ok(app.querySelectorAll('a').some(a=>a.href==='#matrix'));
   assert.equal(nav.querySelectorAll('a')[0].getAttribute('aria-current'),'page');
   checkFooter();
   assert.equal(footer.style.cssText,undefined);
@@ -413,6 +415,96 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   assert.equal(state().quizzes.at(-1).total,20);assert.equal(state().quizzes.at(-1).score,20);
   assert.deepEqual(state().known,seed.known);
   assert.deepEqual(state().quizzes[0],seed.quizzes[0]);
+  // The new route uses the approved axes and all 81 form details without
+  // touching the legacy topic preference keys or quiz results.
+  const matrix=read('data/verb-matrices/sam.json');
+  const matrixBanks=matrix.banks.map(b=>read(b.path.replace(/^\.\//,'')));
+  const focusBank=read(matrix.focusContrastFile.replace(/^\.\//,''));
+  const priorQuizzes=state().quizzes, priorKnown=state().known;
+  const priorLesson=state()['practiceDirection:lesson-02'], priorSam=state().samPracticeGroup;
+  go('matrix');
+  const grid=app.querySelector('.matrix-grid');
+  assert.equal(grid.querySelectorAll('.matrix-row').length,3);
+  assert.equal(grid.querySelectorAll('button').length,9);
+  const matrixPersons=group('Лицо в матрице');
+  assert.equal(matrixPersons.querySelectorAll('button').length,9);
+  for(const person of matrix.persons){
+   click(person.bg+' — '+person.ru+(person.polite?' (вежливо)':''),matrixPersons);
+   assert.deepEqual(grid.querySelectorAll('.matrix-pattern').map(p=>p.textContent),
+    matrix.matrix.rowOrder.flatMap(tense=>matrix.matrix.columnOrder.map(act=>
+     matrix.matrix.cells.find(c=>c.tenseId===tense&&c.speechAct===act).rows.find(r=>r.personId===person.id).primaryPattern)));
+  }
+  const titleOfCell=cell=>matrix.tenses.find(t=>t.id===cell.tenseId).label+' · '+matrix.speechActs.find(a=>a.id===cell.speechAct).label;
+  const selectCell=cell=>grid.querySelectorAll('button').find(b=>b.getAttribute('aria-label')?.startsWith(titleOfCell(cell)+' · ')).onclick();
+  for(const cell of matrix.matrix.cells){
+   selectCell(cell);
+   const forms=app.querySelectorAll('.matrix-detail .matrix-form');
+   assert.equal(forms.length,9);assert.equal(app.querySelectorAll('.matrix-detail .matrix-example').length,27);
+   for(const [index,row] of cell.rows.entries()){
+    assert.ok(forms[index].textContent.includes(row.primaryPattern));
+    assert.ok(forms[index].textContent.includes(row.ruPattern));
+    assert.ok(forms[index].textContent.includes(matrix.persons.find(p=>p.id===row.personId).bg));
+   }
+  }
+  const cell=matrix.matrix.cells.find(c=>c.tenseId==='future'&&c.speechAct==='affirmative');
+  const cellBank=matrixBanks.find(b=>b.cellId===cell.id);
+  selectCell(cell);
+  click('Тренировать эту форму',app.querySelectorAll('.matrix-form')[0]);
+  active('Направление перевода','Оба');
+  const formQuestions=cellBank.questions.filter(q=>q.formId===cell.rows[0].id);
+  assert.equal(formQuestions.length,6);
+  assert.equal(prompt(),formQuestions[0].sourceText);
+  assert.ok(app.textContent.includes(formQuestions[0].contextRu));
+  assert.equal(app.textContent.split(formQuestions[0].contextRu).length,2);
+  assert.match(app.querySelector('.training-header h1').textContent,/Будущее · Утверждение/);
+  click('RU → BG');assert.equal(prompt(),formQuestions[0].sourceText);
+  click('Написать');assert.equal(app.querySelector('.answer-form input').lang,'bg');
+  const futureAlternative=formQuestions[0].answers.find(a=>a.includes('ще съм'));
+  assert.ok(futureAlternative);
+  write(futureAlternative);assert.match(feedback(),/Верно/);
+  const reverseDirection=button('BG → RU',group('Направление перевода'));
+  assert.equal(reverseDirection.disabled,false);reverseDirection.onclick();
+  assert.equal(prompt(),formQuestions[1].sourceText);
+  assert.equal(app.querySelector('.answer-form input').lang,'ru');
+  const switched=prompt();advance();assert.equal(prompt(),switched);
+  for(let n=0;n<10;n++){
+   const direct=n%2===0;
+   click(direct?'RU → BG':'BG → RU');
+   assert.equal(app.querySelector('.answer-form input').lang,direct?'bg':'ru');
+   assert.ok(formQuestions.some(q=>q.direction===(direct?'ru-bg':'bg-ru')&&q.sourceText===prompt()));
+  }
+  assert.equal(state()['practiceDirection:verb-matrix-sam'],'bg-ru');
+  assert.equal(state()['practiceDirection:lesson-02'],priorLesson);
+  assert.equal(state().samPracticeGroup,priorSam);
+  click('Выбрать');setAuto(true);
+  const q=formQuestions.find(q=>q.direction==='bg-ru'&&q.sourceText===prompt());
+  const wrongAnswer=q.options.find(o=>!q.answers.includes(o));
+  const beforeWrong=state().answers;
+  const wrongControl=button(wrongAnswer,app.querySelector('.answer-options'));
+  wrongControl.onclick();wrongControl.onclick();
+  assert.equal(state().answers,beforeWrong+1);
+  assert.match(feedback(),/Неверно/);assert.ok(state().mistakes[q.id]);
+  go('mistakes');click('Повторить 1 заданий');
+  assert.equal(prompt(),q.sourceText);
+  click(q.answers[0],app.querySelector('.answer-options'));assert.match(feedback(),/Верно/);
+  advance();assert.equal(state().mistakes[q.id],undefined);
+  go('matrix');click('Тренировать все 9 ячеек');
+  active('Направление перевода','BG → RU');
+  assert.equal(prompt(),matrixBanks[0].questions.find(q=>q.direction==='bg-ru').sourceText);
+  assert.ok(!focusBank.questions.some(q=>q.sourceText===prompt()));
+  click('Завершить');click('Вернуться');assert.ok(app.querySelector('.matrix-grid'));
+  click('Тренировать ячейку');
+  assert.match(app.querySelector('.training-header h1').textContent,/Будущее · Вопрос/);
+  assert.ok(matrixBanks[0].questions.some(q=>q.sourceText===prompt()));
+  go('matrix');click('Тренировать фокус вопроса');
+  assert.match(app.querySelector('.training-header h1').textContent,/Фокус вопроса/);
+  const focusQuestion=focusBank.questions.find(q=>q.direction==='bg-ru');
+  assert.equal(prompt(),focusQuestion.sourceText);
+  click(focusQuestion.answers[0],app.querySelector('.answer-options'));assert.match(feedback(),/Верно/);
+  assert.equal(activate(navLink('home')),true);advance();
+  assert.ok(button('Тренироваться'));assert.equal(app.querySelector('.training-card'),null);
+  assert.deepEqual(state().quizzes,priorQuizzes);
+  assert.deepEqual(state().known,priorKnown);
   checkFooter();
  }finally{globalThis.setTimeout=realSetTimeout}
 });

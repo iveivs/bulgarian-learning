@@ -1,9 +1,9 @@
-import {loadCourse} from './data.js';
-import {renderPage, routes} from './screens/content.js?v=0.1.21';
+import {loadCourse} from './data.js?v=0.1.22';
+import {renderPage, routes} from './screens/content.js?v=0.1.22';
 import {renderNavigation, renderReleaseFooter} from './ui/app-shell.js';
-import {renderTraining} from './screens/training.js?v=0.1.21';
+import {renderTraining} from './screens/training.js?v=0.1.22';
 import {record, recordQuiz, setPreference, state, toggleKnown} from './storage.js';
-import {createTrainingSession} from './training-session.js?v=0.1.21';
+import {createTrainingSession} from './training-session.js?v=0.1.22';
 import {allTopicQuestions} from './training.js?v=0.1.21';
 
 const app = document.querySelector('#app');
@@ -13,13 +13,13 @@ const footer = document.querySelector('#release-footer');
 
 async function init() {
   try {
-    const {catalog, topics} = await loadCourse();
-    const currentQuestions = topics.flatMap(allTopicQuestions);
+    const {catalog, topics, matrices, matrixFailures} = await loadCourse();
+    const currentQuestions = [...topics.flatMap(allTopicQuestions), ...matrices.flatMap(matrix => matrix.questions)];
 
     function start(config) {
       const session = createTrainingSession({...config, currentQuestions, preferences: state});
       renderTraining(app, session, {
-        title: topics.find(topic => topic.id === config.topicId)?.title || 'Работа над ошибками',
+        title: config.title || topics.find(topic => topic.id === config.topicId)?.title || 'Работа над ошибками',
         onReturn: render,
         onRecord: record,
         onPreference: setPreference,
@@ -49,7 +49,7 @@ async function init() {
       app.replaceChildren();
       renderNavigation(nav, routes, route, navigate);
       renderPage(app, route, {
-        catalog, topics, currentQuestions, progress: state,
+        catalog, topics, matrices, matrixFailures, currentQuestions, progress: state,
         onStart: start, onToggleKnown: toggleKnown
       });
     }

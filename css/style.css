@@ -252,3 +252,34 @@ main {
 .reference-table tbody td { padding-block: var(--space-3); }
 .reference-table tbody td:last-child { color: var(--color-primary); font-weight: var(--weight-semibold); }
 .reference-table tbody tr:last-child td { border-bottom: 0; }
+
+/* Verb matrix: three equal, wrapping cells per tense, using shared buttons. */
+.matrix-row h3 { margin-block-end: var(--space-2); }
+.matrix-cells {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-1);
+}
+.matrix-cells .button {
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+  padding: var(--space-2) var(--space-1);
+  font-size: var(--font-size-sm);
+  overflow-wrap: anywhere;
+}
+.matrix-pattern { font-size: var(--font-size-xs); font-weight: var(--weight-normal); }
+.matrix-cells .button[aria-pressed="true"] {
+  background: var(--color-selected-bg);
+  border-color: var(--color-primary);
+  font-weight: var(--weight-semibold);
+}
+.matrix-card > .button,
+.matrix-detail { margin-block-start: var(--space-4); }
+.matrix-detail > .button { margin-block-end: var(--space-3); }
+.matrix-example {
+  border-block-start: var(--border-width) solid var(--color-border);
+  padding-block-start: var(--space-2);
+  margin-block-start: var(--space-3);
+}
+.matrix-example p { margin-block-end: var(--space-1); }

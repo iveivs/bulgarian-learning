@@ -1,3 +1,4 @@
+import {renderVerbMatrices} from './verb-matrix.js?v=0.1.22';
 import {button, card, dataTable, disclosureCard, element, pressed} from '../ui/components.js?v=0.1.20';
 import {quizQuestions, trainingQuestions} from '../training.js?v=0.1.21';
 
@@ -7,6 +8,7 @@ export const routes = {
   homework: 'Домашка',
   reference: 'Справочник',
   practice: 'Тренажёр',
+  matrix: 'Матрица',
   quiz: 'Квизы',
   words: 'Словарь',
   mistakes: 'Ошибки',
@@ -31,9 +33,18 @@ function renderTopicActions(root, {topics, onStart}, {quiz = false, label}) {
   }
 }
 
+function matrixLink(root, {catalog}) {
+  if (!catalog.verbMatrices?.length) return;
+  const panel = card(root);
+  element(panel, 'h2', 'Глагольная матрица');
+  const link = element(panel, 'a', 'Открыть матрицу', 'button button--secondary button--full');
+  link.href = '#matrix';
+}
+
 function home(root, context) {
   element(root, 'p', 'Твой персональный курс болгарского языка.');
   renderTopicActions(root, context, {label: 'Тренироваться'});
+  matrixLink(root, context);
 }
 
 // Short reference-only labels; course titles and data are not changed.
@@ -131,7 +142,11 @@ function entries(root, {catalog, topics, onStart}, route) {
 
 const screens = {
   home, reference, words, mistakes, progress: progressScreen,
-  practice: (root, context) => renderTopicActions(root, context, {label: 'Начать'}),
+  practice: (root, context) => {
+    renderTopicActions(root, context, {label: 'Начать'});
+    matrixLink(root, context);
+  },
+  matrix: renderVerbMatrices,
   quiz: (root, context) => renderTopicActions(root, context, {quiz: true, label: '20 вопросов'})
 };
 

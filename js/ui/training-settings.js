@@ -34,7 +34,7 @@ export function trainingSettings(parent, session, onChange) {
   const topicGroup = session.groups.length
     ? group('Группа заданий', session.groups, 'practiceGroup', 'reverse-modes', false)
     : null;
-  const topicDirection = session.groups.length
+  const topicDirection = session.groups.length || session.groupDirections.length
     ? group('Направление перевода', samDirections, 'practiceDirection', 'reverse-modes', false)
     : null;
 
