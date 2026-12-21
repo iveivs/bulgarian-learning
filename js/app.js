@@ -1,9 +1,9 @@
 import {loadCourse} from './data.js';
 import {renderPage, routes} from './screens/content.js';
 import {renderNavigation, renderReleaseFooter} from './ui/app-shell.js';
-import {renderTraining} from './screens/training.js?v=0.1.15';
+import {renderTraining} from './screens/training.js?v=0.1.17';
 import {record, recordQuiz, setPreference, state, toggleKnown} from './storage.js';
-import {createTrainingSession} from './training-session.js?v=0.1.15';
+import {createTrainingSession} from './training-session.js?v=0.1.17';
 import {trainingQuestions} from './training.js?v=0.1.15';
 
 const app = document.querySelector('#app');

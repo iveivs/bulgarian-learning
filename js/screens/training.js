@@ -1,6 +1,6 @@
-import {answerControls} from '../ui/answer-controls.js';
-import {trainingSettings} from '../ui/training-settings.js?v=0.1.15';
-import {button, card, element} from '../ui/components.js';
+import {answerControls} from '../ui/answer-controls.js?v=0.1.17';
+import {trainingSettings} from '../ui/training-settings.js?v=0.1.17';
+import {button, card, element} from '../ui/components.js?v=0.1.17';
 import {shuffle} from '../training.js?v=0.1.15';
 
 export function renderTraining(root, session, {
@@ -23,6 +23,8 @@ export function renderTraining(root, session, {
 
   let generation = 0;
   let controls = null;
+  let hasOptions = false;
+  let showingFeedback = false;
 
   function returnButton() {
     button(root, 'Вернуться', onReturn, {full: true});
@@ -49,10 +51,18 @@ export function renderTraining(root, session, {
     returnButton();
   }
 
+  function drawAnswer() {
+    const {answerMode, autoCheck} = session.settings;
+    settings.sync(hasOptions);
+    controls?.draw(answerMode, autoCheck);
+  }
+
   function change(name, value) {
-    if (!root.contains(panel) || !session.changeSetting(name, value)) return;
+    if (!root.contains(panel)) return;
+    if (showingFeedback && ['answerMode', 'autoCheck', 'practiceOrder'].includes(name)) return;
+    if (!session.changeSetting(name, value)) return;
     onPreference(name, value);
-    if (name === 'answerMode') controls?.draw(value);
+    if (name === 'answerMode' || name === 'autoCheck') drawAnswer();
     else if (name !== 'practiceOrder') next();
   }
 
@@ -62,6 +72,7 @@ export function renderTraining(root, session, {
 
   function next() {
     const version = ++generation;
+    showingFeedback = false;
     if (session.finished) {
       renderResult();
       return;
@@ -88,9 +99,9 @@ export function renderTraining(root, session, {
     controls = answerControls(answerRegion, {
       question, options, onSubmit: answer => check(answer, version)
     });
-    settings.sync(options.length > 0);
+    hasOptions = options.length > 0;
     settings.setLocked(false);
-    controls.draw(session.settings.answerMode);
+    drawAnswer();
   }
 
   function check(answer, version) {
@@ -105,6 +116,7 @@ export function renderTraining(root, session, {
       return;
     }
 
+    showingFeedback = true;
     for (const control of answerRegion.querySelectorAll('button,input')) control.disabled = true;
     settings.setLocked(true);
 

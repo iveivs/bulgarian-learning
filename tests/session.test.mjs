@@ -156,3 +156,21 @@ test('pronoun quiz and previously recorded mistakes remain compatible', () => {
   const review = createTrainingSession({questions: [oldMistake], repeat: false});
   assert.equal(review.nextQuestion().id, oldMistake.id);
 });
+
+
+test('auto-check preference is backward compatible, boolean, restored and disabled for quizzes', () => {
+  for (const [preferences, expected] of [[{}, true], [{autoCheck:true}, true], [{autoCheck:false}, false], [{autoCheck:'false'}, true]]) {
+    const session = createTrainingSession({questions: bank, topicId: 'sam', preferences});
+    assert.equal(session.settings.autoCheck, expected);
+    assert.equal(session.changeSetting('autoCheck', 'true'), false);
+    assert.equal(session.changeSetting('autoCheck', !expected), true);
+    assert.equal(session.settings.autoCheck, !expected);
+    assert.equal(session.progress.completed, 0);
+    assert.equal(session.changeSetting('answerMode', 'write'), true);
+    assert.equal(session.settings.autoCheck, !expected);
+  }
+  const quiz = createTrainingSession({questions:sam.questions, quiz:true, preferences:{autoCheck:true}});
+  assert.equal(quiz.settings.autoCheck,false);
+  assert.equal(quiz.changeSetting('autoCheck',true),false);
+  assert.equal(quiz.progress.completed,0);
+});

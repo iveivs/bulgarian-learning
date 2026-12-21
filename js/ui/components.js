@@ -17,6 +17,19 @@ export function button(parent, text, onClick, {
   return node;
 }
 
+// Native checkbox: the whole label is a tap target and remains keyboard accessible.
+export function checkbox(parent, text, checked, onChange) {
+  const label = element(parent, 'label', '', 'checkbox-control');
+  const input = element(label, 'input');
+  input.type = 'checkbox';
+  input.checked = checked;
+  input.onchange = () => {
+    if (!input.disabled) onChange(input.checked);
+  };
+  element(label, 'span', text);
+  return {element: label, input};
+}
+
 export function card(parent, className = '') {
   return element(parent, 'section', '', ['card', className].filter(Boolean).join(' '));
 }

@@ -19,6 +19,7 @@ export function createTrainingSession({
 
   const settings = {
     answerMode: preferences.answerMode === 'write' ? 'write' : 'choose',
+    autoCheck: !quiz && preferences.autoCheck !== false,
     practiceOrder: preferences.practiceOrder === 'ordered' ? 'ordered' : 'random',
     reverseTranslation: canReverse && preferences.reverseTranslation === true,
     samPracticeGroup: samGroupSetting(preferences.samPracticeGroup),
@@ -102,6 +103,7 @@ export function createTrainingSession({
     if ((group || direction) && !samTraining) return false;
     if (name === 'reverseTranslation' && !canReverse) return false;
     if (name === 'answerMode' && !['choose', 'write'].includes(value)) return false;
+    if (name === 'autoCheck' && (quiz || typeof value !== 'boolean')) return false;
     if (name === 'practiceOrder' && !['ordered', 'random'].includes(value)) return false;
     if (name === 'reverseTranslation' && typeof value !== 'boolean') return false;
     if (group && samGroupSetting(value) !== value) return false;

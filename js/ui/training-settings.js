@@ -1,4 +1,4 @@
-import {button, element, modeGroup, pressed, segmented} from './components.js';
+import {button, checkbox, element, modeGroup, pressed, segmented} from './components.js?v=0.1.17';
 import {samDirections, samGroups} from '../training.js?v=0.1.15';
 
 const answerModes = [['choose', 'Выбрать'], ['write', 'Написать']];
@@ -39,10 +39,19 @@ export function trainingSettings(parent, session, onChange) {
     }, {variant: 'quiet'});
   }
 
+  const autoCheck = !session.quiz
+    ? checkbox(root, 'Проверять сразу', initial.autoCheck, value => onChange('autoCheck', value))
+    : null;
+  if (autoCheck) lockable.push(autoCheck.element);
+
   function sync(hasOptions) {
     const values = session.settings;
     mode.element.hidden = !hasOptions;
     mode.setValue(values.answerMode);
+    if (autoCheck) {
+      autoCheck.element.hidden = !hasOptions || values.answerMode !== 'choose';
+      autoCheck.input.checked = values.autoCheck;
+    }
     order?.setValue(values.practiceOrder);
     type?.setValue(values.samPracticeGroup);
     if (direction) {
@@ -57,7 +66,7 @@ export function trainingSettings(parent, session, onChange) {
 
   function setLocked(locked) {
     for (const element of lockable) {
-      for (const control of element.querySelectorAll('button')) control.disabled = locked;
+      for (const control of element.querySelectorAll('button,input')) control.disabled = locked;
     }
   }
 

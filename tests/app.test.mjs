@@ -76,7 +76,9 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
  const prompt=()=>app.querySelector('.training-card h2').textContent;
  const group=label=>app.querySelectorAll('div').find(el=>!el.hidden&&el.getAttribute('aria-label')===label);
  const active=(name,label)=>assert.equal(button(label,group(name)).getAttribute('aria-pressed'),'true');
- const choose=text=>{click(text,app.querySelector('.answer-options'));click('Проверить')};
+ const choose=text=>{const before=state().answers;click(text,app.querySelector('.answer-options'));assert.equal(state().answers,before);click('Проверить')};
+ const checkBox=()=>app.querySelector('.checkbox-control input');
+ const setAuto=value=>{const control=checkBox();assert.ok(control);assert.equal(control.type,'checkbox');assert.equal(control.parent.hidden,false);assert.equal(control.disabled,false);control.checked=value;control.onchange();assert.equal(state().autoCheck,value)};
  const write=text=>{const input=app.querySelector('input');input.value=text;input.oninput();app.querySelector('form').onsubmit({preventDefault(){}})};
  const advance=()=>{assert.equal(timers.length,1);timers.shift()()};
  const feedback=()=>app.querySelector('.answer-feedback').textContent;
@@ -118,6 +120,10 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   go('home');
   click('Тренироваться');
   assert.equal(prompt(),'аз ___');
+  assert.equal(checkBox().checked,true,'old progress without preference defaults to auto');
+  assert.equal(checkBox().parent.textContent,'Проверять сразу');
+  assert.equal(button('Проверить'),undefined);
+  setAuto(false);assert.equal(state().answers,3);
   assert.equal(app.querySelector('.training-header h1').textContent,sam.title);
   assert.match(app.querySelector('.training-counter').textContent,/Тренировка · 1/);
   active('Тип заданий','Без контекста');
@@ -154,6 +160,7 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   // New session restores settings and no answer is scored for merely switching modes.
   go('home');click('Тренироваться');active('Тип заданий','Перевод');active('Направление перевода','BG → RU');active('Способ ответа','Написать');
   assert.equal(prompt(),'Переведи на русский: Аз съм музика́нт');assert.equal(state().answers,7);
+  assert.equal(checkBox().checked,false);assert.equal(checkBox().parent.hidden,true);
   // Reverse errors remain accessible independently of selected practice group/direction.
   go('mistakes');click('Повторить 2 заданий');assert.equal(prompt(),'Аз ___ учи́тел.');
   write('съм');advance();assert.equal(prompt(),'Переведи на русский: Аз съм музика́нт');
@@ -167,6 +174,7 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   assert.equal(app.querySelector('.training-header h1').textContent,pronouns.title);
   assert.equal(group('Тип заданий'),undefined);
   click('Выбрать');
+  assert.equal(checkBox().checked,false);assert.equal(checkBox().parent.hidden,false);
   const beforeDirection=state().answers;
   const toggle=button('Обратный перевод: выкл.');
   for(let i=0;i<10;i++){
@@ -238,6 +246,85 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
    click('BG → RU');assert.match(prompt(),/^Переведи на русский: /);
   }
   assert.equal(activate(brand),true);assert.ok(button('Тренироваться'));
+  // FEATURE-013: enabling auto-check on an existing selection never scores it.
+  click('Тренироваться');click('Без контекста');
+  const beforeAuto=state().answers, correctBefore=state().correct;
+  const priorOption=button('съм',app.querySelector('.answer-options'));
+  priorOption.onclick();
+  const priorSubmit=button('Проверить');
+  assert.equal(priorSubmit.disabled,false);
+  setAuto(true);
+  assert.equal(button('Проверить'),undefined);
+  priorOption.onclick();priorSubmit.onclick();
+  assert.equal(state().answers,beforeAuto);
+  assert.equal(prompt(),'аз ___');
+
+  // One tap checks immediately; repeated clicks of the same or another answer
+  // during feedback do not mutate progress or schedule another timer.
+  const right=button('съм',app.querySelector('.answer-options'));
+  const other=button('са',app.querySelector('.answer-options'));
+  right.onclick();
+  assert.match(feedback(),/Верно/);
+  assert.match(right.className,/answer-correct/);
+  assert.equal(state().answers,beforeAuto+1);
+  assert.equal(state().correct,correctBefore+1);
+  assert.equal(checkBox().disabled,true);
+  assert.equal(right.disabled,true);assert.equal(other.disabled,true);
+  right.onclick();other.onclick();assert.equal(state().answers,beforeAuto+1);
+  assert.equal(timers.length,1);assert.equal(prompt(),'аз ___');
+  advance();assert.equal(prompt(),'ти ___');
+  right.onclick();assert.equal(state().answers,beforeAuto+1);
+
+  const wrongAuto=button('са',app.querySelector('.answer-options'));
+  wrongAuto.onclick();
+  assert.match(feedback(),/Неверно.*Правильный ответ: си/);
+  assert.match(wrongAuto.className,/answer-incorrect/);
+  assert.match(button('си',app.querySelector('.answer-options')).className,/answer-correct/);
+  assert.equal(timers.length,0);assert.equal(prompt(),'ти ___');
+  assert.equal(state().answers,beforeAuto+2);assert.equal(state().correct,correctBefore+1);
+  wrongAuto.onclick();assert.equal(state().answers,beforeAuto+2);
+  const oldContinue=button('Далее');
+  click('Далее');assert.equal(prompt(),'той ___');
+  oldContinue.onclick();assert.equal(prompt(),'той ___');
+
+  click('Написать');assert.equal(checkBox().parent.hidden,true);
+  assert.ok(button('Проверить'));const written=app.querySelector('input');
+  written.value='е';written.oninput();assert.equal(state().answers,beforeAuto+2);
+  write('е');assert.equal(state().answers,beforeAuto+3);advance();
+  click('Выбрать');assert.equal(checkBox().checked,true);
+  assert.equal(button('Проверить'),undefined);
+  click('е',app.querySelector('.answer-options'));assert.match(feedback(),/Верно/);
+  click('С контекстом');assert.equal(prompt(),'Аз ___ учи́тел.');
+  advance();assert.equal(prompt(),'Аз ___ учи́тел.');
+  click('съм',app.querySelector('.answer-options'));assert.match(feedback(),/Верно/);
+  assert.equal(activate(navLink('home')),true);advance();
+  assert.ok(button('Тренироваться'));assert.equal(app.querySelector('.training-card'),null);
+  assert.equal(state().autoCheck,true);
+  click('Тренироваться');assert.equal(checkBox().checked,true);
+  assert.equal(button('Проверить'),undefined);
+  // A saved true setting must not auto-submit in a 20-question quiz.
+  go('quiz');click('20 вопросов');
+  assert.equal(checkBox(),null);
+  const quizBefore=state().answers;
+  const question=bank.get(prompt());
+  click(question.answers[0],app.querySelector('.answer-options'));
+  assert.equal(state().answers,quizBefore);
+  click('Проверить');assert.equal(state().answers,quizBefore+1);
+  const seenAutoQuiz=new Set([question.id]);
+  for(let i=1;i<20;i++){
+   const q=bank.get(prompt());assert.ok(q);assert.ok(!seenAutoQuiz.has(q.id));
+   seenAutoQuiz.add(q.id);choose(q.answers[0]);
+  }
+  assert.equal(seenAutoQuiz.size,20);
+  assert.match(app.textContent,/Результат: 20 \/ 20/);
+  assert.equal(state().quizzes.at(-1).total,20);
+  assert.equal(state().answers,quizBefore+20);
+  assert.equal(state().autoCheck,true);
+  go('home');click('Тренироваться');assert.equal(checkBox().checked,true);
+  setAuto(false);assert.ok(button('Проверить'));
+  go('home');click('Тренироваться');assert.equal(checkBox().checked,false);
+  assert.deepEqual(state().known,seed.known);
+  assert.deepEqual(state().quizzes[0],seed.quizzes[0]);
   checkFooter();
  }finally{globalThis.setTimeout=realSetTimeout}
 });
