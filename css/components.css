@@ -209,3 +209,51 @@ td, th {
   border-bottom: var(--border-width) solid var(--color-border);
   overflow-wrap: anywhere;
 }
+
+/* Native collapsible cards — shared by reference and future content sections. */
+.disclosure-card { padding: 0; }
+.disclosure-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: var(--target-min);
+  padding: var(--card-padding);
+  border-radius: var(--radius-md);
+  list-style: none;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.disclosure-summary::-webkit-details-marker { display: none; }
+.disclosure-summary:focus-visible {
+  outline: var(--focus-width) solid var(--color-focus);
+  outline-offset: calc(-1 * var(--focus-offset));
+}
+.disclosure-title {
+  color: var(--color-text);
+  font-size: var(--font-size-xl);
+  font-weight: var(--weight-semibold);
+  line-height: var(--line-tight);
+  overflow-wrap: anywhere;
+}
+.disclosure-summary::after {
+  content: "";
+  flex-shrink: 0;
+  width: var(--space-3);
+  height: var(--space-3);
+  margin-inline-end: var(--space-1);
+  border-right: var(--border-active) solid var(--color-muted);
+  border-bottom: var(--border-active) solid var(--color-muted);
+  transform: rotate(45deg);
+}
+.disclosure-card[open] > .disclosure-summary::after {
+  transform: rotate(225deg);
+}
+.disclosure-card[open] > .disclosure-summary {
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+}
+.disclosure-content {
+  border-block-start: var(--border-width) solid var(--color-border);
+  padding: var(--card-padding);
+}
+.disclosure-content > :last-child { margin-block-end: 0; }

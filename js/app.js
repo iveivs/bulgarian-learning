@@ -1,5 +1,5 @@
 import {loadCourse} from './data.js';
-import {renderPage, routes} from './screens/content.js';
+import {renderPage, routes} from './screens/content.js?v=0.1.20';
 import {renderNavigation, renderReleaseFooter} from './ui/app-shell.js';
 import {renderTraining} from './screens/training.js?v=0.1.17';
 import {record, recordQuiz, setPreference, state, toggleKnown} from './storage.js';

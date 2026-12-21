@@ -101,6 +101,16 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   assert.match(button('Тренироваться').className,/button--primary/);
   assert.match(button('Тренироваться').className,/button--full/);
   go('reference');
+  const referenceCards=app.querySelectorAll('details');
+  assert.equal(referenceCards.length,2);
+  assert.deepEqual(referenceCards.map(c=>c.querySelector('summary').textContent),['Местоимения','Глагол съм']);
+  assert.ok(referenceCards.every(c=>c.getAttribute('open')===null));
+  assert.ok(referenceCards[0].textContent.includes(pronouns.theory[0]));
+  assert.ok(referenceCards[1].textContent.includes(sam.theory[1]));
+  assert.ok(!referenceCards[1].textContent.includes(sam.theory[0]));
+  assert.equal(referenceCards[0].querySelectorAll('tbody tr').length,8);
+  assert.equal(referenceCards[1].querySelectorAll('tbody tr').length,6);
+  assert.deepEqual(referenceCards[0].querySelectorAll('th').map(c=>c.textContent),['Болгарский','Русский']);
   assert.equal(app.querySelectorAll('.table-scroll').length,2);
   assert.equal(app.querySelectorAll('table').length,2);
   assert.ok(app.querySelectorAll('td').length>0);

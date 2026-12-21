@@ -1,4 +1,4 @@
-import {button, card, dataTable, element, pressed} from '../ui/components.js';
+import {button, card, dataTable, disclosureCard, element, pressed} from '../ui/components.js?v=0.1.20';
 import {shuffle, trainingQuestions} from '../training.js';
 
 export const routes = {
@@ -34,11 +34,32 @@ function home(root, context) {
   renderTopicActions(root, context, {label: 'Тренироваться'});
 }
 
+// Short reference-only labels; course titles and data are not changed.
+const referenceLabels = {
+  pronouns: {title: 'Местоимения', headers: ['Болгарский', 'Русский']},
+  sam: {title: 'Глагол съм', headers: ['Местоимение', 'Форма съм']}
+};
 function reference(root, {topics}) {
-  for (const topic of topics) {
-    const panel = topicCard(root, topic);
-    for (const paragraph of topic.theory) element(panel, 'p', paragraph);
-    dataTable(panel, topic.forms);
+  const pronouns = topics.find(topic => topic.id === 'pronouns');
+  const normalize = value => value.normalize('NFD').replace(/\u0301/g, '').trim().toLowerCase();
+  // The legacy sam reference contains a full pronoun translation list. When
+  // its entire content already appears in the pronoun table, avoid duplicating it.
+  function duplicatesPronounTable(paragraph) {
+    if (!pronouns?.forms?.length) return false;
+    const pairs = paragraph.replace(/\.$/, '').split(',').map(pair => pair.split(/\s+—\s+/).map(normalize));
+    return pairs.length === pronouns.forms.length && pairs.every(pair => pair.length === 2) &&
+      pronouns.forms.every(row => pairs.some(pair => pair[0] === normalize(row[0]) && pair[1] === normalize(row[1])));
+  }
+  const ordered = pronouns ? [pronouns, ...topics.filter(topic => topic !== pronouns)] : topics;
+  for (const topic of ordered) {
+    const {title, headers} = referenceLabels[topic.id] || {title: topic.title, headers: []};
+    const panel = disclosureCard(root, title, 'reference-card');
+    for (const paragraph of topic.theory) {
+      if (topic.id === 'sam' && duplicatesPronounTable(paragraph)) continue;
+      element(panel, 'p', paragraph);
+    }
+    const compatibleHeaders = topic.forms.every(row => row.length === headers.length) ? headers : [];
+    dataTable(panel, topic.forms, {headers: compatibleHeaders, className: 'reference-table'});
   }
 }
 

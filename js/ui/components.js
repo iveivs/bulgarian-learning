@@ -34,6 +34,14 @@ export function card(parent, className = '') {
   return element(parent, 'section', '', ['card', className].filter(Boolean).join(' '));
 }
 
+// Native disclosure: keyboard and touch behavior are provided by details/summary.
+export function disclosureCard(parent, title, className = '') {
+  const panel = element(parent, 'details', '', ['card', 'disclosure-card', className].filter(Boolean).join(' '));
+  const summary = element(panel, 'summary', '', 'disclosure-summary');
+  element(summary, 'span', title, 'disclosure-title');
+  return element(panel, 'div', '', 'disclosure-content');
+}
+
 export function pressed(node, value) {
   node.setAttribute('aria-pressed', String(Boolean(value)));
 }
@@ -77,9 +85,14 @@ export function feedback(parent, {ok, correctAnswer}) {
   return notice;
 }
 
-export function dataTable(parent, rows) {
+export function dataTable(parent, rows, {headers = [], className = ''} = {}) {
   const scroll = element(parent, 'div', '', 'table-scroll');
-  const table = element(scroll, 'table');
+  const table = element(scroll, 'table', '', className);
+  if (headers.length) {
+    const head = element(table, 'thead');
+    const row = element(head, 'tr');
+    for (const header of headers) element(row, 'th', header).setAttribute('scope', 'col');
+  }
   const body = element(table, 'tbody');
   for (const row of rows) {
     const tr = element(body, 'tr');
