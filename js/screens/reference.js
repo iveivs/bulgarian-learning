@@ -12,9 +12,9 @@ export function renderReferenceLinks(root, reference, ids, title = 'Правил
   }
 }
 
-// Reusable rendering of a single approved rule; the future cheat sheet
-// can use this body without copying content or implementing a new resolver.
-export function renderReferenceBody(root, card, reference) {
+// Shared rendering: training uses the same rule, table, examples and sources.
+// A linked section narrows only the section details, and in-place use has no navigation.
+export function renderReferenceBody(root, card, reference, {sectionId = null, showRelatedLinks = true} = {}) {
   element(root, 'p', card.rule);
   if (card.table) dataTable(root, card.table.rows, {
     headers: card.table.headers,
@@ -23,13 +23,14 @@ export function renderReferenceBody(root, card, reference) {
     className: card.table.headers.length === 2 ? 'reference-table' : 'reference-table--wide'
   });
   for (const section of card.sections || []) {
+    if (sectionId && section.id !== sectionId) continue;
     element(root, 'p', section.rule);
     for (const example of section.examples || []) element(root, 'p', example);
   }
   for (const example of card.examples || []) element(root, 'p', example);
   const sources = [...new Set(card.sources.map(source => reference.getSource(source.id)?.name).filter(Boolean))];
   if (sources.length) element(root, 'p', 'Источники: ' + sources.join('; '), 'muted');
-  renderReferenceLinks(root, reference, [...(card.relatedIds || []), ...(card.parentId ? [card.parentId] : [])], 'Связанные правила');
+  if (showRelatedLinks) renderReferenceLinks(root, reference, [...(card.relatedIds || []), ...(card.parentId ? [card.parentId] : [])], 'Связанные правила');
 }
 
 export function renderReference(root, {reference, referenceFailure}, selectedId) {

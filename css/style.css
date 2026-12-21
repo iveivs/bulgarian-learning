@@ -136,6 +136,7 @@ main {
   font-weight: var(--weight-semibold);
 }
 .answer-next { margin-block-start: var(--space-3); }
+.training-reference { margin-block-start: var(--space-3); }
 .training-settings {
   display: flex;
   flex-wrap: wrap;

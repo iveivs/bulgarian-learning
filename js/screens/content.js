@@ -1,5 +1,5 @@
 import {renderVerbMatrices} from './verb-matrix.js?v=0.1.22';
-import {renderReference, renderReferenceLinks} from './reference.js?v=0.1.23';
+import {renderReference, renderReferenceLinks} from './reference.js?v=0.1.24';
 import {button, card, dataTable, element, pressed} from '../ui/components.js?v=0.1.20';
 import {quizQuestions, trainingQuestions} from '../training.js?v=0.1.21';
 

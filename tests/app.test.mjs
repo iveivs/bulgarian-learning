@@ -3,37 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {trainingQuestions} from '../js/training.js';
 
-// Minimal DOM test double: exercises the actual app event handlers without external dependencies.
-// It verifies behavior, not browser layout or keyboard/touch rendering.
-class Element {
- constructor(tag){this.tagName=tag;this.children=[];this.parent=null;this.className='';this.attributes=new Map();this.style={};this.ownText='';this.disabled=false;this.value=''}
- get parentElement(){return this.parent}
- get textContent(){return this.ownText+this.children.map(c=>c.textContent).join('')}
- set textContent(value){this.replaceChildren();this.ownText=String(value)}
- get classList(){return {add:(name)=>{this.className=[...new Set([...this.className.split(/\s+/).filter(Boolean),name])].join(' ')}}}
- append(...nodes){for(const node of nodes){node.parent=this;this.children.push(node)}}
- replaceChildren(...nodes){for(const node of this.children)node.parent=null;this.children=[];this.ownText='';this.append(...nodes)}
- replaceWith(node){const parent=this.parent;assert.ok(parent);const index=parent.children.indexOf(this);parent.children[index]=node;node.parent=parent;this.parent=null}
- setAttribute(name,value){this.attributes.set(name,String(value))}
- getAttribute(name){return this.attributes.get(name)??null}
- contains(node){return this===node||this.children.some(child=>child.contains(node))}
- matches(selector){return selector.startsWith('.')?this.className.split(/\s+/).includes(selector.slice(1)):selector.startsWith('#')?this.id===selector.slice(1):this.tagName===selector}
- querySelectorAll(selector){
-  const all=[];const walk=e=>{for(const child of e.children){all.push(child);walk(child)}};walk(this);
-  const selectors=selector.split(',').map(s=>s.trim().split(/\s+/));
-  return all.filter(el=>selectors.some(parts=>{
-   if(!el.matches(parts.at(-1)))return false;
-   let parent=el.parent;
-   for(let i=parts.length-2;i>=0;i--){
-    while(parent&&!parent.matches(parts[i]))parent=parent.parent;
-    if(!parent)return false;
-    parent=parent.parent;
-   }
-   return true;
-  }));
- }
- querySelector(selector){return this.querySelectorAll(selector)[0]??null}
-}
+import {Element} from './helpers/dom.mjs';
 const read=path=>JSON.parse(readFileSync(new URL('../'+path,import.meta.url),'utf8'));
 const sam=read('data/topics/sam.json'),pronouns=read('data/topics/pronouns.json'),lesson=read('data/topics/lesson-02.json');
 
@@ -165,6 +135,17 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   go('home');
   click('Тренироваться');
   assert.equal(prompt(),'аз ___');
+  const sheetBefore=state(),beforeSheetHash=location.hash;
+  const firstOption=app.querySelector('.answer-options button');
+  click('Шпаргалка');
+  assert.equal(button('Шпаргалка').getAttribute('aria-expanded'),'true');
+  assert.equal(app.querySelector('.training-reference-body h3').textContent,'Глагол съм');
+  assert.equal(app.querySelector('.training-reference-body').querySelectorAll('a').length,0);
+  assert.equal(app.querySelector('.answer-options button'),firstOption);
+  click('Закрыть шпаргалку');
+  assert.equal(button('Шпаргалка').getAttribute('aria-expanded'),'false');
+  assert.deepEqual(state(),sheetBefore);
+  assert.equal(location.hash,beforeSheetHash);assert.equal(timers.length,0);
   assert.equal(checkBox().checked,true,'old progress without preference defaults to auto');
   assert.equal(checkBox().parent.textContent,'Проверять сразу');
   assert.equal(button('Проверить'),undefined);
@@ -263,6 +244,7 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   app.querySelectorAll('button').filter(b=>b.textContent==='Начать')[1].onclick();
   assert.equal(activate(navLink('practice')),true);assert.ok(button('Начать'));
   go('quiz');click('20 вопросов');
+  assert.equal(button('Шпаргалка'),undefined);assert.equal(app.querySelector('.training-reference'),null);
   assert.equal(group('Тип заданий'),undefined);assert.equal(group('Направление перевода'),undefined);click('Выбрать');
   const bank=new Map(sam.questions.map(q=>[q.prompt,q]));const seen=new Set();
   for(let i=0;i<20;i++){const text=prompt(),q=bank.get(text);assert.ok(q);assert.ok(!seen.has(text));seen.add(text);choose(q.answers[0])}
@@ -376,6 +358,7 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   active('Группа заданий','Все');assert.equal(group('Направление перевода'),undefined);
   assert.equal(group('Группа заданий').querySelectorAll('button').length,8);
   click(titleOf('vocabulary'));active('Направление перевода','Оба');
+  assert.equal(button('Шпаргалка'),undefined);
   click('RU → BG');assert.equal(prompt(),lesson.practiceQuestions.find(q=>q.group==='vocabulary'&&q.direction==='ru-bg').prompt);
   click('BG → RU');assert.equal(prompt(),lesson.practiceQuestions.find(q=>q.group==='vocabulary'&&q.direction==='bg-ru').prompt);
   assert.equal(state()['practiceDirection:lesson-02'],'bg-ru');
