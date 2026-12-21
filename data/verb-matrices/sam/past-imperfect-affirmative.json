@@ -1,0 +1,2037 @@
+{
+  "schemaVersion": 1,
+  "id": "vm-sam-past-imperfect-affirmative-practice",
+  "matrixId": "verb-matrix-sam",
+  "cellId": "vm-sam-past-imperfect-affirmative",
+  "tenseId": "past-imperfect",
+  "speechAct": "affirmative",
+  "examples": [
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p1sg-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p1sg",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p1sg",
+      "contextId": "group",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Состав учебной группы. Русский род: мужской.",
+      "bg": "Аз бях в гру́пата вче́ра.",
+      "ru": "Я вчера был в группе.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p1sg-e1-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p1sg-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p1sg-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p1sg",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p1sg",
+      "contextId": "team",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Состав команды. Русский род: женский.",
+      "bg": "Аз бях в отбо́ра вче́ра.",
+      "ru": "Я вчера была в команде.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p1sg-e2-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p1sg-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p1sg-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p1sg",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p1sg",
+      "contextId": "home",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Местонахождение дома. Русский род: мужской.",
+      "bg": "Аз бях вкъ́щи вче́ра.",
+      "ru": "Я вчера был дома.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p1sg-e3-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p1sg-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2sg-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p2sg",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2sg",
+      "contextId": "home",
+      "contextRu": "Один собеседник, обращение на «ты». Местонахождение дома. Русский род: мужской.",
+      "bg": "Ти бе́ше вкъ́щи вче́ра.",
+      "ru": "Ты вчера был дома.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p2sg-e1-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p2sg-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2sg-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p2sg",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2sg",
+      "contextId": "here",
+      "contextRu": "Один собеседник, обращение на «ты». Место, где находится говорящий. Русский род: женский.",
+      "bg": "Ти бе́ше тук вче́ра.",
+      "ru": "Ты вчера была здесь.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p2sg-e2-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p2sg-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2sg-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p2sg",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2sg",
+      "contextId": "there",
+      "contextRu": "Один собеседник, обращение на «ты». Речь об уже названном месте. Русский род: мужской.",
+      "bg": "Ти бе́ше там вче́ра.",
+      "ru": "Ты вчера был там.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p2sg-e3-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p2sg-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-m-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-m",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-m",
+      "contextId": "there",
+      "contextRu": "Речь о мужчине. Речь об уже названном месте.",
+      "bg": "Той бе́ше там вче́ра.",
+      "ru": "Он вчера был там.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p3sg-m-e1-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p3sg-m-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-m-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-m",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-m",
+      "contextId": "sofia",
+      "contextRu": "Речь о мужчине. Местонахождение в городе.",
+      "bg": "Той бе́ше в Со́фия вче́ра.",
+      "ru": "Он вчера был в Софии.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p3sg-m-e2-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p3sg-m-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-m-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-m",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-m",
+      "contextId": "lesson",
+      "contextRu": "Речь о мужчине. Занятие, расписание.",
+      "bg": "Той бе́ше на уро́к вче́ра.",
+      "ru": "Он вчера был на уроке.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p3sg-m-e3-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p3sg-m-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-f-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-f",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-f",
+      "contextId": "lesson",
+      "contextRu": "Речь о женщине. Занятие, расписание.",
+      "bg": "Тя бе́ше на уро́к вче́ра.",
+      "ru": "Она вчера была на уроке.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p3sg-f-e1-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p3sg-f-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-f-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-f",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-f",
+      "contextId": "rehearsal",
+      "contextRu": "Речь о женщине. Музыкальная репетиция.",
+      "bg": "Тя бе́ше на репети́ция вче́ра.",
+      "ru": "Она вчера была на репетиции.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p3sg-f-e2-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p3sg-f-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-f-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-f",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-f",
+      "contextId": "list",
+      "contextRu": "Речь о женщине. Список участников.",
+      "bg": "Тя бе́ше в спи́съка вче́ра.",
+      "ru": "Она вчера была в списке.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p3sg-f-e3-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p3sg-f-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-n-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-n",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-n",
+      "contextId": "there",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Речь об уже названном месте.",
+      "bg": "То бе́ше там вче́ра.",
+      "ru": "Оно вчера было там.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p3sg-n-e1-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p3sg-n-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-n-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-n",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-n",
+      "contextId": "table",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо лежит на столе.",
+      "bg": "То бе́ше на ма́сата вче́ра.",
+      "ru": "Оно вчера было на столе.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p3sg-n-e2-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p3sg-n-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-n-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-n",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-n",
+      "contextId": "folder",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.",
+      "bg": "То бе́ше в па́пката вче́ра.",
+      "ru": "Оно вчера было в папке.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p3sg-n-e3-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p3sg-n-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p1pl-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p1pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p1pl",
+      "contextId": "team",
+      "contextRu": "Говорящий и другие люди. Состав команды.",
+      "bg": "Ни́е бя́хме в отбо́ра вче́ра.",
+      "ru": "Мы вчера были в команде.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p1pl-e1-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p1pl-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p1pl-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p1pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p1pl",
+      "contextId": "home",
+      "contextRu": "Говорящий и другие люди. Местонахождение дома.",
+      "bg": "Ни́е бя́хме вкъ́щи вче́ра.",
+      "ru": "Мы вчера были дома.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p1pl-e2-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p1pl-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p1pl-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p1pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p1pl",
+      "contextId": "here",
+      "contextRu": "Говорящий и другие люди. Место, где находится говорящий.",
+      "bg": "Ни́е бя́хме тук вче́ра.",
+      "ru": "Мы вчера были здесь.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p1pl-e3-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p1pl-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2pl-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p2pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2pl",
+      "contextId": "here",
+      "contextRu": "Несколько собеседников. Место, где находится говорящий.",
+      "bg": "Ви́е бя́хте тук вче́ра.",
+      "ru": "Вы вчера были здесь.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p2pl-e1-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p2pl-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2pl-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p2pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2pl",
+      "contextId": "there",
+      "contextRu": "Несколько собеседников. Речь об уже названном месте.",
+      "bg": "Ви́е бя́хте там вче́ра.",
+      "ru": "Вы вчера были там.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p2pl-e2-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p2pl-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2pl-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p2pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2pl",
+      "contextId": "sofia",
+      "contextRu": "Несколько собеседников. Местонахождение в городе.",
+      "bg": "Ви́е бя́хте в Со́фия вче́ра.",
+      "ru": "Вы вчера были в Софии.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p2pl-e3-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p2pl-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3pl-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p3pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3pl",
+      "contextId": "sofia",
+      "contextRu": "Речь о нескольких людях. Местонахождение в городе.",
+      "bg": "Те бя́ха в Со́фия вче́ра.",
+      "ru": "Они вчера были в Софии.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p3pl-e1-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p3pl-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3pl-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p3pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3pl",
+      "contextId": "lesson",
+      "contextRu": "Речь о нескольких людях. Занятие, расписание.",
+      "bg": "Те бя́ха на уро́к вче́ра.",
+      "ru": "Они вчера были на уроке.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p3pl-e2-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p3pl-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3pl-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p3pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3pl",
+      "contextId": "rehearsal",
+      "contextRu": "Речь о нескольких людях. Музыкальная репетиция.",
+      "bg": "Те бя́ха на репети́ция вче́ра.",
+      "ru": "Они вчера были на репетиции.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p3pl-e3-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p3pl-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2pol-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p2pol",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2pol",
+      "contextId": "rehearsal",
+      "contextRu": "Вежливое обращение к одному собеседнику. Музыкальная репетиция.",
+      "bg": "Ви́е бя́хте на репети́ция вче́ра.",
+      "ru": "Вы вчера были на репетиции.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p2pol-e1-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p2pol-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2pol-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p2pol",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2pol",
+      "contextId": "list",
+      "contextRu": "Вежливое обращение к одному собеседнику. Список участников.",
+      "bg": "Ви́е бя́хте в спи́съка вче́ра.",
+      "ru": "Вы вчера были в списке.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p2pol-e2-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p2pol-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2pol-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p2pol",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2pol",
+      "contextId": "group",
+      "contextRu": "Вежливое обращение к одному собеседнику. Состав учебной группы.",
+      "bg": "Ви́е бя́хте в гру́пата вче́ра.",
+      "ru": "Вы вчера были в группе.",
+      "questionIds": [
+        "vm-sam-past-imperfect-affirmative-p2pol-e3-ru-bg",
+        "vm-sam-past-imperfect-affirmative-p2pol-e3-bg-ru"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p1sg-e1-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p1sg-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p1sg",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p1sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Состав учебной группы. Русский род: мужской.",
+      "sourceText": "Я вчера был в группе.",
+      "prompt": "Переведи на болгарский: Я вчера был в группе. [Контекст: Говорящий о себе; род определяется ситуацией. Состав учебной группы. Русский род: мужской.]",
+      "answers": [
+        "Аз бях в гру́пата вче́ра.",
+        "Аз бях в групата вчера.",
+        "Аз вче́ра бях в гру́пата.",
+        "Аз вчера бях в групата.",
+        "Вче́ра аз бях в гру́пата.",
+        "Вчера аз бях в групата.",
+        "Бях в гру́пата вче́ра.",
+        "Бях в групата вчера.",
+        "Вче́ра бях в гру́пата.",
+        "Вчера бях в групата.",
+        "В гру́пата бях вче́ра.",
+        "В групата бях вчера."
+      ],
+      "options": [
+        "Аз бях в гру́пата вче́ра.",
+        "Аз бе́ше в гру́пата вче́ра.",
+        "Аз ще бъ́да в гру́пата у́тре.",
+        "Аз съм в гру́пата сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p1sg-e1-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p1sg-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p1sg",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p1sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Состав учебной группы. Русский род: мужской.",
+      "sourceText": "Аз бях в гру́пата вче́ра.",
+      "prompt": "Переведи на русский: Аз бях в гру́пата вче́ра. [Контекст: Говорящий о себе; род определяется ситуацией. Состав учебной группы. Русский род: мужской.]",
+      "answers": [
+        "Я вчера был в группе.",
+        "Я был в группе вчера.",
+        "Вчера я был в группе."
+      ],
+      "options": [
+        "Я вчера был в группе.",
+        "Я завтра буду в группе.",
+        "Я сейчас в группе.",
+        "Я вчера был дома."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p1sg-e2-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p1sg-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p1sg",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p1sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Состав команды. Русский род: женский.",
+      "sourceText": "Я вчера была в команде.",
+      "prompt": "Переведи на болгарский: Я вчера была в команде. [Контекст: Говорящий о себе; род определяется ситуацией. Состав команды. Русский род: женский.]",
+      "answers": [
+        "Аз бях в отбо́ра вче́ра.",
+        "Аз бях в отбора вчера.",
+        "Аз вче́ра бях в отбо́ра.",
+        "Аз вчера бях в отбора.",
+        "Вче́ра аз бях в отбо́ра.",
+        "Вчера аз бях в отбора.",
+        "Бях в отбо́ра вче́ра.",
+        "Бях в отбора вчера.",
+        "Вче́ра бях в отбо́ра.",
+        "Вчера бях в отбора.",
+        "В отбо́ра бях вче́ра.",
+        "В отбора бях вчера."
+      ],
+      "options": [
+        "Аз бе́ше в отбо́ра вче́ра.",
+        "Аз ще бъ́да в отбо́ра у́тре.",
+        "Аз съм в отбо́ра сега́.",
+        "Аз бях в отбо́ра вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p1sg-e2-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p1sg-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p1sg",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p1sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Состав команды. Русский род: женский.",
+      "sourceText": "Аз бях в отбо́ра вче́ра.",
+      "prompt": "Переведи на русский: Аз бях в отбо́ра вче́ра. [Контекст: Говорящий о себе; род определяется ситуацией. Состав команды. Русский род: женский.]",
+      "answers": [
+        "Я вчера была в команде.",
+        "Я была в команде вчера.",
+        "Вчера я была в команде."
+      ],
+      "options": [
+        "Я завтра буду в команде.",
+        "Я сейчас в команде.",
+        "Я вчера была дома.",
+        "Я вчера была в команде."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p1sg-e3-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p1sg-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p1sg",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p1sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Местонахождение дома. Русский род: мужской.",
+      "sourceText": "Я вчера был дома.",
+      "prompt": "Переведи на болгарский: Я вчера был дома. [Контекст: Говорящий о себе; род определяется ситуацией. Местонахождение дома. Русский род: мужской.]",
+      "answers": [
+        "Аз бях вкъ́щи вче́ра.",
+        "Аз бях вкъщи вчера.",
+        "Аз вче́ра бях вкъ́щи.",
+        "Аз вчера бях вкъщи.",
+        "Вче́ра аз бях вкъ́щи.",
+        "Вчера аз бях вкъщи.",
+        "Бях вкъ́щи вче́ра.",
+        "Бях вкъщи вчера.",
+        "Вче́ра бях вкъ́щи.",
+        "Вчера бях вкъщи.",
+        "Вкъ́щи бях вче́ра.",
+        "Вкъщи бях вчера."
+      ],
+      "options": [
+        "Аз ще бъ́да вкъ́щи у́тре.",
+        "Аз съм вкъ́щи сега́.",
+        "Аз бях вкъ́щи вче́ра.",
+        "Аз бе́ше вкъ́щи вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p1sg-e3-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p1sg-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p1sg",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p1sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Местонахождение дома. Русский род: мужской.",
+      "sourceText": "Аз бях вкъ́щи вче́ра.",
+      "prompt": "Переведи на русский: Аз бях вкъ́щи вче́ра. [Контекст: Говорящий о себе; род определяется ситуацией. Местонахождение дома. Русский род: мужской.]",
+      "answers": [
+        "Я вчера был дома.",
+        "Я был дома вчера.",
+        "Вчера я был дома."
+      ],
+      "options": [
+        "Я сейчас дома.",
+        "Я вчера был здесь.",
+        "Я вчера был дома.",
+        "Я завтра буду дома."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2sg-e1-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p2sg-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p2sg",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Один собеседник, обращение на «ты». Местонахождение дома. Русский род: мужской.",
+      "sourceText": "Ты вчера был дома.",
+      "prompt": "Переведи на болгарский: Ты вчера был дома. [Контекст: Один собеседник, обращение на «ты». Местонахождение дома. Русский род: мужской.]",
+      "answers": [
+        "Ти бе́ше вкъ́щи вче́ра.",
+        "Ти беше вкъщи вчера.",
+        "Ти вче́ра бе́ше вкъ́щи.",
+        "Ти вчера беше вкъщи.",
+        "Вче́ра ти бе́ше вкъ́щи.",
+        "Вчера ти беше вкъщи.",
+        "Бе́ше вкъ́щи вче́ра.",
+        "Беше вкъщи вчера.",
+        "Вче́ра бе́ше вкъ́щи.",
+        "Вчера беше вкъщи.",
+        "Вкъ́щи бе́ше вче́ра.",
+        "Вкъщи беше вчера."
+      ],
+      "options": [
+        "Ти си вкъ́щи сега́.",
+        "Ти бе́ше вкъ́щи вче́ра.",
+        "Ти бях вкъ́щи вче́ра.",
+        "Ти ще бъ́деш вкъ́щи у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2sg-e1-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p2sg-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p2sg",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Один собеседник, обращение на «ты». Местонахождение дома. Русский род: мужской.",
+      "sourceText": "Ти бе́ше вкъ́щи вче́ра.",
+      "prompt": "Переведи на русский: Ти бе́ше вкъ́щи вче́ра. [Контекст: Один собеседник, обращение на «ты». Местонахождение дома. Русский род: мужской.]",
+      "answers": [
+        "Ты вчера был дома.",
+        "Ты был дома вчера.",
+        "Вчера ты был дома."
+      ],
+      "options": [
+        "Ты вчера был здесь.",
+        "Ты вчера был дома.",
+        "Ты завтра будешь дома.",
+        "Ты сейчас дома."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2sg-e2-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p2sg-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p2sg",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Один собеседник, обращение на «ты». Место, где находится говорящий. Русский род: женский.",
+      "sourceText": "Ты вчера была здесь.",
+      "prompt": "Переведи на болгарский: Ты вчера была здесь. [Контекст: Один собеседник, обращение на «ты». Место, где находится говорящий. Русский род: женский.]",
+      "answers": [
+        "Ти бе́ше тук вче́ра.",
+        "Ти беше тук вчера.",
+        "Ти вче́ра бе́ше тук.",
+        "Ти вчера беше тук.",
+        "Вче́ра ти бе́ше тук.",
+        "Вчера ти беше тук.",
+        "Бе́ше тук вче́ра.",
+        "Беше тук вчера.",
+        "Вче́ра бе́ше тук.",
+        "Вчера беше тук.",
+        "Тук бе́ше вче́ра.",
+        "Тук беше вчера."
+      ],
+      "options": [
+        "Ти бе́ше тук вче́ра.",
+        "Ти бях тук вче́ра.",
+        "Ти ще бъ́деш тук у́тре.",
+        "Ти си тук сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2sg-e2-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p2sg-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p2sg",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Один собеседник, обращение на «ты». Место, где находится говорящий. Русский род: женский.",
+      "sourceText": "Ти бе́ше тук вче́ра.",
+      "prompt": "Переведи на русский: Ти бе́ше тук вче́ра. [Контекст: Один собеседник, обращение на «ты». Место, где находится говорящий. Русский род: женский.]",
+      "answers": [
+        "Ты вчера была здесь.",
+        "Ты была здесь вчера.",
+        "Вчера ты была здесь."
+      ],
+      "options": [
+        "Ты вчера была здесь.",
+        "Ты завтра будешь здесь.",
+        "Ты сейчас здесь.",
+        "Ты вчера была дома."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2sg-e3-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p2sg-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p2sg",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Один собеседник, обращение на «ты». Речь об уже названном месте. Русский род: мужской.",
+      "sourceText": "Ты вчера был там.",
+      "prompt": "Переведи на болгарский: Ты вчера был там. [Контекст: Один собеседник, обращение на «ты». Речь об уже названном месте. Русский род: мужской.]",
+      "answers": [
+        "Ти бе́ше там вче́ра.",
+        "Ти беше там вчера.",
+        "Ти вче́ра бе́ше там.",
+        "Ти вчера беше там.",
+        "Вче́ра ти бе́ше там.",
+        "Вчера ти беше там.",
+        "Бе́ше там вче́ра.",
+        "Беше там вчера.",
+        "Вче́ра бе́ше там.",
+        "Вчера беше там.",
+        "Там бе́ше вче́ра.",
+        "Там беше вчера."
+      ],
+      "options": [
+        "Ти бях там вче́ра.",
+        "Ти ще бъ́деш там у́тре.",
+        "Ти си там сега́.",
+        "Ти бе́ше там вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2sg-e3-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p2sg-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p2sg",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2sg",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Один собеседник, обращение на «ты». Речь об уже названном месте. Русский род: мужской.",
+      "sourceText": "Ти бе́ше там вче́ра.",
+      "prompt": "Переведи на русский: Ти бе́ше там вче́ра. [Контекст: Один собеседник, обращение на «ты». Речь об уже названном месте. Русский род: мужской.]",
+      "answers": [
+        "Ты вчера был там.",
+        "Ты был там вчера.",
+        "Вчера ты был там."
+      ],
+      "options": [
+        "Ты завтра будешь там.",
+        "Ты сейчас там.",
+        "Ты вчера был дома.",
+        "Ты вчера был там."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-m-e1-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3sg-m-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-m",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-m",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о мужчине. Речь об уже названном месте.",
+      "sourceText": "Он вчера был там.",
+      "prompt": "Переведи на болгарский: Он вчера был там. [Контекст: Речь о мужчине. Речь об уже названном месте.]",
+      "answers": [
+        "Той бе́ше там вче́ра.",
+        "Той беше там вчера.",
+        "Той вче́ра бе́ше там.",
+        "Той вчера беше там.",
+        "Вче́ра той бе́ше там.",
+        "Вчера той беше там.",
+        "Бе́ше там вче́ра.",
+        "Беше там вчера.",
+        "Вче́ра бе́ше там.",
+        "Вчера беше там.",
+        "Там бе́ше вче́ра.",
+        "Там беше вчера."
+      ],
+      "options": [
+        "Той ще бъ́де там у́тре.",
+        "Той е там сега́.",
+        "Той бе́ше там вче́ра.",
+        "Той бях там вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-m-e1-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3sg-m-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-m",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-m",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о мужчине. Речь об уже названном месте.",
+      "sourceText": "Той бе́ше там вче́ра.",
+      "prompt": "Переведи на русский: Той бе́ше там вче́ра. [Контекст: Речь о мужчине. Речь об уже названном месте.]",
+      "answers": [
+        "Он вчера был там.",
+        "Он был там вчера.",
+        "Вчера он был там."
+      ],
+      "options": [
+        "Он сейчас там.",
+        "Он вчера был дома.",
+        "Он вчера был там.",
+        "Он завтра будет там."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-m-e2-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3sg-m-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-m",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-m",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о мужчине. Местонахождение в городе.",
+      "sourceText": "Он вчера был в Софии.",
+      "prompt": "Переведи на болгарский: Он вчера был в Софии. [Контекст: Речь о мужчине. Местонахождение в городе.]",
+      "answers": [
+        "Той бе́ше в Со́фия вче́ра.",
+        "Той беше в София вчера.",
+        "Той вче́ра бе́ше в Со́фия.",
+        "Той вчера беше в София.",
+        "Вче́ра той бе́ше в Со́фия.",
+        "Вчера той беше в София.",
+        "Бе́ше в Со́фия вче́ра.",
+        "Беше в София вчера.",
+        "Вче́ра бе́ше в Со́фия.",
+        "Вчера беше в София.",
+        "В Со́фия бе́ше вче́ра.",
+        "В София беше вчера."
+      ],
+      "options": [
+        "Той е в Со́фия сега́.",
+        "Той бе́ше в Со́фия вче́ра.",
+        "Той бях в Со́фия вче́ра.",
+        "Той ще бъ́де в Со́фия у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-m-e2-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3sg-m-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-m",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-m",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о мужчине. Местонахождение в городе.",
+      "sourceText": "Той бе́ше в Со́фия вче́ра.",
+      "prompt": "Переведи на русский: Той бе́ше в Со́фия вче́ра. [Контекст: Речь о мужчине. Местонахождение в городе.]",
+      "answers": [
+        "Он вчера был в Софии.",
+        "Он был в Софии вчера.",
+        "Вчера он был в Софии."
+      ],
+      "options": [
+        "Он вчера был дома.",
+        "Он вчера был в Софии.",
+        "Он завтра будет в Софии.",
+        "Он сейчас в Софии."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-m-e3-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3sg-m-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-m",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-m",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о мужчине. Занятие, расписание.",
+      "sourceText": "Он вчера был на уроке.",
+      "prompt": "Переведи на болгарский: Он вчера был на уроке. [Контекст: Речь о мужчине. Занятие, расписание.]",
+      "answers": [
+        "Той бе́ше на уро́к вче́ра.",
+        "Той беше на урок вчера.",
+        "Той вче́ра бе́ше на уро́к.",
+        "Той вчера беше на урок.",
+        "Вче́ра той бе́ше на уро́к.",
+        "Вчера той беше на урок.",
+        "Бе́ше на уро́к вче́ра.",
+        "Беше на урок вчера.",
+        "Вче́ра бе́ше на уро́к.",
+        "Вчера беше на урок.",
+        "На уро́к бе́ше вче́ра.",
+        "На урок беше вчера."
+      ],
+      "options": [
+        "Той бе́ше на уро́к вче́ра.",
+        "Той бях на уро́к вче́ра.",
+        "Той ще бъ́де на уро́к у́тре.",
+        "Той е на уро́к сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-m-e3-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3sg-m-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-m",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-m",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о мужчине. Занятие, расписание.",
+      "sourceText": "Той бе́ше на уро́к вче́ра.",
+      "prompt": "Переведи на русский: Той бе́ше на уро́к вче́ра. [Контекст: Речь о мужчине. Занятие, расписание.]",
+      "answers": [
+        "Он вчера был на уроке.",
+        "Он был на уроке вчера.",
+        "Вчера он был на уроке."
+      ],
+      "options": [
+        "Он вчера был на уроке.",
+        "Он завтра будет на уроке.",
+        "Он сейчас на уроке.",
+        "Он вчера был дома."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-f-e1-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3sg-f-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-f",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-f",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о женщине. Занятие, расписание.",
+      "sourceText": "Она вчера была на уроке.",
+      "prompt": "Переведи на болгарский: Она вчера была на уроке. [Контекст: Речь о женщине. Занятие, расписание.]",
+      "answers": [
+        "Тя бе́ше на уро́к вче́ра.",
+        "Тя беше на урок вчера.",
+        "Тя вче́ра бе́ше на уро́к.",
+        "Тя вчера беше на урок.",
+        "Вче́ра тя бе́ше на уро́к.",
+        "Вчера тя беше на урок.",
+        "Бе́ше на уро́к вче́ра.",
+        "Беше на урок вчера.",
+        "Вче́ра бе́ше на уро́к.",
+        "Вчера беше на урок.",
+        "На уро́к бе́ше вче́ра.",
+        "На урок беше вчера."
+      ],
+      "options": [
+        "Тя бях на уро́к вче́ра.",
+        "Тя ще бъ́де на уро́к у́тре.",
+        "Тя е на уро́к сега́.",
+        "Тя бе́ше на уро́к вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-f-e1-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3sg-f-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-f",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-f",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о женщине. Занятие, расписание.",
+      "sourceText": "Тя бе́ше на уро́к вче́ра.",
+      "prompt": "Переведи на русский: Тя бе́ше на уро́к вче́ра. [Контекст: Речь о женщине. Занятие, расписание.]",
+      "answers": [
+        "Она вчера была на уроке.",
+        "Она была на уроке вчера.",
+        "Вчера она была на уроке."
+      ],
+      "options": [
+        "Она завтра будет на уроке.",
+        "Она сейчас на уроке.",
+        "Она вчера была дома.",
+        "Она вчера была на уроке."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-f-e2-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3sg-f-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-f",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-f",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о женщине. Музыкальная репетиция.",
+      "sourceText": "Она вчера была на репетиции.",
+      "prompt": "Переведи на болгарский: Она вчера была на репетиции. [Контекст: Речь о женщине. Музыкальная репетиция.]",
+      "answers": [
+        "Тя бе́ше на репети́ция вче́ра.",
+        "Тя беше на репетиция вчера.",
+        "Тя вче́ра бе́ше на репети́ция.",
+        "Тя вчера беше на репетиция.",
+        "Вче́ра тя бе́ше на репети́ция.",
+        "Вчера тя беше на репетиция.",
+        "Бе́ше на репети́ция вче́ра.",
+        "Беше на репетиция вчера.",
+        "Вче́ра бе́ше на репети́ция.",
+        "Вчера беше на репетиция.",
+        "На репети́ция бе́ше вче́ра.",
+        "На репетиция беше вчера."
+      ],
+      "options": [
+        "Тя ще бъ́де на репети́ция у́тре.",
+        "Тя е на репети́ция сега́.",
+        "Тя бе́ше на репети́ция вче́ра.",
+        "Тя бях на репети́ция вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-f-e2-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3sg-f-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-f",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-f",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о женщине. Музыкальная репетиция.",
+      "sourceText": "Тя бе́ше на репети́ция вче́ра.",
+      "prompt": "Переведи на русский: Тя бе́ше на репети́ция вче́ра. [Контекст: Речь о женщине. Музыкальная репетиция.]",
+      "answers": [
+        "Она вчера была на репетиции.",
+        "Она была на репетиции вчера.",
+        "Вчера она была на репетиции."
+      ],
+      "options": [
+        "Она сейчас на репетиции.",
+        "Она вчера была дома.",
+        "Она вчера была на репетиции.",
+        "Она завтра будет на репетиции."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-f-e3-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3sg-f-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-f",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-f",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о женщине. Список участников.",
+      "sourceText": "Она вчера была в списке.",
+      "prompt": "Переведи на болгарский: Она вчера была в списке. [Контекст: Речь о женщине. Список участников.]",
+      "answers": [
+        "Тя бе́ше в спи́съка вче́ра.",
+        "Тя беше в списъка вчера.",
+        "Тя вче́ра бе́ше в спи́съка.",
+        "Тя вчера беше в списъка.",
+        "Вче́ра тя бе́ше в спи́съка.",
+        "Вчера тя беше в списъка.",
+        "Бе́ше в спи́съка вче́ра.",
+        "Беше в списъка вчера.",
+        "Вче́ра бе́ше в спи́съка.",
+        "Вчера беше в списъка.",
+        "В спи́съка бе́ше вче́ра.",
+        "В списъка беше вчера."
+      ],
+      "options": [
+        "Тя е в спи́съка сега́.",
+        "Тя бе́ше в спи́съка вче́ра.",
+        "Тя бях в спи́съка вче́ра.",
+        "Тя ще бъ́де в спи́съка у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-f-e3-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3sg-f-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-f",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-f",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о женщине. Список участников.",
+      "sourceText": "Тя бе́ше в спи́съка вче́ра.",
+      "prompt": "Переведи на русский: Тя бе́ше в спи́съка вче́ра. [Контекст: Речь о женщине. Список участников.]",
+      "answers": [
+        "Она вчера была в списке.",
+        "Она была в списке вчера.",
+        "Вчера она была в списке."
+      ],
+      "options": [
+        "Она вчера была дома.",
+        "Она вчера была в списке.",
+        "Она завтра будет в списке.",
+        "Она сейчас в списке."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-n-e1-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3sg-n-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-n",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-n",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Речь об уже названном месте.",
+      "sourceText": "Оно вчера было там.",
+      "prompt": "Переведи на болгарский: Оно вчера было там. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Речь об уже названном месте.]",
+      "answers": [
+        "То бе́ше там вче́ра.",
+        "То беше там вчера.",
+        "То вче́ра бе́ше там.",
+        "То вчера беше там.",
+        "Вче́ра то бе́ше там.",
+        "Вчера то беше там.",
+        "Бе́ше там вче́ра.",
+        "Беше там вчера.",
+        "Вче́ра бе́ше там.",
+        "Вчера беше там.",
+        "Там бе́ше вче́ра.",
+        "Там беше вчера."
+      ],
+      "options": [
+        "То бях там вче́ра.",
+        "То ще бъ́де там у́тре.",
+        "То е там сега́.",
+        "То бе́ше там вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-n-e1-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3sg-n-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-n",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-n",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Речь об уже названном месте.",
+      "sourceText": "То бе́ше там вче́ра.",
+      "prompt": "Переведи на русский: То бе́ше там вче́ра. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Речь об уже названном месте.]",
+      "answers": [
+        "Оно вчера было там.",
+        "Оно было там вчера.",
+        "Вчера оно было там."
+      ],
+      "options": [
+        "Оно завтра будет там.",
+        "Оно сейчас там.",
+        "Оно вчера было здесь.",
+        "Оно вчера было там."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-n-e2-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3sg-n-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-n",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-n",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо лежит на столе.",
+      "sourceText": "Оно вчера было на столе.",
+      "prompt": "Переведи на болгарский: Оно вчера было на столе. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Письмо лежит на столе.]",
+      "answers": [
+        "То бе́ше на ма́сата вче́ра.",
+        "То беше на масата вчера.",
+        "То вче́ра бе́ше на ма́сата.",
+        "То вчера беше на масата.",
+        "Вче́ра то бе́ше на ма́сата.",
+        "Вчера то беше на масата.",
+        "Бе́ше на ма́сата вче́ра.",
+        "Беше на масата вчера.",
+        "Вче́ра бе́ше на ма́сата.",
+        "Вчера беше на масата.",
+        "На ма́сата бе́ше вче́ра.",
+        "На масата беше вчера."
+      ],
+      "options": [
+        "То ще бъ́де на ма́сата у́тре.",
+        "То е на ма́сата сега́.",
+        "То бе́ше на ма́сата вче́ра.",
+        "То бях на ма́сата вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-n-e2-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3sg-n-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-n",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-n",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо лежит на столе.",
+      "sourceText": "То бе́ше на ма́сата вче́ра.",
+      "prompt": "Переведи на русский: То бе́ше на ма́сата вче́ра. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Письмо лежит на столе.]",
+      "answers": [
+        "Оно вчера было на столе.",
+        "Оно было на столе вчера.",
+        "Вчера оно было на столе."
+      ],
+      "options": [
+        "Оно сейчас на столе.",
+        "Оно вчера было здесь.",
+        "Оно вчера было на столе.",
+        "Оно завтра будет на столе."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-n-e3-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3sg-n-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-n",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-n",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.",
+      "sourceText": "Оно вчера было в папке.",
+      "prompt": "Переведи на болгарский: Оно вчера было в папке. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.]",
+      "answers": [
+        "То бе́ше в па́пката вче́ра.",
+        "То беше в папката вчера.",
+        "То вче́ра бе́ше в па́пката.",
+        "То вчера беше в папката.",
+        "Вче́ра то бе́ше в па́пката.",
+        "Вчера то беше в папката.",
+        "Бе́ше в па́пката вче́ра.",
+        "Беше в папката вчера.",
+        "Вче́ра бе́ше в па́пката.",
+        "Вчера беше в папката.",
+        "В па́пката бе́ше вче́ра.",
+        "В папката беше вчера."
+      ],
+      "options": [
+        "То е в па́пката сега́.",
+        "То бе́ше в па́пката вче́ра.",
+        "То бях в па́пката вче́ра.",
+        "То ще бъ́де в па́пката у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3sg-n-e3-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3sg-n-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p3sg-n",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3sg-n",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.",
+      "sourceText": "То бе́ше в па́пката вче́ра.",
+      "prompt": "Переведи на русский: То бе́ше в па́пката вче́ра. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.]",
+      "answers": [
+        "Оно вчера было в папке.",
+        "Оно было в папке вчера.",
+        "Вчера оно было в папке."
+      ],
+      "options": [
+        "Оно вчера было здесь.",
+        "Оно вчера было в папке.",
+        "Оно завтра будет в папке.",
+        "Оно сейчас в папке."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p1pl-e1-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p1pl-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p1pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p1pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий и другие люди. Состав команды.",
+      "sourceText": "Мы вчера были в команде.",
+      "prompt": "Переведи на болгарский: Мы вчера были в команде. [Контекст: Говорящий и другие люди. Состав команды.]",
+      "answers": [
+        "Ни́е бя́хме в отбо́ра вче́ра.",
+        "Ние бяхме в отбора вчера.",
+        "Ни́е вче́ра бя́хме в отбо́ра.",
+        "Ние вчера бяхме в отбора.",
+        "Вче́ра ни́е бя́хме в отбо́ра.",
+        "Вчера ние бяхме в отбора.",
+        "Бя́хме в отбо́ра вче́ра.",
+        "Бяхме в отбора вчера.",
+        "Вче́ра бя́хме в отбо́ра.",
+        "Вчера бяхме в отбора.",
+        "В отбо́ра бя́хме вче́ра.",
+        "В отбора бяхме вчера."
+      ],
+      "options": [
+        "Ни́е бя́хме в отбо́ра вче́ра.",
+        "Ни́е бях в отбо́ра вче́ра.",
+        "Ни́е ще бъ́дем в отбо́ра у́тре.",
+        "Ни́е сме в отбо́ра сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p1pl-e1-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p1pl-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p1pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p1pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий и другие люди. Состав команды.",
+      "sourceText": "Ни́е бя́хме в отбо́ра вче́ра.",
+      "prompt": "Переведи на русский: Ни́е бя́хме в отбо́ра вче́ра. [Контекст: Говорящий и другие люди. Состав команды.]",
+      "answers": [
+        "Мы вчера были в команде.",
+        "Мы были в команде вчера.",
+        "Вчера мы были в команде."
+      ],
+      "options": [
+        "Мы вчера были в команде.",
+        "Мы завтра будем в команде.",
+        "Мы сейчас в команде.",
+        "Мы вчера были дома."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p1pl-e2-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p1pl-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p1pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p1pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий и другие люди. Местонахождение дома.",
+      "sourceText": "Мы вчера были дома.",
+      "prompt": "Переведи на болгарский: Мы вчера были дома. [Контекст: Говорящий и другие люди. Местонахождение дома.]",
+      "answers": [
+        "Ни́е бя́хме вкъ́щи вче́ра.",
+        "Ние бяхме вкъщи вчера.",
+        "Ни́е вче́ра бя́хме вкъ́щи.",
+        "Ние вчера бяхме вкъщи.",
+        "Вче́ра ни́е бя́хме вкъ́щи.",
+        "Вчера ние бяхме вкъщи.",
+        "Бя́хме вкъ́щи вче́ра.",
+        "Бяхме вкъщи вчера.",
+        "Вче́ра бя́хме вкъ́щи.",
+        "Вчера бяхме вкъщи.",
+        "Вкъ́щи бя́хме вче́ра.",
+        "Вкъщи бяхме вчера."
+      ],
+      "options": [
+        "Ни́е бях вкъ́щи вче́ра.",
+        "Ни́е ще бъ́дем вкъ́щи у́тре.",
+        "Ни́е сме вкъ́щи сега́.",
+        "Ни́е бя́хме вкъ́щи вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p1pl-e2-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p1pl-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p1pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p1pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий и другие люди. Местонахождение дома.",
+      "sourceText": "Ни́е бя́хме вкъ́щи вче́ра.",
+      "prompt": "Переведи на русский: Ни́е бя́хме вкъ́щи вче́ра. [Контекст: Говорящий и другие люди. Местонахождение дома.]",
+      "answers": [
+        "Мы вчера были дома.",
+        "Мы были дома вчера.",
+        "Вчера мы были дома."
+      ],
+      "options": [
+        "Мы завтра будем дома.",
+        "Мы сейчас дома.",
+        "Мы вчера были здесь.",
+        "Мы вчера были дома."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p1pl-e3-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p1pl-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p1pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p1pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий и другие люди. Место, где находится говорящий.",
+      "sourceText": "Мы вчера были здесь.",
+      "prompt": "Переведи на болгарский: Мы вчера были здесь. [Контекст: Говорящий и другие люди. Место, где находится говорящий.]",
+      "answers": [
+        "Ни́е бя́хме тук вче́ра.",
+        "Ние бяхме тук вчера.",
+        "Ни́е вче́ра бя́хме тук.",
+        "Ние вчера бяхме тук.",
+        "Вче́ра ни́е бя́хме тук.",
+        "Вчера ние бяхме тук.",
+        "Бя́хме тук вче́ра.",
+        "Бяхме тук вчера.",
+        "Вче́ра бя́хме тук.",
+        "Вчера бяхме тук.",
+        "Тук бя́хме вче́ра.",
+        "Тук бяхме вчера."
+      ],
+      "options": [
+        "Ни́е ще бъ́дем тук у́тре.",
+        "Ни́е сме тук сега́.",
+        "Ни́е бя́хме тук вче́ра.",
+        "Ни́е бях тук вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p1pl-e3-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p1pl-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p1pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p1pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий и другие люди. Место, где находится говорящий.",
+      "sourceText": "Ни́е бя́хме тук вче́ра.",
+      "prompt": "Переведи на русский: Ни́е бя́хме тук вче́ра. [Контекст: Говорящий и другие люди. Место, где находится говорящий.]",
+      "answers": [
+        "Мы вчера были здесь.",
+        "Мы были здесь вчера.",
+        "Вчера мы были здесь."
+      ],
+      "options": [
+        "Мы сейчас здесь.",
+        "Мы вчера были дома.",
+        "Мы вчера были здесь.",
+        "Мы завтра будем здесь."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2pl-e1-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p2pl-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p2pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Несколько собеседников. Место, где находится говорящий.",
+      "sourceText": "Вы вчера были здесь.",
+      "prompt": "Переведи на болгарский: Вы вчера были здесь. [Контекст: Несколько собеседников. Место, где находится говорящий.]",
+      "answers": [
+        "Ви́е бя́хте тук вче́ра.",
+        "Вие бяхте тук вчера.",
+        "Ви́е вче́ра бя́хте тук.",
+        "Вие вчера бяхте тук.",
+        "Вче́ра ви́е бя́хте тук.",
+        "Вчера вие бяхте тук.",
+        "Бя́хте тук вче́ра.",
+        "Бяхте тук вчера.",
+        "Вче́ра бя́хте тук.",
+        "Вчера бяхте тук.",
+        "Тук бя́хте вче́ра.",
+        "Тук бяхте вчера."
+      ],
+      "options": [
+        "Ви́е сте тук сега́.",
+        "Ви́е бя́хте тук вче́ра.",
+        "Ви́е бях тук вче́ра.",
+        "Ви́е ще бъ́дете тук у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2pl-e1-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p2pl-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p2pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Несколько собеседников. Место, где находится говорящий.",
+      "sourceText": "Ви́е бя́хте тук вче́ра.",
+      "prompt": "Переведи на русский: Ви́е бя́хте тук вче́ра. [Контекст: Несколько собеседников. Место, где находится говорящий.]",
+      "answers": [
+        "Вы вчера были здесь.",
+        "Вы были здесь вчера.",
+        "Вчера вы были здесь."
+      ],
+      "options": [
+        "Вы вчера были дома.",
+        "Вы вчера были здесь.",
+        "Вы завтра будете здесь.",
+        "Вы сейчас здесь."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2pl-e2-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p2pl-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p2pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Несколько собеседников. Речь об уже названном месте.",
+      "sourceText": "Вы вчера были там.",
+      "prompt": "Переведи на болгарский: Вы вчера были там. [Контекст: Несколько собеседников. Речь об уже названном месте.]",
+      "answers": [
+        "Ви́е бя́хте там вче́ра.",
+        "Вие бяхте там вчера.",
+        "Ви́е вче́ра бя́хте там.",
+        "Вие вчера бяхте там.",
+        "Вче́ра ви́е бя́хте там.",
+        "Вчера вие бяхте там.",
+        "Бя́хте там вче́ра.",
+        "Бяхте там вчера.",
+        "Вче́ра бя́хте там.",
+        "Вчера бяхте там.",
+        "Там бя́хте вче́ра.",
+        "Там бяхте вчера."
+      ],
+      "options": [
+        "Ви́е бя́хте там вче́ра.",
+        "Ви́е бях там вче́ра.",
+        "Ви́е ще бъ́дете там у́тре.",
+        "Ви́е сте там сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2pl-e2-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p2pl-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p2pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Несколько собеседников. Речь об уже названном месте.",
+      "sourceText": "Ви́е бя́хте там вче́ра.",
+      "prompt": "Переведи на русский: Ви́е бя́хте там вче́ра. [Контекст: Несколько собеседников. Речь об уже названном месте.]",
+      "answers": [
+        "Вы вчера были там.",
+        "Вы были там вчера.",
+        "Вчера вы были там."
+      ],
+      "options": [
+        "Вы вчера были там.",
+        "Вы завтра будете там.",
+        "Вы сейчас там.",
+        "Вы вчера были дома."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2pl-e3-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p2pl-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p2pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Несколько собеседников. Местонахождение в городе.",
+      "sourceText": "Вы вчера были в Софии.",
+      "prompt": "Переведи на болгарский: Вы вчера были в Софии. [Контекст: Несколько собеседников. Местонахождение в городе.]",
+      "answers": [
+        "Ви́е бя́хте в Со́фия вче́ра.",
+        "Вие бяхте в София вчера.",
+        "Ви́е вче́ра бя́хте в Со́фия.",
+        "Вие вчера бяхте в София.",
+        "Вче́ра ви́е бя́хте в Со́фия.",
+        "Вчера вие бяхте в София.",
+        "Бя́хте в Со́фия вче́ра.",
+        "Бяхте в София вчера.",
+        "Вче́ра бя́хте в Со́фия.",
+        "Вчера бяхте в София.",
+        "В Со́фия бя́хте вче́ра.",
+        "В София бяхте вчера."
+      ],
+      "options": [
+        "Ви́е бях в Со́фия вче́ра.",
+        "Ви́е ще бъ́дете в Со́фия у́тре.",
+        "Ви́е сте в Со́фия сега́.",
+        "Ви́е бя́хте в Со́фия вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2pl-e3-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p2pl-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p2pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Несколько собеседников. Местонахождение в городе.",
+      "sourceText": "Ви́е бя́хте в Со́фия вче́ра.",
+      "prompt": "Переведи на русский: Ви́е бя́хте в Со́фия вче́ра. [Контекст: Несколько собеседников. Местонахождение в городе.]",
+      "answers": [
+        "Вы вчера были в Софии.",
+        "Вы были в Софии вчера.",
+        "Вчера вы были в Софии."
+      ],
+      "options": [
+        "Вы завтра будете в Софии.",
+        "Вы сейчас в Софии.",
+        "Вы вчера были дома.",
+        "Вы вчера были в Софии."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3pl-e1-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3pl-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p3pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о нескольких людях. Местонахождение в городе.",
+      "sourceText": "Они вчера были в Софии.",
+      "prompt": "Переведи на болгарский: Они вчера были в Софии. [Контекст: Речь о нескольких людях. Местонахождение в городе.]",
+      "answers": [
+        "Те бя́ха в Со́фия вче́ра.",
+        "Те бяха в София вчера.",
+        "Те вче́ра бя́ха в Со́фия.",
+        "Те вчера бяха в София.",
+        "Вче́ра те бя́ха в Со́фия.",
+        "Вчера те бяха в София.",
+        "Бя́ха в Со́фия вче́ра.",
+        "Бяха в София вчера.",
+        "Вче́ра бя́ха в Со́фия.",
+        "Вчера бяха в София.",
+        "В Со́фия бя́ха вче́ра.",
+        "В София бяха вчера."
+      ],
+      "options": [
+        "Те ще бъ́дат в Со́фия у́тре.",
+        "Те са в Со́фия сега́.",
+        "Те бя́ха в Со́фия вче́ра.",
+        "Те бях в Со́фия вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3pl-e1-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3pl-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p3pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о нескольких людях. Местонахождение в городе.",
+      "sourceText": "Те бя́ха в Со́фия вче́ра.",
+      "prompt": "Переведи на русский: Те бя́ха в Со́фия вче́ра. [Контекст: Речь о нескольких людях. Местонахождение в городе.]",
+      "answers": [
+        "Они вчера были в Софии.",
+        "Они были в Софии вчера.",
+        "Вчера они были в Софии."
+      ],
+      "options": [
+        "Они сейчас в Софии.",
+        "Они вчера были дома.",
+        "Они вчера были в Софии.",
+        "Они завтра будут в Софии."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3pl-e2-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3pl-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p3pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о нескольких людях. Занятие, расписание.",
+      "sourceText": "Они вчера были на уроке.",
+      "prompt": "Переведи на болгарский: Они вчера были на уроке. [Контекст: Речь о нескольких людях. Занятие, расписание.]",
+      "answers": [
+        "Те бя́ха на уро́к вче́ра.",
+        "Те бяха на урок вчера.",
+        "Те вче́ра бя́ха на уро́к.",
+        "Те вчера бяха на урок.",
+        "Вче́ра те бя́ха на уро́к.",
+        "Вчера те бяха на урок.",
+        "Бя́ха на уро́к вче́ра.",
+        "Бяха на урок вчера.",
+        "Вче́ра бя́ха на уро́к.",
+        "Вчера бяха на урок.",
+        "На уро́к бя́ха вче́ра.",
+        "На урок бяха вчера."
+      ],
+      "options": [
+        "Те са на уро́к сега́.",
+        "Те бя́ха на уро́к вче́ра.",
+        "Те бях на уро́к вче́ра.",
+        "Те ще бъ́дат на уро́к у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3pl-e2-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3pl-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p3pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о нескольких людях. Занятие, расписание.",
+      "sourceText": "Те бя́ха на уро́к вче́ра.",
+      "prompt": "Переведи на русский: Те бя́ха на уро́к вче́ра. [Контекст: Речь о нескольких людях. Занятие, расписание.]",
+      "answers": [
+        "Они вчера были на уроке.",
+        "Они были на уроке вчера.",
+        "Вчера они были на уроке."
+      ],
+      "options": [
+        "Они вчера были дома.",
+        "Они вчера были на уроке.",
+        "Они завтра будут на уроке.",
+        "Они сейчас на уроке."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3pl-e3-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3pl-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p3pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о нескольких людях. Музыкальная репетиция.",
+      "sourceText": "Они вчера были на репетиции.",
+      "prompt": "Переведи на болгарский: Они вчера были на репетиции. [Контекст: Речь о нескольких людях. Музыкальная репетиция.]",
+      "answers": [
+        "Те бя́ха на репети́ция вче́ра.",
+        "Те бяха на репетиция вчера.",
+        "Те вче́ра бя́ха на репети́ция.",
+        "Те вчера бяха на репетиция.",
+        "Вче́ра те бя́ха на репети́ция.",
+        "Вчера те бяха на репетиция.",
+        "Бя́ха на репети́ция вче́ра.",
+        "Бяха на репетиция вчера.",
+        "Вче́ра бя́ха на репети́ция.",
+        "Вчера бяха на репетиция.",
+        "На репети́ция бя́ха вче́ра.",
+        "На репетиция бяха вчера."
+      ],
+      "options": [
+        "Те бя́ха на репети́ция вче́ра.",
+        "Те бях на репети́ция вче́ра.",
+        "Те ще бъ́дат на репети́ция у́тре.",
+        "Те са на репети́ция сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p3pl-e3-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p3pl-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p3pl",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p3pl",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о нескольких людях. Музыкальная репетиция.",
+      "sourceText": "Те бя́ха на репети́ция вче́ра.",
+      "prompt": "Переведи на русский: Те бя́ха на репети́ция вче́ра. [Контекст: Речь о нескольких людях. Музыкальная репетиция.]",
+      "answers": [
+        "Они вчера были на репетиции.",
+        "Они были на репетиции вчера.",
+        "Вчера они были на репетиции."
+      ],
+      "options": [
+        "Они вчера были на репетиции.",
+        "Они завтра будут на репетиции.",
+        "Они сейчас на репетиции.",
+        "Они вчера были дома."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2pol-e1-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p2pol-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p2pol",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2pol",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Вежливое обращение к одному собеседнику. Музыкальная репетиция.",
+      "sourceText": "Вы вчера были на репетиции.",
+      "prompt": "Переведи на болгарский: Вы вчера были на репетиции. [Контекст: Вежливое обращение к одному собеседнику. Музыкальная репетиция.]",
+      "answers": [
+        "Ви́е бя́хте на репети́ция вче́ра.",
+        "Вие бяхте на репетиция вчера.",
+        "Ви́е вче́ра бя́хте на репети́ция.",
+        "Вие вчера бяхте на репетиция.",
+        "Вче́ра Ви́е бя́хте на репети́ция.",
+        "Вчера Вие бяхте на репетиция.",
+        "Бя́хте на репети́ция вче́ра.",
+        "Бяхте на репетиция вчера.",
+        "Вче́ра бя́хте на репети́ция.",
+        "Вчера бяхте на репетиция.",
+        "На репети́ция бя́хте вче́ра.",
+        "На репетиция бяхте вчера."
+      ],
+      "options": [
+        "Ви́е ще бъ́дете на репети́ция у́тре.",
+        "Ви́е сте на репети́ция сега́.",
+        "Ви́е бя́хте на репети́ция вче́ра.",
+        "Ви́е бях на репети́ция вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2pol-e1-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p2pol-e1",
+      "formId": "vm-sam-past-imperfect-affirmative-p2pol",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2pol",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Вежливое обращение к одному собеседнику. Музыкальная репетиция.",
+      "sourceText": "Ви́е бя́хте на репети́ция вче́ра.",
+      "prompt": "Переведи на русский: Ви́е бя́хте на репети́ция вче́ра. [Контекст: Вежливое обращение к одному собеседнику. Музыкальная репетиция.]",
+      "answers": [
+        "Вы вчера были на репетиции.",
+        "Вы были на репетиции вчера.",
+        "Вчера Вы были на репетиции."
+      ],
+      "options": [
+        "Вы сейчас на репетиции.",
+        "Вы вчера были дома.",
+        "Вы вчера были на репетиции.",
+        "Вы завтра будете на репетиции."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2pol-e2-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p2pol-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p2pol",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2pol",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Вежливое обращение к одному собеседнику. Список участников.",
+      "sourceText": "Вы вчера были в списке.",
+      "prompt": "Переведи на болгарский: Вы вчера были в списке. [Контекст: Вежливое обращение к одному собеседнику. Список участников.]",
+      "answers": [
+        "Ви́е бя́хте в спи́съка вче́ра.",
+        "Вие бяхте в списъка вчера.",
+        "Ви́е вче́ра бя́хте в спи́съка.",
+        "Вие вчера бяхте в списъка.",
+        "Вче́ра Ви́е бя́хте в спи́съка.",
+        "Вчера Вие бяхте в списъка.",
+        "Бя́хте в спи́съка вче́ра.",
+        "Бяхте в списъка вчера.",
+        "Вче́ра бя́хте в спи́съка.",
+        "Вчера бяхте в списъка.",
+        "В спи́съка бя́хте вче́ра.",
+        "В списъка бяхте вчера."
+      ],
+      "options": [
+        "Ви́е сте в спи́съка сега́.",
+        "Ви́е бя́хте в спи́съка вче́ра.",
+        "Ви́е бях в спи́съка вче́ра.",
+        "Ви́е ще бъ́дете в спи́съка у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2pol-e2-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p2pol-e2",
+      "formId": "vm-sam-past-imperfect-affirmative-p2pol",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2pol",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Вежливое обращение к одному собеседнику. Список участников.",
+      "sourceText": "Ви́е бя́хте в спи́съка вче́ра.",
+      "prompt": "Переведи на русский: Ви́е бя́хте в спи́съка вче́ра. [Контекст: Вежливое обращение к одному собеседнику. Список участников.]",
+      "answers": [
+        "Вы вчера были в списке.",
+        "Вы были в списке вчера.",
+        "Вчера Вы были в списке."
+      ],
+      "options": [
+        "Вы вчера были дома.",
+        "Вы вчера были в списке.",
+        "Вы завтра будете в списке.",
+        "Вы сейчас в списке."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2pol-e3-ru-bg",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p2pol-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p2pol",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2pol",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Вежливое обращение к одному собеседнику. Состав учебной группы.",
+      "sourceText": "Вы вчера были в группе.",
+      "prompt": "Переведи на болгарский: Вы вчера были в группе. [Контекст: Вежливое обращение к одному собеседнику. Состав учебной группы.]",
+      "answers": [
+        "Ви́е бя́хте в гру́пата вче́ра.",
+        "Вие бяхте в групата вчера.",
+        "Ви́е вче́ра бя́хте в гру́пата.",
+        "Вие вчера бяхте в групата.",
+        "Вче́ра Ви́е бя́хте в гру́пата.",
+        "Вчера Вие бяхте в групата.",
+        "Бя́хте в гру́пата вче́ра.",
+        "Бяхте в групата вчера.",
+        "Вче́ра бя́хте в гру́пата.",
+        "Вчера бяхте в групата.",
+        "В гру́пата бя́хте вче́ра.",
+        "В групата бяхте вчера."
+      ],
+      "options": [
+        "Ви́е бя́хте в гру́пата вче́ра.",
+        "Ви́е бях в гру́пата вче́ра.",
+        "Ви́е ще бъ́дете в гру́пата у́тре.",
+        "Ви́е сте в гру́пата сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-past-imperfect-affirmative-p2pol-e3-bg-ru",
+      "exampleId": "vm-sam-past-imperfect-affirmative-p2pol-e3",
+      "formId": "vm-sam-past-imperfect-affirmative-p2pol",
+      "cellId": "vm-sam-past-imperfect-affirmative",
+      "personId": "p2pol",
+      "tenseId": "past-imperfect",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Вежливое обращение к одному собеседнику. Состав учебной группы.",
+      "sourceText": "Ви́е бя́хте в гру́пата вче́ра.",
+      "prompt": "Переведи на русский: Ви́е бя́хте в гру́пата вче́ра. [Контекст: Вежливое обращение к одному собеседнику. Состав учебной группы.]",
+      "answers": [
+        "Вы вчера были в группе.",
+        "Вы были в группе вчера.",
+        "Вчера Вы были в группе."
+      ],
+      "options": [
+        "Вы вчера были в группе.",
+        "Вы завтра будете в группе.",
+        "Вы сейчас в группе.",
+        "Вы вчера были дома."
+      ]
+    }
+  ]
+}

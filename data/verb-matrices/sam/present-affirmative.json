@@ -1,0 +1,2037 @@
+{
+  "schemaVersion": 1,
+  "id": "vm-sam-present-affirmative-practice",
+  "matrixId": "verb-matrix-sam",
+  "cellId": "vm-sam-present-affirmative",
+  "tenseId": "present",
+  "speechAct": "affirmative",
+  "examples": [
+    {
+      "id": "vm-sam-present-affirmative-p1sg-e1",
+      "formId": "vm-sam-present-affirmative-p1sg",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p1sg",
+      "contextId": "lesson",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Занятие, расписание.",
+      "bg": "Аз съм на уро́к сега́.",
+      "ru": "Я сейчас на уроке.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p1sg-e1-ru-bg",
+        "vm-sam-present-affirmative-p1sg-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p1sg-e2",
+      "formId": "vm-sam-present-affirmative-p1sg",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p1sg",
+      "contextId": "rehearsal",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Музыкальная репетиция.",
+      "bg": "Аз съм на репети́ция сега́.",
+      "ru": "Я сейчас на репетиции.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p1sg-e2-ru-bg",
+        "vm-sam-present-affirmative-p1sg-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p1sg-e3",
+      "formId": "vm-sam-present-affirmative-p1sg",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p1sg",
+      "contextId": "list",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Список участников.",
+      "bg": "Аз съм в спи́съка сега́.",
+      "ru": "Я сейчас в списке.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p1sg-e3-ru-bg",
+        "vm-sam-present-affirmative-p1sg-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2sg-e1",
+      "formId": "vm-sam-present-affirmative-p2sg",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2sg",
+      "contextId": "list",
+      "contextRu": "Один собеседник, обращение на «ты». Список участников.",
+      "bg": "Ти си в спи́съка сега́.",
+      "ru": "Ты сейчас в списке.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p2sg-e1-ru-bg",
+        "vm-sam-present-affirmative-p2sg-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2sg-e2",
+      "formId": "vm-sam-present-affirmative-p2sg",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2sg",
+      "contextId": "group",
+      "contextRu": "Один собеседник, обращение на «ты». Состав учебной группы.",
+      "bg": "Ти си в гру́пата сега́.",
+      "ru": "Ты сейчас в группе.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p2sg-e2-ru-bg",
+        "vm-sam-present-affirmative-p2sg-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2sg-e3",
+      "formId": "vm-sam-present-affirmative-p2sg",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2sg",
+      "contextId": "team",
+      "contextRu": "Один собеседник, обращение на «ты». Состав команды.",
+      "bg": "Ти си в отбо́ра сега́.",
+      "ru": "Ты сейчас в команде.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p2sg-e3-ru-bg",
+        "vm-sam-present-affirmative-p2sg-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-m-e1",
+      "formId": "vm-sam-present-affirmative-p3sg-m",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-m",
+      "contextId": "team",
+      "contextRu": "Речь о мужчине. Состав команды.",
+      "bg": "Той е в отбо́ра сега́.",
+      "ru": "Он сейчас в команде.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p3sg-m-e1-ru-bg",
+        "vm-sam-present-affirmative-p3sg-m-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-m-e2",
+      "formId": "vm-sam-present-affirmative-p3sg-m",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-m",
+      "contextId": "home",
+      "contextRu": "Речь о мужчине. Местонахождение дома.",
+      "bg": "Той е вкъ́щи сега́.",
+      "ru": "Он сейчас дома.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p3sg-m-e2-ru-bg",
+        "vm-sam-present-affirmative-p3sg-m-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-m-e3",
+      "formId": "vm-sam-present-affirmative-p3sg-m",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-m",
+      "contextId": "here",
+      "contextRu": "Речь о мужчине. Место, где находится говорящий.",
+      "bg": "Той е тук сега́.",
+      "ru": "Он сейчас здесь.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p3sg-m-e3-ru-bg",
+        "vm-sam-present-affirmative-p3sg-m-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-f-e1",
+      "formId": "vm-sam-present-affirmative-p3sg-f",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-f",
+      "contextId": "here",
+      "contextRu": "Речь о женщине. Место, где находится говорящий.",
+      "bg": "Тя е тук сега́.",
+      "ru": "Она сейчас здесь.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p3sg-f-e1-ru-bg",
+        "vm-sam-present-affirmative-p3sg-f-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-f-e2",
+      "formId": "vm-sam-present-affirmative-p3sg-f",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-f",
+      "contextId": "there",
+      "contextRu": "Речь о женщине. Речь об уже названном месте.",
+      "bg": "Тя е там сега́.",
+      "ru": "Она сейчас там.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p3sg-f-e2-ru-bg",
+        "vm-sam-present-affirmative-p3sg-f-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-f-e3",
+      "formId": "vm-sam-present-affirmative-p3sg-f",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-f",
+      "contextId": "sofia",
+      "contextRu": "Речь о женщине. Местонахождение в городе.",
+      "bg": "Тя е в Со́фия сега́.",
+      "ru": "Она сейчас в Софии.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p3sg-f-e3-ru-bg",
+        "vm-sam-present-affirmative-p3sg-f-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-n-e1",
+      "formId": "vm-sam-present-affirmative-p3sg-n",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-n",
+      "contextId": "table",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо лежит на столе.",
+      "bg": "То е на ма́сата сега́.",
+      "ru": "Оно сейчас на столе.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p3sg-n-e1-ru-bg",
+        "vm-sam-present-affirmative-p3sg-n-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-n-e2",
+      "formId": "vm-sam-present-affirmative-p3sg-n",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-n",
+      "contextId": "folder",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.",
+      "bg": "То е в па́пката сега́.",
+      "ru": "Оно сейчас в папке.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p3sg-n-e2-ru-bg",
+        "vm-sam-present-affirmative-p3sg-n-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-n-e3",
+      "formId": "vm-sam-present-affirmative-p3sg-n",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-n",
+      "contextId": "here",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Место, где находится говорящий.",
+      "bg": "То е тук сега́.",
+      "ru": "Оно сейчас здесь.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p3sg-n-e3-ru-bg",
+        "vm-sam-present-affirmative-p3sg-n-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p1pl-e1",
+      "formId": "vm-sam-present-affirmative-p1pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p1pl",
+      "contextId": "rehearsal",
+      "contextRu": "Говорящий и другие люди. Музыкальная репетиция.",
+      "bg": "Ни́е сме на репети́ция сега́.",
+      "ru": "Мы сейчас на репетиции.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p1pl-e1-ru-bg",
+        "vm-sam-present-affirmative-p1pl-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p1pl-e2",
+      "formId": "vm-sam-present-affirmative-p1pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p1pl",
+      "contextId": "list",
+      "contextRu": "Говорящий и другие люди. Список участников.",
+      "bg": "Ни́е сме в спи́съка сега́.",
+      "ru": "Мы сейчас в списке.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p1pl-e2-ru-bg",
+        "vm-sam-present-affirmative-p1pl-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p1pl-e3",
+      "formId": "vm-sam-present-affirmative-p1pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p1pl",
+      "contextId": "group",
+      "contextRu": "Говорящий и другие люди. Состав учебной группы.",
+      "bg": "Ни́е сме в гру́пата сега́.",
+      "ru": "Мы сейчас в группе.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p1pl-e3-ru-bg",
+        "vm-sam-present-affirmative-p1pl-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2pl-e1",
+      "formId": "vm-sam-present-affirmative-p2pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2pl",
+      "contextId": "group",
+      "contextRu": "Несколько собеседников. Состав учебной группы.",
+      "bg": "Ви́е сте в гру́пата сега́.",
+      "ru": "Вы сейчас в группе.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p2pl-e1-ru-bg",
+        "vm-sam-present-affirmative-p2pl-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2pl-e2",
+      "formId": "vm-sam-present-affirmative-p2pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2pl",
+      "contextId": "team",
+      "contextRu": "Несколько собеседников. Состав команды.",
+      "bg": "Ви́е сте в отбо́ра сега́.",
+      "ru": "Вы сейчас в команде.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p2pl-e2-ru-bg",
+        "vm-sam-present-affirmative-p2pl-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2pl-e3",
+      "formId": "vm-sam-present-affirmative-p2pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2pl",
+      "contextId": "home",
+      "contextRu": "Несколько собеседников. Местонахождение дома.",
+      "bg": "Ви́е сте вкъ́щи сега́.",
+      "ru": "Вы сейчас дома.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p2pl-e3-ru-bg",
+        "vm-sam-present-affirmative-p2pl-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3pl-e1",
+      "formId": "vm-sam-present-affirmative-p3pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3pl",
+      "contextId": "home",
+      "contextRu": "Речь о нескольких людях. Местонахождение дома.",
+      "bg": "Те са вкъ́щи сега́.",
+      "ru": "Они сейчас дома.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p3pl-e1-ru-bg",
+        "vm-sam-present-affirmative-p3pl-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3pl-e2",
+      "formId": "vm-sam-present-affirmative-p3pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3pl",
+      "contextId": "here",
+      "contextRu": "Речь о нескольких людях. Место, где находится говорящий.",
+      "bg": "Те са тук сега́.",
+      "ru": "Они сейчас здесь.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p3pl-e2-ru-bg",
+        "vm-sam-present-affirmative-p3pl-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3pl-e3",
+      "formId": "vm-sam-present-affirmative-p3pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3pl",
+      "contextId": "there",
+      "contextRu": "Речь о нескольких людях. Речь об уже названном месте.",
+      "bg": "Те са там сега́.",
+      "ru": "Они сейчас там.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p3pl-e3-ru-bg",
+        "vm-sam-present-affirmative-p3pl-e3-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2pol-e1",
+      "formId": "vm-sam-present-affirmative-p2pol",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2pol",
+      "contextId": "there",
+      "contextRu": "Вежливое обращение к одному собеседнику. Речь об уже названном месте.",
+      "bg": "Ви́е сте там сега́.",
+      "ru": "Вы сейчас там.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p2pol-e1-ru-bg",
+        "vm-sam-present-affirmative-p2pol-e1-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2pol-e2",
+      "formId": "vm-sam-present-affirmative-p2pol",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2pol",
+      "contextId": "sofia",
+      "contextRu": "Вежливое обращение к одному собеседнику. Местонахождение в городе.",
+      "bg": "Ви́е сте в Со́фия сега́.",
+      "ru": "Вы сейчас в Софии.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p2pol-e2-ru-bg",
+        "vm-sam-present-affirmative-p2pol-e2-bg-ru"
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2pol-e3",
+      "formId": "vm-sam-present-affirmative-p2pol",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2pol",
+      "contextId": "lesson",
+      "contextRu": "Вежливое обращение к одному собеседнику. Занятие, расписание.",
+      "bg": "Ви́е сте на уро́к сега́.",
+      "ru": "Вы сейчас на уроке.",
+      "questionIds": [
+        "vm-sam-present-affirmative-p2pol-e3-ru-bg",
+        "vm-sam-present-affirmative-p2pol-e3-bg-ru"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "vm-sam-present-affirmative-p1sg-e1-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p1sg-e1",
+      "formId": "vm-sam-present-affirmative-p1sg",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p1sg",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Занятие, расписание.",
+      "sourceText": "Я сейчас на уроке.",
+      "prompt": "Переведи на болгарский: Я сейчас на уроке. [Контекст: Говорящий о себе; род определяется ситуацией. Занятие, расписание.]",
+      "answers": [
+        "Аз съм на уро́к сега́.",
+        "Аз съм на урок сега.",
+        "Аз сега́ съм на уро́к.",
+        "Аз сега съм на урок.",
+        "Сега́ аз съм на уро́к.",
+        "Сега аз съм на урок.",
+        "Сега́ съм на уро́к.",
+        "Сега съм на урок.",
+        "На уро́к съм сега́.",
+        "На урок съм сега.",
+        "Аз на уро́к съм сега́.",
+        "Аз на урок съм сега."
+      ],
+      "options": [
+        "Аз си на уро́к сега́.",
+        "Аз ще бъ́да на уро́к у́тре.",
+        "Аз бях на уро́к вче́ра.",
+        "Аз съм на уро́к сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p1sg-e1-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p1sg-e1",
+      "formId": "vm-sam-present-affirmative-p1sg",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p1sg",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Занятие, расписание.",
+      "sourceText": "Аз съм на уро́к сега́.",
+      "prompt": "Переведи на русский: Аз съм на уро́к сега́. [Контекст: Говорящий о себе; род определяется ситуацией. Занятие, расписание.]",
+      "answers": [
+        "Я сейчас на уроке.",
+        "Я на уроке сейчас.",
+        "Сейчас я на уроке."
+      ],
+      "options": [
+        "Я завтра буду на уроке.",
+        "Я вчера был на уроке.",
+        "Я сейчас дома.",
+        "Я сейчас на уроке."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p1sg-e2-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p1sg-e2",
+      "formId": "vm-sam-present-affirmative-p1sg",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p1sg",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Музыкальная репетиция.",
+      "sourceText": "Я сейчас на репетиции.",
+      "prompt": "Переведи на болгарский: Я сейчас на репетиции. [Контекст: Говорящий о себе; род определяется ситуацией. Музыкальная репетиция.]",
+      "answers": [
+        "Аз съм на репети́ция сега́.",
+        "Аз съм на репетиция сега.",
+        "Аз сега́ съм на репети́ция.",
+        "Аз сега съм на репетиция.",
+        "Сега́ аз съм на репети́ция.",
+        "Сега аз съм на репетиция.",
+        "Сега́ съм на репети́ция.",
+        "Сега съм на репетиция.",
+        "На репети́ция съм сега́.",
+        "На репетиция съм сега.",
+        "Аз на репети́ция съм сега́.",
+        "Аз на репетиция съм сега."
+      ],
+      "options": [
+        "Аз ще бъ́да на репети́ция у́тре.",
+        "Аз бях на репети́ция вче́ра.",
+        "Аз съм на репети́ция сега́.",
+        "Аз си на репети́ция сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p1sg-e2-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p1sg-e2",
+      "formId": "vm-sam-present-affirmative-p1sg",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p1sg",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Музыкальная репетиция.",
+      "sourceText": "Аз съм на репети́ция сега́.",
+      "prompt": "Переведи на русский: Аз съм на репети́ция сега́. [Контекст: Говорящий о себе; род определяется ситуацией. Музыкальная репетиция.]",
+      "answers": [
+        "Я сейчас на репетиции.",
+        "Я на репетиции сейчас.",
+        "Сейчас я на репетиции."
+      ],
+      "options": [
+        "Я вчера была на репетиции.",
+        "Я сейчас дома.",
+        "Я сейчас на репетиции.",
+        "Я завтра буду на репетиции."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p1sg-e3-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p1sg-e3",
+      "formId": "vm-sam-present-affirmative-p1sg",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p1sg",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Список участников.",
+      "sourceText": "Я сейчас в списке.",
+      "prompt": "Переведи на болгарский: Я сейчас в списке. [Контекст: Говорящий о себе; род определяется ситуацией. Список участников.]",
+      "answers": [
+        "Аз съм в спи́съка сега́.",
+        "Аз съм в списъка сега.",
+        "Аз сега́ съм в спи́съка.",
+        "Аз сега съм в списъка.",
+        "Сега́ аз съм в спи́съка.",
+        "Сега аз съм в списъка.",
+        "Сега́ съм в спи́съка.",
+        "Сега съм в списъка.",
+        "В спи́съка съм сега́.",
+        "В списъка съм сега.",
+        "Аз в спи́съка съм сега́.",
+        "Аз в списъка съм сега."
+      ],
+      "options": [
+        "Аз бях в спи́съка вче́ра.",
+        "Аз съм в спи́съка сега́.",
+        "Аз си в спи́съка сега́.",
+        "Аз ще бъ́да в спи́съка у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p1sg-e3-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p1sg-e3",
+      "formId": "vm-sam-present-affirmative-p1sg",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p1sg",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий о себе; род определяется ситуацией. Список участников.",
+      "sourceText": "Аз съм в спи́съка сега́.",
+      "prompt": "Переведи на русский: Аз съм в спи́съка сега́. [Контекст: Говорящий о себе; род определяется ситуацией. Список участников.]",
+      "answers": [
+        "Я сейчас в списке.",
+        "Я в списке сейчас.",
+        "Сейчас я в списке."
+      ],
+      "options": [
+        "Я сейчас дома.",
+        "Я сейчас в списке.",
+        "Я завтра буду в списке.",
+        "Я вчера был в списке."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2sg-e1-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p2sg-e1",
+      "formId": "vm-sam-present-affirmative-p2sg",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2sg",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Один собеседник, обращение на «ты». Список участников.",
+      "sourceText": "Ты сейчас в списке.",
+      "prompt": "Переведи на болгарский: Ты сейчас в списке. [Контекст: Один собеседник, обращение на «ты». Список участников.]",
+      "answers": [
+        "Ти си в спи́съка сега́.",
+        "Ти си в списъка сега.",
+        "Ти сега́ си в спи́съка.",
+        "Ти сега си в списъка.",
+        "Сега́ ти си в спи́съка.",
+        "Сега ти си в списъка.",
+        "Сега́ си в спи́съка.",
+        "Сега си в списъка.",
+        "В спи́съка си сега́.",
+        "В списъка си сега.",
+        "Ти в спи́съка си сега́.",
+        "Ти в списъка си сега."
+      ],
+      "options": [
+        "Ти си в спи́съка сега́.",
+        "Ти съм в спи́съка сега́.",
+        "Ти ще бъ́деш в спи́съка у́тре.",
+        "Ти бе́ше в спи́съка вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2sg-e1-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p2sg-e1",
+      "formId": "vm-sam-present-affirmative-p2sg",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2sg",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Один собеседник, обращение на «ты». Список участников.",
+      "sourceText": "Ти си в спи́съка сега́.",
+      "prompt": "Переведи на русский: Ти си в спи́съка сега́. [Контекст: Один собеседник, обращение на «ты». Список участников.]",
+      "answers": [
+        "Ты сейчас в списке.",
+        "Ты в списке сейчас.",
+        "Сейчас ты в списке."
+      ],
+      "options": [
+        "Ты сейчас в списке.",
+        "Ты завтра будешь в списке.",
+        "Ты вчера был в списке.",
+        "Ты сейчас дома."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2sg-e2-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p2sg-e2",
+      "formId": "vm-sam-present-affirmative-p2sg",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2sg",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Один собеседник, обращение на «ты». Состав учебной группы.",
+      "sourceText": "Ты сейчас в группе.",
+      "prompt": "Переведи на болгарский: Ты сейчас в группе. [Контекст: Один собеседник, обращение на «ты». Состав учебной группы.]",
+      "answers": [
+        "Ти си в гру́пата сега́.",
+        "Ти си в групата сега.",
+        "Ти сега́ си в гру́пата.",
+        "Ти сега си в групата.",
+        "Сега́ ти си в гру́пата.",
+        "Сега ти си в групата.",
+        "Сега́ си в гру́пата.",
+        "Сега си в групата.",
+        "В гру́пата си сега́.",
+        "В групата си сега.",
+        "Ти в гру́пата си сега́.",
+        "Ти в групата си сега."
+      ],
+      "options": [
+        "Ти съм в гру́пата сега́.",
+        "Ти ще бъ́деш в гру́пата у́тре.",
+        "Ти бе́ше в гру́пата вче́ра.",
+        "Ти си в гру́пата сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2sg-e2-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p2sg-e2",
+      "formId": "vm-sam-present-affirmative-p2sg",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2sg",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Один собеседник, обращение на «ты». Состав учебной группы.",
+      "sourceText": "Ти си в гру́пата сега́.",
+      "prompt": "Переведи на русский: Ти си в гру́пата сега́. [Контекст: Один собеседник, обращение на «ты». Состав учебной группы.]",
+      "answers": [
+        "Ты сейчас в группе.",
+        "Ты в группе сейчас.",
+        "Сейчас ты в группе."
+      ],
+      "options": [
+        "Ты завтра будешь в группе.",
+        "Ты вчера была в группе.",
+        "Ты сейчас дома.",
+        "Ты сейчас в группе."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2sg-e3-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p2sg-e3",
+      "formId": "vm-sam-present-affirmative-p2sg",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2sg",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Один собеседник, обращение на «ты». Состав команды.",
+      "sourceText": "Ты сейчас в команде.",
+      "prompt": "Переведи на болгарский: Ты сейчас в команде. [Контекст: Один собеседник, обращение на «ты». Состав команды.]",
+      "answers": [
+        "Ти си в отбо́ра сега́.",
+        "Ти си в отбора сега.",
+        "Ти сега́ си в отбо́ра.",
+        "Ти сега си в отбора.",
+        "Сега́ ти си в отбо́ра.",
+        "Сега ти си в отбора.",
+        "Сега́ си в отбо́ра.",
+        "Сега си в отбора.",
+        "В отбо́ра си сега́.",
+        "В отбора си сега.",
+        "Ти в отбо́ра си сега́.",
+        "Ти в отбора си сега."
+      ],
+      "options": [
+        "Ти ще бъ́деш в отбо́ра у́тре.",
+        "Ти бе́ше в отбо́ра вче́ра.",
+        "Ти си в отбо́ра сега́.",
+        "Ти съм в отбо́ра сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2sg-e3-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p2sg-e3",
+      "formId": "vm-sam-present-affirmative-p2sg",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2sg",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Один собеседник, обращение на «ты». Состав команды.",
+      "sourceText": "Ти си в отбо́ра сега́.",
+      "prompt": "Переведи на русский: Ти си в отбо́ра сега́. [Контекст: Один собеседник, обращение на «ты». Состав команды.]",
+      "answers": [
+        "Ты сейчас в команде.",
+        "Ты в команде сейчас.",
+        "Сейчас ты в команде."
+      ],
+      "options": [
+        "Ты вчера был в команде.",
+        "Ты сейчас дома.",
+        "Ты сейчас в команде.",
+        "Ты завтра будешь в команде."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-m-e1-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p3sg-m-e1",
+      "formId": "vm-sam-present-affirmative-p3sg-m",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-m",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о мужчине. Состав команды.",
+      "sourceText": "Он сейчас в команде.",
+      "prompt": "Переведи на болгарский: Он сейчас в команде. [Контекст: Речь о мужчине. Состав команды.]",
+      "answers": [
+        "Той е в отбо́ра сега́.",
+        "Той е в отбора сега.",
+        "Той сега́ е в отбо́ра.",
+        "Той сега е в отбора.",
+        "Сега́ той е в отбо́ра.",
+        "Сега той е в отбора.",
+        "Сега́ е в отбо́ра.",
+        "Сега е в отбора.",
+        "В отбо́ра е сега́.",
+        "В отбора е сега.",
+        "Той в отбо́ра е сега́.",
+        "Той в отбора е сега."
+      ],
+      "options": [
+        "Той бе́ше в отбо́ра вче́ра.",
+        "Той е в отбо́ра сега́.",
+        "Той съм в отбо́ра сега́.",
+        "Той ще бъ́де в отбо́ра у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-m-e1-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p3sg-m-e1",
+      "formId": "vm-sam-present-affirmative-p3sg-m",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-m",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о мужчине. Состав команды.",
+      "sourceText": "Той е в отбо́ра сега́.",
+      "prompt": "Переведи на русский: Той е в отбо́ра сега́. [Контекст: Речь о мужчине. Состав команды.]",
+      "answers": [
+        "Он сейчас в команде.",
+        "Он в команде сейчас.",
+        "Сейчас он в команде."
+      ],
+      "options": [
+        "Он сейчас дома.",
+        "Он сейчас в команде.",
+        "Он завтра будет в команде.",
+        "Он вчера был в команде."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-m-e2-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p3sg-m-e2",
+      "formId": "vm-sam-present-affirmative-p3sg-m",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-m",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о мужчине. Местонахождение дома.",
+      "sourceText": "Он сейчас дома.",
+      "prompt": "Переведи на болгарский: Он сейчас дома. [Контекст: Речь о мужчине. Местонахождение дома.]",
+      "answers": [
+        "Той е вкъ́щи сега́.",
+        "Той е вкъщи сега.",
+        "Той сега́ е вкъ́щи.",
+        "Той сега е вкъщи.",
+        "Сега́ той е вкъ́щи.",
+        "Сега той е вкъщи.",
+        "Сега́ е вкъ́щи.",
+        "Сега е вкъщи.",
+        "Вкъ́щи е сега́.",
+        "Вкъщи е сега.",
+        "Той вкъ́щи е сега́.",
+        "Той вкъщи е сега."
+      ],
+      "options": [
+        "Той е вкъ́щи сега́.",
+        "Той съм вкъ́щи сега́.",
+        "Той ще бъ́де вкъ́щи у́тре.",
+        "Той бе́ше вкъ́щи вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-m-e2-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p3sg-m-e2",
+      "formId": "vm-sam-present-affirmative-p3sg-m",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-m",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о мужчине. Местонахождение дома.",
+      "sourceText": "Той е вкъ́щи сега́.",
+      "prompt": "Переведи на русский: Той е вкъ́щи сега́. [Контекст: Речь о мужчине. Местонахождение дома.]",
+      "answers": [
+        "Он сейчас дома.",
+        "Он дома сейчас.",
+        "Сейчас он дома."
+      ],
+      "options": [
+        "Он сейчас дома.",
+        "Он завтра будет дома.",
+        "Он вчера был дома.",
+        "Он сейчас здесь."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-m-e3-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p3sg-m-e3",
+      "formId": "vm-sam-present-affirmative-p3sg-m",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-m",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о мужчине. Место, где находится говорящий.",
+      "sourceText": "Он сейчас здесь.",
+      "prompt": "Переведи на болгарский: Он сейчас здесь. [Контекст: Речь о мужчине. Место, где находится говорящий.]",
+      "answers": [
+        "Той е тук сега́.",
+        "Той е тук сега.",
+        "Той сега́ е тук.",
+        "Той сега е тук.",
+        "Сега́ той е тук.",
+        "Сега той е тук.",
+        "Сега́ е тук.",
+        "Сега е тук.",
+        "Тук е сега́.",
+        "Тук е сега.",
+        "Той тук е сега́.",
+        "Той тук е сега."
+      ],
+      "options": [
+        "Той съм тук сега́.",
+        "Той ще бъ́де тук у́тре.",
+        "Той бе́ше тук вче́ра.",
+        "Той е тук сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-m-e3-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p3sg-m-e3",
+      "formId": "vm-sam-present-affirmative-p3sg-m",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-m",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о мужчине. Место, где находится говорящий.",
+      "sourceText": "Той е тук сега́.",
+      "prompt": "Переведи на русский: Той е тук сега́. [Контекст: Речь о мужчине. Место, где находится говорящий.]",
+      "answers": [
+        "Он сейчас здесь.",
+        "Он здесь сейчас.",
+        "Сейчас он здесь."
+      ],
+      "options": [
+        "Он завтра будет здесь.",
+        "Он вчера был здесь.",
+        "Он сейчас дома.",
+        "Он сейчас здесь."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-f-e1-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p3sg-f-e1",
+      "formId": "vm-sam-present-affirmative-p3sg-f",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-f",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о женщине. Место, где находится говорящий.",
+      "sourceText": "Она сейчас здесь.",
+      "prompt": "Переведи на болгарский: Она сейчас здесь. [Контекст: Речь о женщине. Место, где находится говорящий.]",
+      "answers": [
+        "Тя е тук сега́.",
+        "Тя е тук сега.",
+        "Тя сега́ е тук.",
+        "Тя сега е тук.",
+        "Сега́ тя е тук.",
+        "Сега тя е тук.",
+        "Сега́ е тук.",
+        "Сега е тук.",
+        "Тук е сега́.",
+        "Тук е сега.",
+        "Тя тук е сега́.",
+        "Тя тук е сега."
+      ],
+      "options": [
+        "Тя ще бъ́де тук у́тре.",
+        "Тя бе́ше тук вче́ра.",
+        "Тя е тук сега́.",
+        "Тя съм тук сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-f-e1-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p3sg-f-e1",
+      "formId": "vm-sam-present-affirmative-p3sg-f",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-f",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о женщине. Место, где находится говорящий.",
+      "sourceText": "Тя е тук сега́.",
+      "prompt": "Переведи на русский: Тя е тук сега́. [Контекст: Речь о женщине. Место, где находится говорящий.]",
+      "answers": [
+        "Она сейчас здесь.",
+        "Она здесь сейчас.",
+        "Сейчас она здесь."
+      ],
+      "options": [
+        "Она вчера была здесь.",
+        "Она сейчас дома.",
+        "Она сейчас здесь.",
+        "Она завтра будет здесь."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-f-e2-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p3sg-f-e2",
+      "formId": "vm-sam-present-affirmative-p3sg-f",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-f",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о женщине. Речь об уже названном месте.",
+      "sourceText": "Она сейчас там.",
+      "prompt": "Переведи на болгарский: Она сейчас там. [Контекст: Речь о женщине. Речь об уже названном месте.]",
+      "answers": [
+        "Тя е там сега́.",
+        "Тя е там сега.",
+        "Тя сега́ е там.",
+        "Тя сега е там.",
+        "Сега́ тя е там.",
+        "Сега тя е там.",
+        "Сега́ е там.",
+        "Сега е там.",
+        "Там е сега́.",
+        "Там е сега.",
+        "Тя там е сега́.",
+        "Тя там е сега."
+      ],
+      "options": [
+        "Тя бе́ше там вче́ра.",
+        "Тя е там сега́.",
+        "Тя съм там сега́.",
+        "Тя ще бъ́де там у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-f-e2-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p3sg-f-e2",
+      "formId": "vm-sam-present-affirmative-p3sg-f",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-f",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о женщине. Речь об уже названном месте.",
+      "sourceText": "Тя е там сега́.",
+      "prompt": "Переведи на русский: Тя е там сега́. [Контекст: Речь о женщине. Речь об уже названном месте.]",
+      "answers": [
+        "Она сейчас там.",
+        "Она там сейчас.",
+        "Сейчас она там."
+      ],
+      "options": [
+        "Она сейчас дома.",
+        "Она сейчас там.",
+        "Она завтра будет там.",
+        "Она вчера была там."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-f-e3-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p3sg-f-e3",
+      "formId": "vm-sam-present-affirmative-p3sg-f",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-f",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о женщине. Местонахождение в городе.",
+      "sourceText": "Она сейчас в Софии.",
+      "prompt": "Переведи на болгарский: Она сейчас в Софии. [Контекст: Речь о женщине. Местонахождение в городе.]",
+      "answers": [
+        "Тя е в Со́фия сега́.",
+        "Тя е в София сега.",
+        "Тя сега́ е в Со́фия.",
+        "Тя сега е в София.",
+        "Сега́ тя е в Со́фия.",
+        "Сега тя е в София.",
+        "Сега́ е в Со́фия.",
+        "Сега е в София.",
+        "В Со́фия е сега́.",
+        "В София е сега.",
+        "Тя в Со́фия е сега́.",
+        "Тя в София е сега."
+      ],
+      "options": [
+        "Тя е в Со́фия сега́.",
+        "Тя съм в Со́фия сега́.",
+        "Тя ще бъ́де в Со́фия у́тре.",
+        "Тя бе́ше в Со́фия вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-f-e3-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p3sg-f-e3",
+      "formId": "vm-sam-present-affirmative-p3sg-f",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-f",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о женщине. Местонахождение в городе.",
+      "sourceText": "Тя е в Со́фия сега́.",
+      "prompt": "Переведи на русский: Тя е в Со́фия сега́. [Контекст: Речь о женщине. Местонахождение в городе.]",
+      "answers": [
+        "Она сейчас в Софии.",
+        "Она в Софии сейчас.",
+        "Сейчас она в Софии."
+      ],
+      "options": [
+        "Она сейчас в Софии.",
+        "Она завтра будет в Софии.",
+        "Она вчера была в Софии.",
+        "Она сейчас дома."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-n-e1-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p3sg-n-e1",
+      "formId": "vm-sam-present-affirmative-p3sg-n",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-n",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо лежит на столе.",
+      "sourceText": "Оно сейчас на столе.",
+      "prompt": "Переведи на болгарский: Оно сейчас на столе. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Письмо лежит на столе.]",
+      "answers": [
+        "То е на ма́сата сега́.",
+        "То е на масата сега.",
+        "То сега́ е на ма́сата.",
+        "То сега е на масата.",
+        "Сега́ то е на ма́сата.",
+        "Сега то е на масата.",
+        "Сега́ е на ма́сата.",
+        "Сега е на масата.",
+        "На ма́сата е сега́.",
+        "На масата е сега.",
+        "То на ма́сата е сега́.",
+        "То на масата е сега."
+      ],
+      "options": [
+        "То ще бъ́де на ма́сата у́тре.",
+        "То бе́ше на ма́сата вче́ра.",
+        "То е на ма́сата сега́.",
+        "То съм на ма́сата сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-n-e1-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p3sg-n-e1",
+      "formId": "vm-sam-present-affirmative-p3sg-n",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-n",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо лежит на столе.",
+      "sourceText": "То е на ма́сата сега́.",
+      "prompt": "Переведи на русский: То е на ма́сата сега́. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Письмо лежит на столе.]",
+      "answers": [
+        "Оно сейчас на столе.",
+        "Оно на столе сейчас.",
+        "Сейчас оно на столе."
+      ],
+      "options": [
+        "Оно вчера было на столе.",
+        "Оно сейчас здесь.",
+        "Оно сейчас на столе.",
+        "Оно завтра будет на столе."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-n-e2-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p3sg-n-e2",
+      "formId": "vm-sam-present-affirmative-p3sg-n",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-n",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.",
+      "sourceText": "Оно сейчас в папке.",
+      "prompt": "Переведи на болгарский: Оно сейчас в папке. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.]",
+      "answers": [
+        "То е в па́пката сега́.",
+        "То е в папката сега.",
+        "То сега́ е в па́пката.",
+        "То сега е в папката.",
+        "Сега́ то е в па́пката.",
+        "Сега то е в папката.",
+        "Сега́ е в па́пката.",
+        "Сега е в папката.",
+        "В па́пката е сега́.",
+        "В папката е сега.",
+        "То в па́пката е сега́.",
+        "То в папката е сега."
+      ],
+      "options": [
+        "То бе́ше в па́пката вче́ра.",
+        "То е в па́пката сега́.",
+        "То съм в па́пката сега́.",
+        "То ще бъ́де в па́пката у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-n-e2-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p3sg-n-e2",
+      "formId": "vm-sam-present-affirmative-p3sg-n",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-n",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.",
+      "sourceText": "То е в па́пката сега́.",
+      "prompt": "Переведи на русский: То е в па́пката сега́. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Письмо находится в папке.]",
+      "answers": [
+        "Оно сейчас в папке.",
+        "Оно в папке сейчас.",
+        "Сейчас оно в папке."
+      ],
+      "options": [
+        "Оно сейчас здесь.",
+        "Оно сейчас в папке.",
+        "Оно завтра будет в папке.",
+        "Оно вчера было в папке."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-n-e3-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p3sg-n-e3",
+      "formId": "vm-sam-present-affirmative-p3sg-n",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-n",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Место, где находится говорящий.",
+      "sourceText": "Оно сейчас здесь.",
+      "prompt": "Переведи на болгарский: Оно сейчас здесь. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Место, где находится говорящий.]",
+      "answers": [
+        "То е тук сега́.",
+        "То е тук сега.",
+        "То сега́ е тук.",
+        "То сега е тук.",
+        "Сега́ то е тук.",
+        "Сега то е тук.",
+        "Сега́ е тук.",
+        "Сега е тук.",
+        "Тук е сега́.",
+        "Тук е сега.",
+        "То тук е сега́.",
+        "То тук е сега."
+      ],
+      "options": [
+        "То е тук сега́.",
+        "То съм тук сега́.",
+        "То ще бъ́де тук у́тре.",
+        "То бе́ше тук вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3sg-n-e3-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p3sg-n-e3",
+      "formId": "vm-sam-present-affirmative-p3sg-n",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3sg-n",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о письме (писмо́), уже упомянутом в разговоре. Место, где находится говорящий.",
+      "sourceText": "То е тук сега́.",
+      "prompt": "Переведи на русский: То е тук сега́. [Контекст: Речь о письме (писмо́), уже упомянутом в разговоре. Место, где находится говорящий.]",
+      "answers": [
+        "Оно сейчас здесь.",
+        "Оно здесь сейчас.",
+        "Сейчас оно здесь."
+      ],
+      "options": [
+        "Оно сейчас здесь.",
+        "Оно завтра будет здесь.",
+        "Оно вчера было здесь.",
+        "Оно сейчас там."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p1pl-e1-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p1pl-e1",
+      "formId": "vm-sam-present-affirmative-p1pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p1pl",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий и другие люди. Музыкальная репетиция.",
+      "sourceText": "Мы сейчас на репетиции.",
+      "prompt": "Переведи на болгарский: Мы сейчас на репетиции. [Контекст: Говорящий и другие люди. Музыкальная репетиция.]",
+      "answers": [
+        "Ни́е сме на репети́ция сега́.",
+        "Ние сме на репетиция сега.",
+        "Ни́е сега́ сме на репети́ция.",
+        "Ние сега сме на репетиция.",
+        "Сега́ ни́е сме на репети́ция.",
+        "Сега ние сме на репетиция.",
+        "Сега́ сме на репети́ция.",
+        "Сега сме на репетиция.",
+        "На репети́ция сме сега́.",
+        "На репетиция сме сега.",
+        "Ни́е на репети́ция сме сега́.",
+        "Ние на репетиция сме сега."
+      ],
+      "options": [
+        "Ни́е съм на репети́ция сега́.",
+        "Ни́е ще бъ́дем на репети́ция у́тре.",
+        "Ни́е бя́хме на репети́ция вче́ра.",
+        "Ни́е сме на репети́ция сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p1pl-e1-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p1pl-e1",
+      "formId": "vm-sam-present-affirmative-p1pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p1pl",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий и другие люди. Музыкальная репетиция.",
+      "sourceText": "Ни́е сме на репети́ция сега́.",
+      "prompt": "Переведи на русский: Ни́е сме на репети́ция сега́. [Контекст: Говорящий и другие люди. Музыкальная репетиция.]",
+      "answers": [
+        "Мы сейчас на репетиции.",
+        "Мы на репетиции сейчас.",
+        "Сейчас мы на репетиции."
+      ],
+      "options": [
+        "Мы завтра будем на репетиции.",
+        "Мы вчера были на репетиции.",
+        "Мы сейчас дома.",
+        "Мы сейчас на репетиции."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p1pl-e2-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p1pl-e2",
+      "formId": "vm-sam-present-affirmative-p1pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p1pl",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий и другие люди. Список участников.",
+      "sourceText": "Мы сейчас в списке.",
+      "prompt": "Переведи на болгарский: Мы сейчас в списке. [Контекст: Говорящий и другие люди. Список участников.]",
+      "answers": [
+        "Ни́е сме в спи́съка сега́.",
+        "Ние сме в списъка сега.",
+        "Ни́е сега́ сме в спи́съка.",
+        "Ние сега сме в списъка.",
+        "Сега́ ни́е сме в спи́съка.",
+        "Сега ние сме в списъка.",
+        "Сега́ сме в спи́съка.",
+        "Сега сме в списъка.",
+        "В спи́съка сме сега́.",
+        "В списъка сме сега.",
+        "Ни́е в спи́съка сме сега́.",
+        "Ние в списъка сме сега."
+      ],
+      "options": [
+        "Ни́е ще бъ́дем в спи́съка у́тре.",
+        "Ни́е бя́хме в спи́съка вче́ра.",
+        "Ни́е сме в спи́съка сега́.",
+        "Ни́е съм в спи́съка сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p1pl-e2-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p1pl-e2",
+      "formId": "vm-sam-present-affirmative-p1pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p1pl",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий и другие люди. Список участников.",
+      "sourceText": "Ни́е сме в спи́съка сега́.",
+      "prompt": "Переведи на русский: Ни́е сме в спи́съка сега́. [Контекст: Говорящий и другие люди. Список участников.]",
+      "answers": [
+        "Мы сейчас в списке.",
+        "Мы в списке сейчас.",
+        "Сейчас мы в списке."
+      ],
+      "options": [
+        "Мы вчера были в списке.",
+        "Мы сейчас дома.",
+        "Мы сейчас в списке.",
+        "Мы завтра будем в списке."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p1pl-e3-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p1pl-e3",
+      "formId": "vm-sam-present-affirmative-p1pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p1pl",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Говорящий и другие люди. Состав учебной группы.",
+      "sourceText": "Мы сейчас в группе.",
+      "prompt": "Переведи на болгарский: Мы сейчас в группе. [Контекст: Говорящий и другие люди. Состав учебной группы.]",
+      "answers": [
+        "Ни́е сме в гру́пата сега́.",
+        "Ние сме в групата сега.",
+        "Ни́е сега́ сме в гру́пата.",
+        "Ние сега сме в групата.",
+        "Сега́ ни́е сме в гру́пата.",
+        "Сега ние сме в групата.",
+        "Сега́ сме в гру́пата.",
+        "Сега сме в групата.",
+        "В гру́пата сме сега́.",
+        "В групата сме сега.",
+        "Ни́е в гру́пата сме сега́.",
+        "Ние в групата сме сега."
+      ],
+      "options": [
+        "Ни́е бя́хме в гру́пата вче́ра.",
+        "Ни́е сме в гру́пата сега́.",
+        "Ни́е съм в гру́пата сега́.",
+        "Ни́е ще бъ́дем в гру́пата у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p1pl-e3-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p1pl-e3",
+      "formId": "vm-sam-present-affirmative-p1pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p1pl",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Говорящий и другие люди. Состав учебной группы.",
+      "sourceText": "Ни́е сме в гру́пата сега́.",
+      "prompt": "Переведи на русский: Ни́е сме в гру́пата сега́. [Контекст: Говорящий и другие люди. Состав учебной группы.]",
+      "answers": [
+        "Мы сейчас в группе.",
+        "Мы в группе сейчас.",
+        "Сейчас мы в группе."
+      ],
+      "options": [
+        "Мы сейчас дома.",
+        "Мы сейчас в группе.",
+        "Мы завтра будем в группе.",
+        "Мы вчера были в группе."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2pl-e1-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p2pl-e1",
+      "formId": "vm-sam-present-affirmative-p2pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2pl",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Несколько собеседников. Состав учебной группы.",
+      "sourceText": "Вы сейчас в группе.",
+      "prompt": "Переведи на болгарский: Вы сейчас в группе. [Контекст: Несколько собеседников. Состав учебной группы.]",
+      "answers": [
+        "Ви́е сте в гру́пата сега́.",
+        "Вие сте в групата сега.",
+        "Ви́е сега́ сте в гру́пата.",
+        "Вие сега сте в групата.",
+        "Сега́ ви́е сте в гру́пата.",
+        "Сега вие сте в групата.",
+        "Сега́ сте в гру́пата.",
+        "Сега сте в групата.",
+        "В гру́пата сте сега́.",
+        "В групата сте сега.",
+        "Ви́е в гру́пата сте сега́.",
+        "Вие в групата сте сега."
+      ],
+      "options": [
+        "Ви́е сте в гру́пата сега́.",
+        "Ви́е съм в гру́пата сега́.",
+        "Ви́е ще бъ́дете в гру́пата у́тре.",
+        "Ви́е бя́хте в гру́пата вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2pl-e1-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p2pl-e1",
+      "formId": "vm-sam-present-affirmative-p2pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2pl",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Несколько собеседников. Состав учебной группы.",
+      "sourceText": "Ви́е сте в гру́пата сега́.",
+      "prompt": "Переведи на русский: Ви́е сте в гру́пата сега́. [Контекст: Несколько собеседников. Состав учебной группы.]",
+      "answers": [
+        "Вы сейчас в группе.",
+        "Вы в группе сейчас.",
+        "Сейчас вы в группе."
+      ],
+      "options": [
+        "Вы сейчас в группе.",
+        "Вы завтра будете в группе.",
+        "Вы вчера были в группе.",
+        "Вы сейчас дома."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2pl-e2-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p2pl-e2",
+      "formId": "vm-sam-present-affirmative-p2pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2pl",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Несколько собеседников. Состав команды.",
+      "sourceText": "Вы сейчас в команде.",
+      "prompt": "Переведи на болгарский: Вы сейчас в команде. [Контекст: Несколько собеседников. Состав команды.]",
+      "answers": [
+        "Ви́е сте в отбо́ра сега́.",
+        "Вие сте в отбора сега.",
+        "Ви́е сега́ сте в отбо́ра.",
+        "Вие сега сте в отбора.",
+        "Сега́ ви́е сте в отбо́ра.",
+        "Сега вие сте в отбора.",
+        "Сега́ сте в отбо́ра.",
+        "Сега сте в отбора.",
+        "В отбо́ра сте сега́.",
+        "В отбора сте сега.",
+        "Ви́е в отбо́ра сте сега́.",
+        "Вие в отбора сте сега."
+      ],
+      "options": [
+        "Ви́е съм в отбо́ра сега́.",
+        "Ви́е ще бъ́дете в отбо́ра у́тре.",
+        "Ви́е бя́хте в отбо́ра вче́ра.",
+        "Ви́е сте в отбо́ра сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2pl-e2-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p2pl-e2",
+      "formId": "vm-sam-present-affirmative-p2pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2pl",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Несколько собеседников. Состав команды.",
+      "sourceText": "Ви́е сте в отбо́ра сега́.",
+      "prompt": "Переведи на русский: Ви́е сте в отбо́ра сега́. [Контекст: Несколько собеседников. Состав команды.]",
+      "answers": [
+        "Вы сейчас в команде.",
+        "Вы в команде сейчас.",
+        "Сейчас вы в команде."
+      ],
+      "options": [
+        "Вы завтра будете в команде.",
+        "Вы вчера были в команде.",
+        "Вы сейчас дома.",
+        "Вы сейчас в команде."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2pl-e3-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p2pl-e3",
+      "formId": "vm-sam-present-affirmative-p2pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2pl",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Несколько собеседников. Местонахождение дома.",
+      "sourceText": "Вы сейчас дома.",
+      "prompt": "Переведи на болгарский: Вы сейчас дома. [Контекст: Несколько собеседников. Местонахождение дома.]",
+      "answers": [
+        "Ви́е сте вкъ́щи сега́.",
+        "Вие сте вкъщи сега.",
+        "Ви́е сега́ сте вкъ́щи.",
+        "Вие сега сте вкъщи.",
+        "Сега́ ви́е сте вкъ́щи.",
+        "Сега вие сте вкъщи.",
+        "Сега́ сте вкъ́щи.",
+        "Сега сте вкъщи.",
+        "Вкъ́щи сте сега́.",
+        "Вкъщи сте сега.",
+        "Ви́е вкъ́щи сте сега́.",
+        "Вие вкъщи сте сега."
+      ],
+      "options": [
+        "Ви́е ще бъ́дете вкъ́щи у́тре.",
+        "Ви́е бя́хте вкъ́щи вче́ра.",
+        "Ви́е сте вкъ́щи сега́.",
+        "Ви́е съм вкъ́щи сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2pl-e3-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p2pl-e3",
+      "formId": "vm-sam-present-affirmative-p2pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2pl",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Несколько собеседников. Местонахождение дома.",
+      "sourceText": "Ви́е сте вкъ́щи сега́.",
+      "prompt": "Переведи на русский: Ви́е сте вкъ́щи сега́. [Контекст: Несколько собеседников. Местонахождение дома.]",
+      "answers": [
+        "Вы сейчас дома.",
+        "Вы дома сейчас.",
+        "Сейчас вы дома."
+      ],
+      "options": [
+        "Вы вчера были дома.",
+        "Вы сейчас здесь.",
+        "Вы сейчас дома.",
+        "Вы завтра будете дома."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3pl-e1-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p3pl-e1",
+      "formId": "vm-sam-present-affirmative-p3pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3pl",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о нескольких людях. Местонахождение дома.",
+      "sourceText": "Они сейчас дома.",
+      "prompt": "Переведи на болгарский: Они сейчас дома. [Контекст: Речь о нескольких людях. Местонахождение дома.]",
+      "answers": [
+        "Те са вкъ́щи сега́.",
+        "Те са вкъщи сега.",
+        "Те сега́ са вкъ́щи.",
+        "Те сега са вкъщи.",
+        "Сега́ те са вкъ́щи.",
+        "Сега те са вкъщи.",
+        "Сега́ са вкъ́щи.",
+        "Сега са вкъщи.",
+        "Вкъ́щи са сега́.",
+        "Вкъщи са сега.",
+        "Те вкъ́щи са сега́.",
+        "Те вкъщи са сега."
+      ],
+      "options": [
+        "Те бя́ха вкъ́щи вче́ра.",
+        "Те са вкъ́щи сега́.",
+        "Те съм вкъ́щи сега́.",
+        "Те ще бъ́дат вкъ́щи у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3pl-e1-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p3pl-e1",
+      "formId": "vm-sam-present-affirmative-p3pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3pl",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о нескольких людях. Местонахождение дома.",
+      "sourceText": "Те са вкъ́щи сега́.",
+      "prompt": "Переведи на русский: Те са вкъ́щи сега́. [Контекст: Речь о нескольких людях. Местонахождение дома.]",
+      "answers": [
+        "Они сейчас дома.",
+        "Они дома сейчас.",
+        "Сейчас они дома."
+      ],
+      "options": [
+        "Они сейчас здесь.",
+        "Они сейчас дома.",
+        "Они завтра будут дома.",
+        "Они вчера были дома."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3pl-e2-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p3pl-e2",
+      "formId": "vm-sam-present-affirmative-p3pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3pl",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о нескольких людях. Место, где находится говорящий.",
+      "sourceText": "Они сейчас здесь.",
+      "prompt": "Переведи на болгарский: Они сейчас здесь. [Контекст: Речь о нескольких людях. Место, где находится говорящий.]",
+      "answers": [
+        "Те са тук сега́.",
+        "Те са тук сега.",
+        "Те сега́ са тук.",
+        "Те сега са тук.",
+        "Сега́ те са тук.",
+        "Сега те са тук.",
+        "Сега́ са тук.",
+        "Сега са тук.",
+        "Тук са сега́.",
+        "Тук са сега.",
+        "Те тук са сега́.",
+        "Те тук са сега."
+      ],
+      "options": [
+        "Те са тук сега́.",
+        "Те съм тук сега́.",
+        "Те ще бъ́дат тук у́тре.",
+        "Те бя́ха тук вче́ра."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3pl-e2-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p3pl-e2",
+      "formId": "vm-sam-present-affirmative-p3pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3pl",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о нескольких людях. Место, где находится говорящий.",
+      "sourceText": "Те са тук сега́.",
+      "prompt": "Переведи на русский: Те са тук сега́. [Контекст: Речь о нескольких людях. Место, где находится говорящий.]",
+      "answers": [
+        "Они сейчас здесь.",
+        "Они здесь сейчас.",
+        "Сейчас они здесь."
+      ],
+      "options": [
+        "Они сейчас здесь.",
+        "Они завтра будут здесь.",
+        "Они вчера были здесь.",
+        "Они сейчас дома."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3pl-e3-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p3pl-e3",
+      "formId": "vm-sam-present-affirmative-p3pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3pl",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Речь о нескольких людях. Речь об уже названном месте.",
+      "sourceText": "Они сейчас там.",
+      "prompt": "Переведи на болгарский: Они сейчас там. [Контекст: Речь о нескольких людях. Речь об уже названном месте.]",
+      "answers": [
+        "Те са там сега́.",
+        "Те са там сега.",
+        "Те сега́ са там.",
+        "Те сега са там.",
+        "Сега́ те са там.",
+        "Сега те са там.",
+        "Сега́ са там.",
+        "Сега са там.",
+        "Там са сега́.",
+        "Там са сега.",
+        "Те там са сега́.",
+        "Те там са сега."
+      ],
+      "options": [
+        "Те съм там сега́.",
+        "Те ще бъ́дат там у́тре.",
+        "Те бя́ха там вче́ра.",
+        "Те са там сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p3pl-e3-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p3pl-e3",
+      "formId": "vm-sam-present-affirmative-p3pl",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p3pl",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Речь о нескольких людях. Речь об уже названном месте.",
+      "sourceText": "Те са там сега́.",
+      "prompt": "Переведи на русский: Те са там сега́. [Контекст: Речь о нескольких людях. Речь об уже названном месте.]",
+      "answers": [
+        "Они сейчас там.",
+        "Они там сейчас.",
+        "Сейчас они там."
+      ],
+      "options": [
+        "Они завтра будут там.",
+        "Они вчера были там.",
+        "Они сейчас дома.",
+        "Они сейчас там."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2pol-e1-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p2pol-e1",
+      "formId": "vm-sam-present-affirmative-p2pol",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2pol",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Вежливое обращение к одному собеседнику. Речь об уже названном месте.",
+      "sourceText": "Вы сейчас там.",
+      "prompt": "Переведи на болгарский: Вы сейчас там. [Контекст: Вежливое обращение к одному собеседнику. Речь об уже названном месте.]",
+      "answers": [
+        "Ви́е сте там сега́.",
+        "Вие сте там сега.",
+        "Ви́е сега́ сте там.",
+        "Вие сега сте там.",
+        "Сега́ Ви́е сте там.",
+        "Сега Вие сте там.",
+        "Сега́ сте там.",
+        "Сега сте там.",
+        "Там сте сега́.",
+        "Там сте сега.",
+        "Ви́е там сте сега́.",
+        "Вие там сте сега."
+      ],
+      "options": [
+        "Ви́е съм там сега́.",
+        "Ви́е ще бъ́дете там у́тре.",
+        "Ви́е бя́хте там вче́ра.",
+        "Ви́е сте там сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2pol-e1-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p2pol-e1",
+      "formId": "vm-sam-present-affirmative-p2pol",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2pol",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Вежливое обращение к одному собеседнику. Речь об уже названном месте.",
+      "sourceText": "Ви́е сте там сега́.",
+      "prompt": "Переведи на русский: Ви́е сте там сега́. [Контекст: Вежливое обращение к одному собеседнику. Речь об уже названном месте.]",
+      "answers": [
+        "Вы сейчас там.",
+        "Вы там сейчас.",
+        "Сейчас Вы там."
+      ],
+      "options": [
+        "Вы завтра будете там.",
+        "Вы вчера были там.",
+        "Вы сейчас дома.",
+        "Вы сейчас там."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2pol-e2-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p2pol-e2",
+      "formId": "vm-sam-present-affirmative-p2pol",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2pol",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Вежливое обращение к одному собеседнику. Местонахождение в городе.",
+      "sourceText": "Вы сейчас в Софии.",
+      "prompt": "Переведи на болгарский: Вы сейчас в Софии. [Контекст: Вежливое обращение к одному собеседнику. Местонахождение в городе.]",
+      "answers": [
+        "Ви́е сте в Со́фия сега́.",
+        "Вие сте в София сега.",
+        "Ви́е сега́ сте в Со́фия.",
+        "Вие сега сте в София.",
+        "Сега́ Ви́е сте в Со́фия.",
+        "Сега Вие сте в София.",
+        "Сега́ сте в Со́фия.",
+        "Сега сте в София.",
+        "В Со́фия сте сега́.",
+        "В София сте сега.",
+        "Ви́е в Со́фия сте сега́.",
+        "Вие в София сте сега."
+      ],
+      "options": [
+        "Ви́е ще бъ́дете в Со́фия у́тре.",
+        "Ви́е бя́хте в Со́фия вче́ра.",
+        "Ви́е сте в Со́фия сега́.",
+        "Ви́е съм в Со́фия сега́."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2pol-e2-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p2pol-e2",
+      "formId": "vm-sam-present-affirmative-p2pol",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2pol",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Вежливое обращение к одному собеседнику. Местонахождение в городе.",
+      "sourceText": "Ви́е сте в Со́фия сега́.",
+      "prompt": "Переведи на русский: Ви́е сте в Со́фия сега́. [Контекст: Вежливое обращение к одному собеседнику. Местонахождение в городе.]",
+      "answers": [
+        "Вы сейчас в Софии.",
+        "Вы в Софии сейчас.",
+        "Сейчас Вы в Софии."
+      ],
+      "options": [
+        "Вы вчера были в Софии.",
+        "Вы сейчас дома.",
+        "Вы сейчас в Софии.",
+        "Вы завтра будете в Софии."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2pol-e3-ru-bg",
+      "exampleId": "vm-sam-present-affirmative-p2pol-e3",
+      "formId": "vm-sam-present-affirmative-p2pol",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2pol",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "ru-bg",
+      "answerLang": "bg",
+      "contextRu": "Вежливое обращение к одному собеседнику. Занятие, расписание.",
+      "sourceText": "Вы сейчас на уроке.",
+      "prompt": "Переведи на болгарский: Вы сейчас на уроке. [Контекст: Вежливое обращение к одному собеседнику. Занятие, расписание.]",
+      "answers": [
+        "Ви́е сте на уро́к сега́.",
+        "Вие сте на урок сега.",
+        "Ви́е сега́ сте на уро́к.",
+        "Вие сега сте на урок.",
+        "Сега́ Ви́е сте на уро́к.",
+        "Сега Вие сте на урок.",
+        "Сега́ сте на уро́к.",
+        "Сега сте на урок.",
+        "На уро́к сте сега́.",
+        "На урок сте сега.",
+        "Ви́е на уро́к сте сега́.",
+        "Вие на урок сте сега."
+      ],
+      "options": [
+        "Ви́е бя́хте на уро́к вче́ра.",
+        "Ви́е сте на уро́к сега́.",
+        "Ви́е съм на уро́к сега́.",
+        "Ви́е ще бъ́дете на уро́к у́тре."
+      ]
+    },
+    {
+      "id": "vm-sam-present-affirmative-p2pol-e3-bg-ru",
+      "exampleId": "vm-sam-present-affirmative-p2pol-e3",
+      "formId": "vm-sam-present-affirmative-p2pol",
+      "cellId": "vm-sam-present-affirmative",
+      "personId": "p2pol",
+      "tenseId": "present",
+      "speechAct": "affirmative",
+      "focus": "none",
+      "direction": "bg-ru",
+      "answerLang": "ru",
+      "contextRu": "Вежливое обращение к одному собеседнику. Занятие, расписание.",
+      "sourceText": "Ви́е сте на уро́к сега́.",
+      "prompt": "Переведи на русский: Ви́е сте на уро́к сега́. [Контекст: Вежливое обращение к одному собеседнику. Занятие, расписание.]",
+      "answers": [
+        "Вы сейчас на уроке.",
+        "Вы на уроке сейчас.",
+        "Сейчас Вы на уроке."
+      ],
+      "options": [
+        "Вы сейчас дома.",
+        "Вы сейчас на уроке.",
+        "Вы завтра будете на уроке.",
+        "Вы вчера были на уроке."
+      ]
+    }
+  ]
+}
