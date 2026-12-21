@@ -181,17 +181,38 @@ main {
   justify-content: space-between;
   gap: var(--space-2);
 }
-.theme-control {
-  flex: 0 1 auto;
-  min-width: 0;
-  max-width: 100%;
-  min-height: var(--target-min);
-  padding: var(--space-2);
-  font-size: var(--font-size-base);
+.sidebar-navigation {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-block-start: var(--space-3);
 }
+.sidebar-navigation nav { flex: 1; min-width: 0; margin: 0; }
+.theme-toggle {
+  flex: 0 0 auto;
+  width: var(--target-min);
+  height: var(--target-min);
+  min-width: var(--target-min);
+  margin: 0;
+  padding: 0;
+  color: var(--color-muted);
+  touch-action: manipulation;
+}
+.theme-icon { width: var(--space-6); height: var(--space-6); }
+.theme-icon--sun { display: none; }
+:root[data-theme="dark"] .theme-icon--sun { display: block; }
+:root[data-theme="dark"] .theme-icon--moon { display: none; }
 @media (min-width: 48rem) {
-  .app-brand-row { align-items: flex-start; }
-  .theme-control { width: 100%; }
+  aside { display: flex; flex-direction: column; }
+  .app-brand-row { align-items: flex-start; flex-shrink: 0; }
+  .sidebar-navigation {
+    flex: 1;
+    flex-direction: column;
+    align-items: stretch;
+    margin-block-start: var(--space-6);
+  }
+  .sidebar-navigation nav { flex: 0 0 auto; }
+  .theme-toggle { align-self: flex-start; margin-block-start: auto; }
 }
 
 /* Three flat color blocks as a restrained brand signature, not a literal flag. */

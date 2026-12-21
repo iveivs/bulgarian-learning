@@ -2,28 +2,29 @@
 (function () {
   'use strict';
   const key = 'zdravey-theme-v1';
-  const valid = value => ['system', 'light', 'dark'].includes(value);
-  let mode = 'system';
+  const valid = value => value === 'light' || value === 'dark';
+  // For a new visitor or an old "system" setting, use the device's initial theme.
+  let mode = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
   try {
     const saved = window.localStorage.getItem(key);
     if (valid(saved)) mode = saved;
   } catch { /* Storage may be unavailable in private/restricted contexts. */ }
-  const system = window.matchMedia('(prefers-color-scheme: dark)');
+  let toggle;
   const apply = () => {
-    document.documentElement.dataset.theme = mode === 'system'
-      ? (system.matches ? 'dark' : 'light') : mode;
+    document.documentElement.dataset.theme = mode;
+    if (toggle) {
+      const label = mode === 'dark' ? 'Включить светлую тему' : 'Включить тёмную тему';
+      toggle.setAttribute('aria-label', label);
+      toggle.title = label;
+    }
   };
   apply(); // Before CSS loads, preventing a flash of the wrong theme.
-  const onSystemChange = () => { if (mode === 'system') apply(); };
-  if (system.addEventListener) system.addEventListener('change', onSystemChange);
-  else if (system.addListener) system.addListener(onSystemChange);
   document.addEventListener('DOMContentLoaded', () => {
-    const select = document.querySelector('#theme-control');
-    if (!select) return;
-    select.value = mode;
-    select.addEventListener('change', () => {
-      if (!valid(select.value)) return;
-      mode = select.value;
+    toggle = document.querySelector('#theme-control');
+    if (!toggle) return;
+    apply();
+    toggle.addEventListener('click', () => {
+      mode = mode === 'dark' ? 'light' : 'dark';
       apply();
       try { window.localStorage.setItem(key, mode); } catch { /* Theme still applies. */ }
     });
