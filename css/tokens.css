@@ -2,28 +2,33 @@
 :root {
   color-scheme: light;
 
+  /* Brand colors: Bulgarian tricolor, independent of theme. */
+  --brand-flag-white: #ffffff;
+  --brand-flag-green: #00966e;
+  --brand-flag-red: #d62612;
+
   /* Semantic colors */
-  --color-bg: #f6f7f5;
+  --color-bg: #f5f6f5;
   --color-surface: #ffffff;
-  --color-text: #202923;
-  --color-muted: #59695f;
-  --color-border: #dfe5df;
-  --color-control-border: #84998b;
-  --color-primary: #246548;
-  --color-primary-hover: #194f36;
+  --color-text: #1d2924;
+  --color-muted: #52655c;
+  --color-border: #dce5df;
+  --color-control-border: #7c9184;
+  --color-primary: #007b59;
+  --color-primary-hover: #006548;
   --color-on-primary: #ffffff;
   --color-on-danger: #ffffff;
-  --color-selected-bg: #e5f0e9;
-  --color-subtle-bg: #edf1ee;
-  --color-focus: #246548;
-  --color-disabled-bg: #e4e9e5;
-  --color-disabled-text: #59695f;
-  --color-success: #155d30;
-  --color-success-bg: #d9f3e2;
-  --color-success-border: #22804b;
-  --color-error: #9d2222;
-  --color-error-bg: #fce5e5;
-  --color-error-border: #bb3030;
+  --color-selected-bg: #e0f2e9;
+  --color-subtle-bg: #eaf3ed;
+  --color-focus: #007b59;
+  --color-disabled-bg: #e5eae7;
+  --color-disabled-text: #52655c;
+  --color-success: #006044;
+  --color-success-bg: #d9f3e5;
+  --color-success-border: #00875f;
+  --color-error: #b32617;
+  --color-error-bg: #fce5e1;
+  --color-error-border: #d62612;
 
   /* Typography: rem follows the user's browser font settings. */
   --font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -82,25 +87,25 @@
 /* Dark theme — identical semantic token names, no component overrides. */
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --color-bg: #111713;
-  --color-surface: #1c2520;
-  --color-text: #eef4ef;
-  --color-muted: #a8b8ad;
-  --color-border: #344339;
-  --color-control-border: #758c7e;
-  --color-primary: #8bd5ad;
-  --color-primary-hover: #a2e3bf;
-  --color-on-primary: #112b1c;
-  --color-on-danger: #321314;
-  --color-selected-bg: #293e31;
-  --color-subtle-bg: #29362e;
-  --color-focus: #8bd5ad;
-  --color-disabled-bg: #2c3931;
-  --color-disabled-text: #a8b8ad;
-  --color-success: #a3e6ba;
-  --color-success-bg: #173b28;
-  --color-success-border: #5fc889;
-  --color-error: #ffb5b5;
-  --color-error-bg: #432729;
-  --color-error-border: #ef8989;
+  --color-bg: #141917;
+  --color-surface: #222b27;
+  --color-text: #edf5ef;
+  --color-muted: #b0c1b6;
+  --color-border: #35433b;
+  --color-control-border: #819789;
+  --color-primary: #65d9af;
+  --color-primary-hover: #8ae6c5;
+  --color-on-primary: #10251c;
+  --color-on-danger: #36130d;
+  --color-selected-bg: #244435;
+  --color-subtle-bg: #293b32;
+  --color-focus: #65d9af;
+  --color-disabled-bg: #2d3b33;
+  --color-disabled-text: #b0c1b6;
+  --color-success: #91e5b8;
+  --color-success-bg: #173e2d;
+  --color-success-border: #57c99a;
+  --color-error: #ffb4a9;
+  --color-error-bg: #482820;
+  --color-error-border: #f17e6c;
 }

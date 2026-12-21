@@ -15,6 +15,10 @@ test('design token declarations and stylesheet import order', () => {
   for (const [,name] of css.matchAll(/var\((--[\w-]+)/g)) assert.ok(values.has(name), name);
   assert.match(style, /@import url\("\.\/tokens\.css(?:\?v=[\d.]+)?"\);\s*@import url\("\.\/components\.css(?:\?v=[\d.]+)?"\);/);
   assert.doesNotMatch(components + style, /#[\da-fA-F]{3,8}\b/);
+  assert.equal(values.get('--brand-flag-white'), '#ffffff');
+  assert.equal(values.get('--brand-flag-green'), '#00966e');
+  assert.equal(values.get('--brand-flag-red'), '#d62612');
+  assert.match(style, /\.app-brand-row::after\s*\{/);
   assert.equal(values.get('--target-min'), '44px');
   assert.equal(values.get('--control-height'), '48px');
 });
@@ -31,7 +35,7 @@ test('core semantic colors meet specified contrast targets', () => {
     ['control-border','surface',3], ['disabled-text','disabled-bg',4.5],
     ['primary','selected-bg',4.5], ['primary','subtle-bg',4.5]
   ];
-  pairs.push(['on-danger','error',4.5], ['primary','surface',4.5], ['muted','surface',4.5]);
+  pairs.push(['on-danger','error',4.5], ['primary','surface',4.5], ['muted','surface',4.5], ['focus','surface',3], ['success-border','success-bg',3], ['error-border','error-bg',3]);
   const dark = new Map([...darkTokens.matchAll(/(--color-[\w-]+):\s*([^;]+);/g)].map(([,name,value])=>[name,value.trim()]));
   for (const key of values.keys()) if (key.startsWith('--color-')) assert.ok(dark.has(key), key + ': missing dark token');
   for (const [name,palette] of [['light',values],['dark',dark]]) {

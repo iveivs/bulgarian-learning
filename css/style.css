@@ -1,5 +1,5 @@
 /* Entry point: load tokens first and shared UI next. */
-@import url("./tokens.css?v=0.1.16");
+@import url("./tokens.css?v=0.1.18");
 @import url("./components.css?v=0.1.17");
 
 /* Document, mobile-first shell and typography */
@@ -192,4 +192,18 @@ main {
 @media (min-width: 48rem) {
   .app-brand-row { align-items: flex-start; }
   .theme-control { width: 100%; }
+}
+
+/* Three flat color blocks as a restrained brand signature, not a literal flag. */
+.app-brand-row::after {
+  content: "";
+  flex: 0 0 100%;
+  height: var(--space-1);
+  border-radius: var(--radius-pill);
+  box-shadow: 0 0 0 var(--border-width) var(--color-border);
+  background: linear-gradient(to right,
+    var(--brand-flag-white) 0 33.333%,
+    var(--brand-flag-green) 33.333% 66.667%,
+    var(--brand-flag-red) 66.667% 100%);
+  pointer-events: none;
 }
