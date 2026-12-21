@@ -1,5 +1,6 @@
 import {renderVerbMatrices} from './verb-matrix.js?v=0.1.22';
-import {button, card, dataTable, disclosureCard, element, pressed} from '../ui/components.js?v=0.1.20';
+import {renderReference, renderReferenceLinks} from './reference.js?v=0.1.23';
+import {button, card, dataTable, element, pressed} from '../ui/components.js?v=0.1.20';
 import {quizQuestions, trainingQuestions} from '../training.js?v=0.1.21';
 
 export const routes = {
@@ -47,37 +48,14 @@ function home(root, context) {
   matrixLink(root, context);
 }
 
-// Short reference-only labels; course titles and data are not changed.
-const referenceLabels = {
-  pronouns: {title: 'Местоимения', headers: ['Болгарский', 'Русский']},
-  sam: {title: 'Глагол съм', headers: ['Местоимение', 'Форма съм']}
-};
-function reference(root, {topics}) {
-  const pronouns = topics.find(topic => topic.id === 'pronouns');
-  const normalize = value => value.normalize('NFD').replace(/\u0301/g, '').trim().toLowerCase();
-  // The legacy sam reference contains a full pronoun translation list. When
-  // its entire content already appears in the pronoun table, avoid duplicating it.
-  function duplicatesPronounTable(paragraph) {
-    if (!pronouns?.forms?.length) return false;
-    const pairs = paragraph.replace(/\.$/, '').split(',').map(pair => pair.split(/\s+—\s+/).map(normalize));
-    return pairs.length === pronouns.forms.length && pairs.every(pair => pair.length === 2) &&
-      pronouns.forms.every(row => pairs.some(pair => pair[0] === normalize(row[0]) && pair[1] === normalize(row[1])));
+function words(root, {topics, progress, onToggleKnown}, topicId) {
+  const selected = topicId ? topics.filter(topic => topic.id === topicId) : topics;
+  if (topicId) {
+    const link = element(root, 'a', 'Весь словарь', 'button button--secondary');
+    link.href = '#words';
+    if (!selected.length) element(root, 'p', 'Словарь темы не найден.');
   }
-  const ordered = pronouns ? [pronouns, ...topics.filter(topic => topic !== pronouns)] : topics;
-  for (const topic of ordered) {
-    const {title, headers} = referenceLabels[topic.id] || {title: topic.title, headers: []};
-    const panel = disclosureCard(root, title, 'reference-card');
-    for (const paragraph of topic.theory) {
-      if (topic.id === 'sam' && duplicatesPronounTable(paragraph)) continue;
-      element(panel, 'p', paragraph);
-    }
-    const compatibleHeaders = topic.forms.every(row => row.length === headers.length) ? headers : [];
-    dataTable(panel, topic.forms, {headers: compatibleHeaders, className: 'reference-table'});
-  }
-}
-
-function words(root, {topics, progress, onToggleKnown}) {
-  for (const topic of topics) {
+  for (const topic of selected) {
     for (const [word, translation] of topic.words) {
       const panel = card(root);
       element(panel, 'h2', word);
@@ -121,7 +99,7 @@ function progressScreen(root, {progress}) {
   for (const quiz of progress.quizzes) element(root, 'p', quiz.date.slice(0, 10) + ' · ' + quiz.score + '/' + quiz.total);
 }
 
-function entries(root, {catalog, topics, onStart}, route) {
+function entries(root, {catalog, topics, onStart, reference}, route) {
   const items = catalog[route] || [];
   if (!items.length) element(root, 'p', 'Материалы появятся после добавления занятий с репетитором.');
   for (const item of items) {
@@ -130,18 +108,29 @@ function entries(root, {catalog, topics, onStart}, route) {
     element(panel, 'p', item.text);
     if (item.status) element(panel, 'p', item.status, 'muted');
     const topic = topics.find(topic => topic.id === item.topicId);
+    const entry = reference?.getEntry(route, item.id);
+    // The catalog entry and approved link must identify the same container.
+    const linked = entry?.topicId === item.topicId ? entry : null;
+    if (topic && route === 'sessions') {
+      element(panel, 'h3', 'Конспект занятия');
+      for (const paragraph of linked?.note?.theory || topic.theory || []) element(panel, 'p', paragraph);
+      if (topic.forms?.length) dataTable(panel, topic.forms);
+      if (topic.words?.length) {
+        const vocabulary = element(panel, 'a', 'Словарь занятия · ' + topic.words.length, 'button button--secondary');
+        vocabulary.href = '#words/' + topic.id;
+      }
+    }
+    if (linked) renderReferenceLinks(panel, reference, linked.referenceIds);
     if (topic) {
       const actions = element(panel, 'div', '', 'stack');
       button(actions, 'Тренироваться', () => startTopic(topic, onStart), {full: true});
       button(actions, 'Квиз · 20 вопросов', () => startTopic(topic, onStart, true), {variant: 'secondary', full: true});
-      const reference = element(actions, 'a', 'Теория в справочнике');
-      reference.href = '#reference';
     }
   }
 }
 
 const screens = {
-  home, reference, words, mistakes, progress: progressScreen,
+  home, reference: renderReference, words, mistakes, progress: progressScreen,
   practice: (root, context) => {
     renderTopicActions(root, context, {label: 'Начать'});
     matrixLink(root, context);
@@ -151,7 +140,11 @@ const screens = {
 };
 
 export function renderPage(root, route, context) {
-  element(root, 'h1', routes[route] || routes.home);
-  const screen = Object.hasOwn(screens, route) ? screens[route] : entries;
-  screen(root, context, route);
+  const [section, selectedId] = route.split('/');
+  element(root, 'h1', routes[section] || routes.home);
+  if (Object.hasOwn(screens, section)) {
+    screens[section](root, context, selectedId);
+  } else {
+    entries(root, context, section);
+  }
 }

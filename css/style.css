@@ -243,6 +243,7 @@ main {
 
 /* Reference tables emphasize the answer and stay compact on small screens. */
 .reference-table { table-layout: fixed; }
+.reference-table--wide { width: max-content; min-width: 100%; }
 .reference-table th {
   color: var(--color-muted);
   font-size: var(--font-size-sm);
