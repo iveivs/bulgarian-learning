@@ -164,6 +164,18 @@ main {
   }
 }
 
+/* Interactive dialogue: native ordered list and existing button / stack components. */
+.sequence-order {
+  min-width: 0;
+  margin: 0;
+  padding-inline-start: var(--space-6);
+  line-height: var(--line-body);
+}
+.sequence-order li { overflow-wrap: anywhere; }
+.sequence-order li + li { margin-block-start: var(--space-2); }
+.sequence-order:empty { display: none; }
+.reading-context p:last-child { font-weight: var(--weight-semibold); }
+
 /* Shared release metadata persists below every screen, in normal page flow. */
 .release-footer {
   margin-block-start: var(--space-8);

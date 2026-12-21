@@ -1,10 +1,10 @@
 import {loadCourse} from './data.js';
-import {renderPage, routes} from './screens/content.js?v=0.1.20';
+import {renderPage, routes} from './screens/content.js?v=0.1.21';
 import {renderNavigation, renderReleaseFooter} from './ui/app-shell.js';
-import {renderTraining} from './screens/training.js?v=0.1.17';
+import {renderTraining} from './screens/training.js?v=0.1.21';
 import {record, recordQuiz, setPreference, state, toggleKnown} from './storage.js';
-import {createTrainingSession} from './training-session.js?v=0.1.17';
-import {trainingQuestions} from './training.js?v=0.1.15';
+import {createTrainingSession} from './training-session.js?v=0.1.21';
+import {allTopicQuestions} from './training.js?v=0.1.21';
 
 const app = document.querySelector('#app');
 const nav = document.querySelector('#nav');
@@ -14,7 +14,7 @@ const footer = document.querySelector('#release-footer');
 async function init() {
   try {
     const {catalog, topics} = await loadCourse();
-    const currentQuestions = topics.flatMap(trainingQuestions);
+    const currentQuestions = topics.flatMap(allTopicQuestions);
 
     function start(config) {
       const session = createTrainingSession({...config, currentQuestions, preferences: state});

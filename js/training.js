@@ -1,6 +1,7 @@
 // Only explicitly approved topics gain reverse translation in practice.
 // Original grammar questions and all existing question IDs stay unchanged.
 export function trainingQuestions(topic) {
+  if (Array.isArray(topic.practiceQuestions)) return [...topic.practiceQuestions];
   if (!['pronouns', 'sam'].includes(topic.id)) return [...topic.questions];
 
   const translations = topic.questions.filter(q => q.prompt.startsWith('Переведи: ') && q.answers?.length);
@@ -28,6 +29,36 @@ export function trainingQuestions(topic) {
     options,
     answerLang: 'ru'
   }))];
+}
+
+// Keep each topic's quiz independent of its training bank; legacy quizzes
+// continue to use their existing 20 questions.
+export function quizQuestions(topic) {
+  return shuffle([...topic.questions]).slice(0, 20);
+}
+
+export function allTopicQuestions(topic) {
+  return [...new Map([...trainingQuestions(topic), ...topic.questions].map(q => [q.id, q])).values()];
+}
+
+// For metadata-based topics, a concrete group may expose its own translation
+// directions; the combined group always contains the entire approved bank.
+export function groupDirections(questions, group) {
+  return [...new Set(questions.filter(q => q.group === group).map(q => q.direction)
+    .filter(direction => ['ru-bg', 'bg-ru'].includes(direction)))];
+}
+
+export function groupedPracticeQuestions(questions, group, direction) {
+  if (group === 'all') return questions;
+  const directions = groupDirections(questions, group);
+  return questions.filter(q => q.group === group &&
+    (!directions.length || direction === 'both' || q.direction === direction));
+}
+
+// Format a sequence answer for feedback without changing its stored ID code.
+export function sequenceAnswerText(question, answer) {
+  const texts = new Map(question.items.map(item => [item.id, item.text]));
+  return answer.trim().split(/[-,\s]+/).map(id => texts.get(id) || id).join(' → ');
 }
 
 export function isReverseTranslation(question) {

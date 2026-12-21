@@ -1,7 +1,8 @@
-import {answerControls} from '../ui/answer-controls.js?v=0.1.17';
-import {trainingSettings} from '../ui/training-settings.js?v=0.1.17';
-import {button, card, element} from '../ui/components.js?v=0.1.17';
-import {shuffle} from '../training.js?v=0.1.15';
+import {sequenceControls} from '../ui/sequence-controls.js?v=0.1.21';
+import {answerControls} from '../ui/answer-controls.js?v=0.1.21';
+import {trainingSettings} from '../ui/training-settings.js?v=0.1.21';
+import {button, card, element} from '../ui/components.js?v=0.1.20';
+import {sequenceAnswerText, shuffle} from '../training.js?v=0.1.21';
 
 export function renderTraining(root, session, {
   title, onReturn, onPreference, onRecord, onQuizCompleted
@@ -18,6 +19,8 @@ export function renderTraining(root, session, {
   // Keep the header, card and every settings button mounted across questions.
   const panel = card(root, 'training-card');
   const prompt = element(panel, 'h2');
+  const reading = element(panel, 'div', '', 'reading-context');
+  reading.hidden = true;
   const answerRegion = element(panel, 'div');
   const settings = trainingSettings(panel, session, change);
 
@@ -44,7 +47,11 @@ export function renderTraining(root, session, {
       if (session.quiz) {
         onQuizCompleted(score, total);
         for (const result of session.results) {
-          element(root, 'p', result.q.prompt + ' — ' + result.answer + ' → ' + result.q.answers[0]);
+          const q = result.q;
+          if (q.type === 'sequence') {
+            element(root, 'p', q.prompt.split(' Выбери порядок номеров:')[0] + ' — ' +
+              sequenceAnswerText(q, result.answer) + ' / Правильный порядок: ' + sequenceAnswerText(q, q.correctOrder.join('-')));
+          } else element(root, 'p', q.prompt + ' — ' + result.answer + ' → ' + q.answers[0]);
         }
       }
     }
@@ -61,7 +68,7 @@ export function renderTraining(root, session, {
     if (!root.contains(panel)) return;
     if (showingFeedback && ['answerMode', 'autoCheck', 'practiceOrder'].includes(name)) return;
     if (!session.changeSetting(name, value)) return;
-    onPreference(name, value);
+    onPreference(session.preferenceKey(name), value);
     if (name === 'answerMode' || name === 'autoCheck') drawAnswer();
     else if (name !== 'practiceOrder') next();
   }
@@ -92,14 +99,23 @@ export function renderTraining(root, session, {
     counter.textContent = (session.quiz ? 'Квиз' : 'Тренировка') + ' · ' + number;
 
     // As in the approved sketch, the pronoun drill displays only the word.
-    prompt.textContent = session.pronounTraining
-      ? question.prompt.replace(/^Переведи(?: на русский)?:\s*/, '').replace(/^./u, letter => letter.toUpperCase())
-      : question.prompt;
+    const sequence = question.type === 'sequence';
+    reading.replaceChildren();
+    reading.hidden = question.type !== 'reading';
+    if (question.type === 'reading') {
+      prompt.textContent = 'Прочитай текст. Верно ли утверждение?';
+      element(reading, 'p', question.passage).lang = 'bg';
+      element(reading, 'p', question.statement).lang = 'bg';
+    } else {
+      prompt.textContent = sequence ? question.prompt.split(' Выбери порядок номеров:')[0]
+        : session.pronounTraining
+          ? question.prompt.replace(/^Переведи(?: на русский)?:\s*/, '').replace(/^./u, letter => letter.toUpperCase())
+          : question.prompt;
+    }
     answerRegion.replaceChildren();
-    controls = answerControls(answerRegion, {
-      question, options, onSubmit: answer => check(answer, version)
-    });
-    hasOptions = options.length > 0;
+    const makeControls = sequence ? sequenceControls : answerControls;
+    controls = makeControls(answerRegion, {question, options, onSubmit: answer => check(answer, version)});
+    hasOptions = !sequence && options.length > 0;
     settings.setLocked(false);
     drawAnswer();
   }

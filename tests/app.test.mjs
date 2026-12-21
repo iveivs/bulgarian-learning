@@ -34,7 +34,7 @@ class Element {
  querySelector(selector){return this.querySelectorAll(selector)[0]??null}
 }
 const read=path=>JSON.parse(readFileSync(new URL('../'+path,import.meta.url),'utf8'));
-const sam=read('data/topics/sam.json'),pronouns=read('data/topics/pronouns.json');
+const sam=read('data/topics/sam.json'),pronouns=read('data/topics/pronouns.json'),lesson=read('data/topics/lesson-02.json');
 
 test('sam selector flow, saved preferences, mistake review and original quiz',async()=>{
  const shell=new Element('main'),app=new Element('div'),footer=new Element('footer'),nav=new Element('nav'),brand=new Element('a');
@@ -102,8 +102,8 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   assert.match(button('Тренироваться').className,/button--full/);
   go('reference');
   const referenceCards=app.querySelectorAll('details');
-  assert.equal(referenceCards.length,2);
-  assert.deepEqual(referenceCards.map(c=>c.querySelector('summary').textContent),['Местоимения','Глагол съм']);
+  assert.equal(referenceCards.length,3);
+  assert.deepEqual(referenceCards.map(c=>c.querySelector('summary').textContent),['Местоимения','Глагол съм',lesson.title]);
   assert.ok(referenceCards.every(c=>c.getAttribute('open')===null));
   assert.ok(referenceCards[0].textContent.includes(pronouns.theory[0]));
   assert.ok(referenceCards[1].textContent.includes(sam.theory[1]));
@@ -111,12 +111,18 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   assert.equal(referenceCards[0].querySelectorAll('tbody tr').length,8);
   assert.equal(referenceCards[1].querySelectorAll('tbody tr').length,6);
   assert.deepEqual(referenceCards[0].querySelectorAll('th').map(c=>c.textContent),['Болгарский','Русский']);
-  assert.equal(app.querySelectorAll('.table-scroll').length,2);
-  assert.equal(app.querySelectorAll('table').length,2);
+  assert.equal(app.querySelectorAll('.table-scroll').length,3);
+  assert.equal(app.querySelectorAll('table').length,3);
   assert.ok(app.querySelectorAll('td').length>0);
-  go('sessions');assert.match(app.textContent,/Материалы появятся/);
-  go('homework');assert.match(app.textContent,/Материалы появятся/);
+  for(const paragraph of lesson.theory)assert.ok(referenceCards[2].textContent.includes(paragraph));
+  assert.equal(referenceCards[2].querySelectorAll('tbody tr').length,lesson.forms.length);
+  go('sessions');assert.ok(app.textContent.includes(lesson.title));assert.ok(button('Тренироваться'));assert.ok(button('Квиз · 20 вопросов'));
+  go('homework');assert.match(app.textContent,/Домашняя работа №2/);assert.match(app.textContent,/стр. 23, упр. 9, 12/);assert.match(app.textContent,/не проверена/);
+  assert.ok(button('Тренироваться'));assert.ok(button('Квиз · 20 вопросов'));
+
   go('words');
+  assert.equal(app.querySelectorAll('.card').length,sam.words.length+pronouns.words.length+58);
+  for(const [word] of lesson.words)assert.ok(app.querySelectorAll('.card').some(c=>c.querySelector('h2').textContent===word));
   const firstWord=app.querySelector('.card');
   assert.ok(firstWord.querySelector('.cluster'));
   const reveal=button('Перевод',firstWord);
@@ -333,6 +339,78 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   go('home');click('Тренироваться');assert.equal(checkBox().checked,true);
   setAuto(false);assert.ok(button('Проверить'));
   go('home');click('Тренироваться');assert.equal(checkBox().checked,false);
+  assert.deepEqual(state().known,seed.known);
+  assert.deepEqual(state().quizzes[0],seed.quizzes[0]);
+  // The new topic is reachable from the lesson/homework cards, independent of legacy groups.
+  go('sessions');click('Тренироваться');assert.equal(app.querySelector('.training-header h1').textContent,lesson.title);
+  const titleOf=id=>lesson.practiceGroups.find(g=>g.id===id).title;
+  active('Группа заданий','Все');assert.equal(group('Направление перевода'),undefined);
+  assert.equal(group('Группа заданий').querySelectorAll('button').length,8);
+  click(titleOf('vocabulary'));active('Направление перевода','Оба');
+  click('RU → BG');assert.equal(prompt(),lesson.practiceQuestions.find(q=>q.group==='vocabulary'&&q.direction==='ru-bg').prompt);
+  click('BG → RU');assert.equal(prompt(),lesson.practiceQuestions.find(q=>q.group==='vocabulary'&&q.direction==='bg-ru').prompt);
+  assert.equal(state()['practiceDirection:lesson-02'],'bg-ru');
+  click('Написать');assert.equal(app.querySelector('.answer-form input').lang,'ru');
+  click('Выбрать');
+  // Select actual replies, undo, verify, wait for feedback; no numeric options.
+  click(titleOf('dialogue'));
+  assert.equal(group('Направление перевода'),undefined);
+  assert.equal(group('Способ ответа'),undefined);
+  assert.equal(checkBox().parent.hidden,true);
+  const dialogue=lesson.practiceQuestions.find(q=>q.group==='dialogue');
+  const replyRoot=()=>app.querySelectorAll('div').find(el=>el.getAttribute('aria-label')==='Реплики');
+  const selectOrder=(q,ids)=>{for(const id of ids)click(q.items.find(item=>item.id===id).text,replyRoot())};
+  const countBeforeDialogue=state().answers;
+  assert.equal(button('Проверить').disabled,true);
+  selectOrder(dialogue,[dialogue.correctOrder[0]]);
+  assert.equal(app.querySelector('.sequence-order').children.length,1);
+  click('Отменить последнюю реплику');assert.equal(app.querySelector('.sequence-order').children.length,0);
+  selectOrder(dialogue,[...dialogue.correctOrder].reverse());assert.equal(state().answers,countBeforeDialogue);
+  click('Проверить');assert.match(feedback(),/Неверно/);assert.equal(state().answers,countBeforeDialogue+1);
+  assert.ok(state().mistakes[dialogue.id]);assert.equal(timers.length,0);
+  assert.ok(feedback().includes(dialogue.items.find(item=>item.id===dialogue.correctOrder[0]).text));
+  click('Далее');
+  const nextDialogue=lesson.practiceQuestions.filter(q=>q.group==='dialogue')[1];
+  selectOrder(nextDialogue,nextDialogue.correctOrder);click('Проверить');assert.match(feedback(),/Верно/);
+  // Switching group cancels the pending advancement.
+  click(titleOf('reading'));const reading=lesson.practiceQuestions.find(q=>q.group==='reading');
+  const readingBlock=app.querySelector('.reading-context');
+  assert.equal(readingBlock.hidden,false);assert.ok(readingBlock.textContent.includes(reading.passage));
+  assert.ok(readingBlock.textContent.includes(reading.statement));advance();
+  assert.ok(readingBlock.textContent.includes(reading.passage));
+  choose(reading.answers[0]);advance();
+  click(titleOf('vocabulary'));active('Направление перевода','BG → RU');
+  go('homework');click('Тренироваться');active('Группа заданий',titleOf('vocabulary'));active('Направление перевода','BG → RU');
+  // New mistakes, including structured questions, are reviewable by stable ID.
+  const pendingMistakes=Object.values(state().mistakes);
+  go('mistakes');click('Повторить '+pendingMistakes.length+' заданий');
+  for(const q of pendingMistakes){
+   if(q.type==='sequence'){selectOrder(q,q.correctOrder);click('Проверить')}
+   else choose(q.answers[0]);
+   advance();
+  }
+  assert.equal(state().mistakes[dialogue.id],undefined);
+  assert.deepEqual(state().mistakes,{});
+  // Verify a full new 20-question quiz, with two interactive dialogues and
+  // two readable passages; no training ID may enter this result.
+  go('homework');click('Квиз · 20 вопросов');
+  const lessonSeen=new Set();
+  for(let n=0;n<20;n++){
+   let q;
+   if(replyRoot()){
+    const texts=replyRoot().querySelectorAll('button').map(b=>b.textContent);
+    q=lesson.questions.find(q=>q.type==='sequence'&&q.items.every(item=>texts.includes(item.text)));
+    assert.ok(q);selectOrder(q,q.correctOrder);click('Проверить');
+   }else if(!app.querySelector('.reading-context').hidden){
+    q=lesson.questions.find(q=>q.type==='reading'&&app.querySelector('.reading-context').textContent===q.passage+q.statement);
+    assert.ok(q);choose(q.answers[0]);
+   }else{
+    q=lesson.questions.find(q=>q.prompt===prompt());assert.ok(q);choose(q.answers[0]);
+   }
+   assert.ok(!lessonSeen.has(q.id));lessonSeen.add(q.id);
+  }
+  assert.equal(lessonSeen.size,20);assert.match(app.textContent,/Результат: 20 \/ 20/);
+  assert.equal(state().quizzes.at(-1).total,20);assert.equal(state().quizzes.at(-1).score,20);
   assert.deepEqual(state().known,seed.known);
   assert.deepEqual(state().quizzes[0],seed.quizzes[0]);
   checkFooter();

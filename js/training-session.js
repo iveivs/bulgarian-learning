@@ -1,12 +1,12 @@
 import {matchesAnswer} from './answers.js';
 import {
-  isReverseTranslation, practiceOrder, pronounPracticeQuestions, samDirectionSetting, samGroupSetting,
+  groupDirections, groupedPracticeQuestions, isReverseTranslation, practiceOrder, pronounPracticeQuestions, samDirectionSetting, samGroupSetting,
   samPracticeQuestions
-} from './training.js?v=0.1.15';
+} from './training.js?v=0.1.21';
 
 // Pure training state: no DOM, no localStorage and no timers.
 export function createTrainingSession({
-  questions, currentQuestions = [], quiz = false, repeat = !quiz, topicId = null, preferences = {}
+  questions, currentQuestions = [], quiz = false, repeat = !quiz, topicId = null, practiceGroups = [], preferences = {}
 }) {
   const byId = new Map(currentQuestions.map(q => [q.id, q]));
   const resolved = questions.map(q => byId.get(q.id) || q);
@@ -15,7 +15,14 @@ export function createTrainingSession({
   const pronounTraining = repeat && !quiz && topicId === 'pronouns';
   const bank = pronounTraining ? pronounPracticeQuestions(resolved) : resolved;
   const samTraining = repeat && !quiz && topicId === 'sam';
-  const canReverse = repeat && !samTraining && bank.some(isReverseTranslation);
+  const groups = repeat && !quiz && practiceGroups.length
+    ? [['all', 'Все'], ...practiceGroups.map(({id, title}) => [id, title])]
+    : [];
+  const canReverse = repeat && !samTraining && !groups.length && bank.some(isReverseTranslation);
+  const preferenceKey = name => ['practiceGroup', 'practiceDirection'].includes(name)
+    ? name + ':' + topicId : name;
+  const savedGroup = preferences[preferenceKey('practiceGroup')];
+  const savedDirection = preferences[preferenceKey('practiceDirection')];
 
   const settings = {
     answerMode: preferences.answerMode === 'write' ? 'write' : 'choose',
@@ -23,7 +30,9 @@ export function createTrainingSession({
     practiceOrder: preferences.practiceOrder === 'ordered' ? 'ordered' : 'random',
     reverseTranslation: canReverse && preferences.reverseTranslation === true,
     samPracticeGroup: samGroupSetting(preferences.samPracticeGroup),
-    samTranslationDirection: samDirectionSetting(preferences.samTranslationDirection)
+    samTranslationDirection: samDirectionSetting(preferences.samTranslationDirection),
+    practiceGroup: groups.some(([id]) => id === savedGroup) ? savedGroup : 'all',
+    practiceDirection: samDirectionSetting(savedDirection === undefined ? 'both' : savedDirection)
   };
 
   let index = 0;
@@ -37,6 +46,7 @@ export function createTrainingSession({
   const modeSchedulers = new Map();
 
   function activePractice() {
+    if (groups.length) return groupedPracticeQuestions(bank, settings.practiceGroup, settings.practiceDirection);
     if (samTraining) {
       return samPracticeQuestions(bank, settings.samPracticeGroup, settings.samTranslationDirection);
     }
@@ -50,7 +60,10 @@ export function createTrainingSession({
     // Separate unfinished rounds for each effective set, including both
     // directions of pronoun translation.
     let key;
-    if (samTraining) {
+    if (groups.length) {
+      const group = settings.practiceGroup;
+      key = group + ':' + (groupDirections(bank, group).length ? settings.practiceDirection : '');
+    } else if (samTraining) {
       const group = settings.samPracticeGroup;
       const direction = group === 'forms' || group === 'context' ? '' : settings.samTranslationDirection;
       key = group + ':' + direction;
@@ -87,6 +100,8 @@ export function createTrainingSession({
     if (!current || answered || typeof answer !== 'string' || !answer.trim()) return null;
 
     answered = true;
+    // Sequence UI serializes selected item IDs in the approved canonical
+    // format. Preserve all approved equivalents in the answer bank.
     const ok = matchesAnswer(current, answer);
     score += Number(ok);
     completed++;
@@ -102,6 +117,9 @@ export function createTrainingSession({
     const direction = name === 'samTranslationDirection';
     if ((group || direction) && !samTraining) return false;
     if (name === 'reverseTranslation' && !canReverse) return false;
+    if (name === 'practiceGroup' && !groups.some(([id]) => id === value)) return false;
+    if (name === 'practiceDirection' && (!groups.length || !groupDirections(bank, settings.practiceGroup).length ||
+      (value !== 'both' && !groupDirections(bank, settings.practiceGroup).includes(value)))) return false;
     if (name === 'answerMode' && !['choose', 'write'].includes(value)) return false;
     if (name === 'autoCheck' && (quiz || typeof value !== 'boolean')) return false;
     if (name === 'practiceOrder' && !['ordered', 'random'].includes(value)) return false;
@@ -114,7 +132,8 @@ export function createTrainingSession({
   }
 
   return {
-    quiz, repeat, pronounTraining, samTraining, canReverse,
+    quiz, repeat, pronounTraining, samTraining, canReverse, groups, preferenceKey,
+    get groupDirections() { return groupDirections(bank, settings.practiceGroup); },
     get settings() { return {...settings}; },
     get finished() { return isFinished(); },
     get progress() { return {score, completed, index, total: bank.length}; },

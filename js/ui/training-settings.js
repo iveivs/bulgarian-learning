@@ -1,5 +1,5 @@
-import {button, checkbox, element, modeGroup, pressed, segmented} from './components.js?v=0.1.17';
-import {samDirections, samGroups} from '../training.js?v=0.1.15';
+import {button, checkbox, element, modeGroup, pressed, segmented} from './components.js?v=0.1.20';
+import {samDirections, samGroups} from '../training.js?v=0.1.21';
 
 const answerModes = [['choose', 'Выбрать'], ['write', 'Написать']];
 const orderModes = [['ordered', 'По порядку'], ['random', 'Случайно']];
@@ -31,6 +31,13 @@ export function trainingSettings(parent, session, onChange) {
     ? group('Направление перевода', samDirections, 'samTranslationDirection', 'reverse-modes', false)
     : null;
 
+  const topicGroup = session.groups.length
+    ? group('Группа заданий', session.groups, 'practiceGroup', 'reverse-modes', false)
+    : null;
+  const topicDirection = session.groups.length
+    ? group('Направление перевода', samDirections, 'practiceDirection', 'reverse-modes', false)
+    : null;
+
   let reverse = null;
   if (session.canReverse) {
     const reverseGroup = modeGroup(root, 'Обратный перевод', 'reverse-modes');
@@ -53,6 +60,11 @@ export function trainingSettings(parent, session, onChange) {
       autoCheck.input.checked = values.autoCheck;
     }
     order?.setValue(values.practiceOrder);
+    topicGroup?.setValue(values.practiceGroup);
+    if (topicDirection) {
+      topicDirection.element.hidden = !session.groupDirections.length;
+      topicDirection.setValue(values.practiceDirection);
+    }
     type?.setValue(values.samPracticeGroup);
     if (direction) {
       direction.element.hidden = !['translation', 'all'].includes(values.samPracticeGroup);

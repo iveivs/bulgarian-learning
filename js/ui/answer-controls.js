@@ -1,4 +1,4 @@
-import {button, element, feedback, pressed} from './components.js?v=0.1.17';
+import {button, element, feedback, pressed} from './components.js?v=0.1.20';
 import {matchesAnswer} from '../answers.js';
 
 const actionOptions = {full: true, className: 'answer-submit'};
@@ -44,7 +44,7 @@ export function answerControls(parent, {question, options, onSubmit}) {
       input.required = true;
       input.placeholder = 'Ответ';
       input.value = typed;
-      input.lang = question.answerLang || 'bg';
+      input.lang = question.answerLang || (question.direction === 'bg-ru' ? 'ru' : 'bg');
       input.autocomplete = 'off';
       input.setAttribute('autocapitalize', 'off');
       input.setAttribute('aria-label', 'Ответ');

@@ -1,5 +1,5 @@
 import {button, card, dataTable, disclosureCard, element, pressed} from '../ui/components.js?v=0.1.20';
-import {shuffle, trainingQuestions} from '../training.js';
+import {quizQuestions, trainingQuestions} from '../training.js?v=0.1.21';
 
 export const routes = {
   home: 'Главная',
@@ -19,13 +19,15 @@ function topicCard(root, topic) {
   return panel;
 }
 
+function startTopic(topic, onStart, quiz = false) {
+  const questions = quiz ? quizQuestions(topic) : trainingQuestions(topic);
+  onStart({questions, quiz, repeat: !quiz, topicId: topic.id, practiceGroups: topic.practiceGroups || []});
+}
+
 function renderTopicActions(root, {topics, onStart}, {quiz = false, label}) {
   for (const topic of topics) {
     const panel = topicCard(root, topic);
-    button(panel, label, () => {
-      const questions = quiz ? shuffle([...topic.questions]).slice(0, 20) : trainingQuestions(topic);
-      onStart({questions, quiz, repeat: !quiz, topicId: topic.id});
-    }, {full: true});
+    button(panel, label, () => startTopic(topic, onStart, quiz), {full: true});
   }
 }
 
@@ -108,13 +110,22 @@ function progressScreen(root, {progress}) {
   for (const quiz of progress.quizzes) element(root, 'p', quiz.date.slice(0, 10) + ' · ' + quiz.score + '/' + quiz.total);
 }
 
-function entries(root, {catalog}, route) {
+function entries(root, {catalog, topics, onStart}, route) {
   const items = catalog[route] || [];
   if (!items.length) element(root, 'p', 'Материалы появятся после добавления занятий с репетитором.');
   for (const item of items) {
     const panel = card(root);
     element(panel, 'h2', item.title);
     element(panel, 'p', item.text);
+    if (item.status) element(panel, 'p', item.status, 'muted');
+    const topic = topics.find(topic => topic.id === item.topicId);
+    if (topic) {
+      const actions = element(panel, 'div', '', 'stack');
+      button(actions, 'Тренироваться', () => startTopic(topic, onStart), {full: true});
+      button(actions, 'Квиз · 20 вопросов', () => startTopic(topic, onStart, true), {variant: 'secondary', full: true});
+      const reference = element(actions, 'a', 'Теория в справочнике');
+      reference.href = '#reference';
+    }
   }
 }
 

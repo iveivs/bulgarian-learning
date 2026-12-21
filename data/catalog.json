@@ -1,12 +1,28 @@
 {
   "topics": [
     "./data/topics/sam.json",
-    "./data/topics/pronouns.json"
+    "./data/topics/pronouns.json",
+    "./data/topics/lesson-02.json"
   ],
-  "sessions": [],
-  "homework": [],
+  "sessions": [
+    {
+      "id": "session-02",
+      "topicId": "lesson-02",
+      "title": "Урок 2 · Знакомство, профессии и вопросы (A1)",
+      "text": "Темы занятия: знакомство, профессии, формы съм, ка́звам се и вопросы."
+    }
+  ],
+  "homework": [
+    {
+      "id": "homework-02",
+      "topicId": "lesson-02",
+      "title": "Домашняя работа №2",
+      "text": "Здравейте A1–A2 · стр. 23, упр. 9, 12; стр. 24, упр. 13, 14, 15 и чтение. Здесь только самостоятельные примеры методиста; оригинальная домашняя работа хранится у ученика.",
+      "status": "Ответы пока не получены; не проверена."
+    }
+  ],
   "release": {
-    "version": "0.1.20",
-    "updatedAt": "2026-12-21T00:31:37Z"
+    "version": "0.1.21",
+    "updatedAt": "2026-12-21T00:38:06Z"
   }
 }
