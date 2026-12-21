@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Здравей! — макет главной</title>
+  <link rel="stylesheet" href="../../../css/style.css">
+  <link rel="stylesheet" href="dashboard.css">
+  <script defer src="dashboard.js"></script>
+</head>
+<body>
+  <aside>
+    <div class="app-brand-row"><a class="brand" href="#home">Здравей! <small>A1–A2</small></a></div>
+    <div class="sidebar-navigation">
+      <nav aria-label="Основная навигация" id="nav"></nav>
+      <button id="theme-control" class="button button--quiet theme-toggle" type="button" aria-label="Включить тёмную тему" title="Включить тёмную тему">
+        <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1a9 9 0 1 0 10.25 10.25Z"/></svg>
+        <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+      </button>
+    </div>
+  </aside>
+  <main>
+    <div class="app-screen">
+      <h1>Главная</h1>
+      <div id="dashboard" class="dashboard"></div>
+      <p class="prototype-note muted" id="demo-feedback" role="status">Макет · статистика демонстрационная. Кнопки показывают целевое действие, не запускают урок.</p>
+    </div>
+    <footer class="release-footer muted">Основа дизайна: версия 0.1.24</footer>
+  </main>
+</body>
+</html>
