@@ -1,5 +1,5 @@
-import {loadCourse} from './data.js?v=0.1.22';
-import {renderPage, routes} from './screens/content.js?v=0.1.22';
+import {loadCourse} from './data.js?v=0.1.23';
+import {renderPage, routes} from './screens/content.js?v=0.1.23';
 import {renderNavigation, renderReleaseFooter} from './ui/app-shell.js';
 import {renderTraining} from './screens/training.js?v=0.1.22';
 import {record, recordQuiz, setPreference, state, toggleKnown} from './storage.js';
@@ -13,7 +13,7 @@ const footer = document.querySelector('#release-footer');
 
 async function init() {
   try {
-    const {catalog, topics, matrices, matrixFailures} = await loadCourse();
+    const {catalog, topics, matrices, matrixFailures, reference, referenceFailure} = await loadCourse();
     const currentQuestions = [...topics.flatMap(allTopicQuestions), ...matrices.flatMap(matrix => matrix.questions)];
 
     function start(config) {
@@ -47,9 +47,9 @@ async function init() {
       const route = currentRoute();
       renderedRoute = route;
       app.replaceChildren();
-      renderNavigation(nav, routes, route, navigate);
+      renderNavigation(nav, routes, route.split('/')[0], navigate);
       renderPage(app, route, {
-        catalog, topics, matrices, matrixFailures, currentQuestions, progress: state,
+        catalog, topics, matrices, matrixFailures, reference, referenceFailure, currentQuestions, progress: state,
         onStart: start, onToggleKnown: toggleKnown
       });
     }

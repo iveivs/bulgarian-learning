@@ -22,10 +22,14 @@
     }
   ],
   "release": {
-    "version": "0.1.22",
-    "updatedAt": "2026-12-21T00:50:23Z"
+    "version": "0.1.23",
+    "updatedAt": "2026-12-21T09:25:56Z"
   },
   "verbMatrices": [
     "./data/verb-matrices/sam.json"
-  ]
+  ],
+  "reference": {
+    "cards": "./data/reference/cards.json",
+    "links": "./data/reference/learning-links.json"
+  }
 }

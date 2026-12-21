@@ -7,6 +7,7 @@ import {trainingQuestions} from '../js/training.js';
 // It verifies behavior, not browser layout or keyboard/touch rendering.
 class Element {
  constructor(tag){this.tagName=tag;this.children=[];this.parent=null;this.className='';this.attributes=new Map();this.style={};this.ownText='';this.disabled=false;this.value=''}
+ get parentElement(){return this.parent}
  get textContent(){return this.ownText+this.children.map(c=>c.textContent).join('')}
  set textContent(value){this.replaceChildren();this.ownText=String(value)}
  get classList(){return {add:(name)=>{this.className=[...new Set([...this.className.split(/\s+/).filter(Boolean),name])].join(' ')}}}
@@ -103,24 +104,50 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   assert.match(button('Тренироваться').className,/button--primary/);
   assert.match(button('Тренироваться').className,/button--full/);
   go('reference');
+  const approved=read('data/reference/cards.json').cards;
+  const links=read('data/reference/learning-links.json');
   const referenceCards=app.querySelectorAll('details');
-  assert.equal(referenceCards.length,3);
-  assert.deepEqual(referenceCards.map(c=>c.querySelector('summary').textContent),['Местоимения','Глагол съм',lesson.title]);
+  assert.equal(referenceCards.length,9);
+  assert.deepEqual(referenceCards.map(c=>c.querySelector('summary').textContent),approved.map(c=>c.title));
   assert.ok(referenceCards.every(c=>c.getAttribute('open')===null));
-  assert.ok(referenceCards[0].textContent.includes(pronouns.theory[0]));
-  assert.ok(referenceCards[1].textContent.includes(sam.theory[1]));
-  assert.ok(!referenceCards[1].textContent.includes(sam.theory[0]));
-  assert.equal(referenceCards[0].querySelectorAll('tbody tr').length,8);
-  assert.equal(referenceCards[1].querySelectorAll('tbody tr').length,6);
-  assert.deepEqual(referenceCards[0].querySelectorAll('th').map(c=>c.textContent),['Болгарский','Русский']);
-  assert.equal(app.querySelectorAll('.table-scroll').length,3);
-  assert.equal(app.querySelectorAll('table').length,3);
-  assert.ok(app.querySelectorAll('td').length>0);
-  for(const paragraph of lesson.theory)assert.ok(referenceCards[2].textContent.includes(paragraph));
-  assert.equal(referenceCards[2].querySelectorAll('tbody tr').length,lesson.forms.length);
+  assert.ok(referenceCards.every(c=>!c.querySelector('summary').textContent.startsWith('Урок ')));
+  for(const [i,c] of approved.entries()){
+    assert.equal(referenceCards[i].id,'reference-'+c.id);
+    assert.ok(referenceCards[i].textContent.includes(c.rule));
+    assert.deepEqual(referenceCards[i].querySelectorAll('th').map(th=>th.textContent),c.table.headers);
+    assert.equal(referenceCards[i].querySelectorAll('tbody tr').length,c.table.rows.length);
+    for(const example of c.examples||[])assert.ok(referenceCards[i].textContent.includes(example));
+    for(const section of c.sections||[]){
+      assert.ok(referenceCards[i].textContent.includes(section.rule));
+      for(const example of section.examples||[])assert.ok(referenceCards[i].textContent.includes(example));
+    }
+  }
+  assert.equal(app.querySelectorAll('.table-scroll').length,9);
+  assert.equal(app.querySelectorAll('table').length,9);
+  assert.ok(!referenceCards[1].textContent.includes(pronouns.theory[0]));
+  const follow=href=>{
+    const a=app.querySelectorAll('a').find(a=>a.href===href);
+    assert.ok(a,'missing link '+href);location.hash=a.href;routeChanged();checkFooter();
+  };
   go('sessions');assert.ok(app.textContent.includes(lesson.title));assert.ok(button('Тренироваться'));assert.ok(button('Квиз · 20 вопросов'));
+  for(const paragraph of lesson.theory)assert.ok(app.textContent.includes(paragraph));
+  assert.equal(app.querySelectorAll('tbody tr').length,lesson.forms.length);
+  assert.deepEqual(app.querySelectorAll('a').filter(a=>a.href.startsWith('#reference/')).map(a=>a.href),links.session.referenceIds.map(id=>'#reference/'+id));
+  follow('#reference/kazvam-se');
+  assert.equal(navLink('reference').getAttribute('aria-current'),'page');
+  assert.deepEqual(app.querySelectorAll('details').filter(c=>c.getAttribute('open')!==null).map(c=>c.id),['reference-kazvam-se']);
+  follow('#reference/pronouns');
+  assert.deepEqual(app.querySelectorAll('details').filter(c=>c.getAttribute('open')!==null).map(c=>c.id),['reference-pronouns']);
+  go('reference');assert.ok(app.querySelectorAll('details').every(c=>c.getAttribute('open')===null));
+  go('sessions');follow('#words/lesson-02');
+  assert.equal(navLink('words').getAttribute('aria-current'),'page');
+  assert.equal(app.querySelectorAll('.card').length,58);
+  follow('#words'); assert.equal(app.querySelectorAll('.card').length,sam.words.length+pronouns.words.length+58);
   go('homework');assert.match(app.textContent,/Домашняя работа №2/);assert.match(app.textContent,/стр. 23, упр. 9, 12/);assert.match(app.textContent,/не проверена/);
+  assert.ok(!app.textContent.includes(lesson.theory[0]));
+  assert.deepEqual(app.querySelectorAll('a').filter(a=>a.href.startsWith('#reference/')).map(a=>a.href),links.homework.referenceIds.map(id=>'#reference/'+id));
   assert.ok(button('Тренироваться'));assert.ok(button('Квиз · 20 вопросов'));
+  assert.deepEqual(state(),seed,'opening reference links does not change saved progress');
 
   go('words');
   assert.equal(app.querySelectorAll('.card').length,sam.words.length+pronouns.words.length+58);
