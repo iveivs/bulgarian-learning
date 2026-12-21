@@ -43,6 +43,7 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   checkFooter();
   return prevented;
  };
+ const startSam=()=>{go('practice');click('Начать')};
  const navLink=id=>nav.querySelectorAll('a').find(link=>link.href==='#'+id);
  const prompt=()=>app.querySelector('.training-card h2').textContent;
  const group=label=>app.querySelectorAll('div').find(el=>!el.hidden&&el.getAttribute('aria-label')===label);
@@ -60,7 +61,22 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   // Shared UI components are used on all regular screens.
   assert.equal(nav.querySelectorAll('a').length,10);
   assert.ok(navLink('matrix'));
+  assert.ok(app.querySelector('.dashboard'));
+  assert.equal(app.querySelector('.hero h2').textContent,read('data/catalog.json').sessions.at(-1).title);
+  assert.equal(app.querySelectorAll('.button--primary').length,1);
+  assert.deepEqual(app.querySelectorAll('a').map(a=>a.href),['#sessions','#homework','#mistakes','#progress']);
+  assert.equal(app.querySelector('.review-count').textContent,'1');
+  assert.match(app.textContent,/Последний квиз: 15\/20/);
+  assert.deepEqual(state(),seed);
+  for(const [route,title] of [['sessions','Занятия'],['homework','Домашка'],['mistakes','Ошибки'],['progress','Прогресс']]){
+   const link=app.querySelectorAll('a').find(a=>a.href==='#'+route);
+   location.hash=link.href;routeChanged();assert.equal(app.querySelector('h1').textContent,title);
+   go('home');
+  }
+  go('practice');
   assert.ok(app.querySelectorAll('a').some(a=>a.href==='#matrix'));
+  assert.equal(app.querySelectorAll('button').filter(b=>b.textContent==='Начать').length,3);
+  go('home');
   assert.equal(nav.querySelectorAll('a')[0].getAttribute('aria-current'),'page');
   checkFooter();
   assert.equal(footer.style.cssText,undefined);
@@ -72,7 +88,7 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   click('Тренироваться');assert.equal(activate(navLink('home'),{metaKey:true}),false);assert.ok(app.querySelector('.training-card'));
   assert.equal(activate(navLink('home')),true);assert.equal(state().answers,3);
   assert.match(button('Тренироваться').className,/button--primary/);
-  assert.match(button('Тренироваться').className,/button--full/);
+  assert.equal(button('Тренироваться'),app.querySelector('.hero button'));
   go('reference');
   const approved=read('data/reference/cards.json').cards;
   const links=read('data/reference/learning-links.json');
@@ -132,8 +148,7 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   click('Знаю ✓',firstWord);assert.ok(!state().known.includes(seed.known[0]));
   click('Знаю',firstWord);assert.deepEqual(state().known,seed.known);
   go('progress');assert.match(app.textContent,/Ответов: 3/);assert.match(app.textContent,/15\/20/);
-  go('home');
-  click('Тренироваться');
+  startSam();
   assert.equal(prompt(),'аз ___');
   const sheetBefore=state(),beforeSheetHash=location.hash;
   const firstOption=app.querySelector('.answer-options button');
@@ -184,7 +199,7 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   assert.deepEqual(state().known,seed.known);assert.deepEqual(state().quizzes,seed.quizzes);
   assert.equal(state().samPracticeGroup,'translation');assert.equal(state().samTranslationDirection,'bg-ru');
   // New session restores settings and no answer is scored for merely switching modes.
-  go('home');click('Тренироваться');active('Тип заданий','Перевод');active('Направление перевода','BG → RU');active('Способ ответа','Написать');
+  startSam();active('Тип заданий','Перевод');active('Направление перевода','BG → RU');active('Способ ответа','Написать');
   assert.equal(prompt(),'Переведи на русский: Аз съм музика́нт');assert.equal(state().answers,7);
   assert.equal(checkBox().checked,false);assert.equal(checkBox().parent.hidden,true);
   // Reverse errors remain accessible independently of selected practice group/direction.
@@ -252,13 +267,13 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   assert.equal(state().quizzes.at(-1).score,20);assert.equal(state().quizzes.at(-1).total,20);
   checkFooter();
   // Leaving during the one-second success feedback must not reopen an old session.
-  go('home');click('Тренироваться');assert.match(prompt(),/^Переведи на русский: /);
+  startSam();assert.match(prompt(),/^Переведи на русский: /);
   choose('Я музыкант.');assert.match(feedback(),/Верно/);
   assert.equal(activate(navLink('home')),true);assert.ok(button('Тренироваться'));
   advance();assert.ok(button('Тренироваться'));assert.equal(app.querySelector('.training-card'),null);
   // The existing two conjugation banks are now explicitly named and can
   // be switched immediately, even while feedback is still visible.
-  click('Тренироваться');
+  startSam();
   click('Без контекста'); assert.equal(prompt(),'аз ___');
   choose('съм');assert.match(feedback(),/Верно/);
   click('С контекстом');assert.equal(prompt(),'Аз ___ учи́тел.');
@@ -274,7 +289,7 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   }
   assert.equal(activate(brand),true);assert.ok(button('Тренироваться'));
   // FEATURE-013: enabling auto-check on an existing selection never scores it.
-  click('Тренироваться');click('Без контекста');
+  startSam();click('Без контекста');
   const beforeAuto=state().answers, correctBefore=state().correct;
   const priorOption=button('съм',app.querySelector('.answer-options'));
   priorOption.onclick();
@@ -327,7 +342,7 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   assert.equal(activate(navLink('home')),true);advance();
   assert.ok(button('Тренироваться'));assert.equal(app.querySelector('.training-card'),null);
   assert.equal(state().autoCheck,true);
-  click('Тренироваться');assert.equal(checkBox().checked,true);
+  startSam();assert.equal(checkBox().checked,true);
   assert.equal(button('Проверить'),undefined);
   // A saved true setting must not auto-submit in a 20-question quiz.
   go('quiz');click('20 вопросов');
@@ -347,9 +362,9 @@ test('sam selector flow, saved preferences, mistake review and original quiz',as
   assert.equal(state().quizzes.at(-1).total,20);
   assert.equal(state().answers,quizBefore+20);
   assert.equal(state().autoCheck,true);
-  go('home');click('Тренироваться');assert.equal(checkBox().checked,true);
+  startSam();assert.equal(checkBox().checked,true);
   setAuto(false);assert.ok(button('Проверить'));
-  go('home');click('Тренироваться');assert.equal(checkBox().checked,false);
+  startSam();assert.equal(checkBox().checked,false);
   assert.deepEqual(state().known,seed.known);
   assert.deepEqual(state().quizzes[0],seed.quizzes[0]);
   // The new topic is reachable from the lesson/homework cards, independent of legacy groups.

@@ -1,8 +1,8 @@
 import {loadCourse} from './data.js?v=0.1.23';
-import {renderPage, routes} from './screens/content.js?v=0.1.24';
+import {renderPage, routes} from './screens/content.js?v=0.1.25';
 import {renderNavigation, renderReleaseFooter} from './ui/app-shell.js';
 import {renderTraining} from './screens/training.js?v=0.1.24';
-import {record, recordQuiz, setPreference, state, toggleKnown} from './storage.js';
+import {progressReadAvailable, record, recordQuiz, setPreference, state, toggleKnown} from './storage.js?v=0.1.25';
 import {createTrainingSession} from './training-session.js?v=0.1.22';
 import {allTopicQuestions} from './training.js?v=0.1.21';
 
@@ -50,7 +50,7 @@ async function init() {
       app.replaceChildren();
       renderNavigation(nav, routes, route.split('/')[0], navigate);
       renderPage(app, route, {
-        catalog, topics, matrices, matrixFailures, reference, referenceFailure, currentQuestions, progress: state,
+        catalog, topics, matrices, matrixFailures, reference, referenceFailure, currentQuestions, progress: state, progressReadAvailable,
         onStart: start, onToggleKnown: toggleKnown
       });
     }

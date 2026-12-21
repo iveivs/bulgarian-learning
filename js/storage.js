@@ -4,15 +4,27 @@ function emptyProgress() {
   return {answers: 0, correct: 0, mistakes: {}, known: [], quizzes: []};
 }
 
-export function load() {
+// The old fallback and stored schema stay intact. Expose the result of the
+// same initial read separately, so a failed read is not shown as zero progress.
+function readProgress() {
   try {
-    return JSON.parse(localStorage.getItem(key)) || emptyProgress();
+    const raw = localStorage.getItem(key);
+    if (raw === null) return {value: emptyProgress(), available: true};
+    const value = JSON.parse(raw);
+    return {value: value || emptyProgress(), available: value !== null &&
+      typeof value === 'object' && !Array.isArray(value)};
   } catch {
-    return emptyProgress();
+    return {value: emptyProgress(), available: false};
   }
 }
 
-export const state = load();
+export function load() {
+  return readProgress().value;
+}
+
+const initial = readProgress();
+export const state = initial.value;
+export const progressReadAvailable = initial.available;
 
 export function save() {
   localStorage.setItem(key, JSON.stringify(state));

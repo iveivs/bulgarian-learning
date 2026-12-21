@@ -1,3 +1,4 @@
+import {renderDashboard} from './dashboard.js?v=0.1.25';
 import {renderVerbMatrices} from './verb-matrix.js?v=0.1.22';
 import {renderReference, renderReferenceLinks} from './reference.js?v=0.1.24';
 import {button, card, dataTable, element, pressed} from '../ui/components.js?v=0.1.20';
@@ -40,12 +41,6 @@ function matrixLink(root, {catalog}) {
   element(panel, 'h2', 'Глагольная матрица');
   const link = element(panel, 'a', 'Открыть матрицу', 'button button--secondary button--full');
   link.href = '#matrix';
-}
-
-function home(root, context) {
-  element(root, 'p', 'Твой персональный курс болгарского языка.');
-  renderTopicActions(root, context, {label: 'Тренироваться'});
-  matrixLink(root, context);
 }
 
 function words(root, {topics, progress, onToggleKnown}, topicId) {
@@ -130,7 +125,7 @@ function entries(root, {catalog, topics, onStart, reference}, route) {
 }
 
 const screens = {
-  home, reference: renderReference, words, mistakes, progress: progressScreen,
+  home: (root, context) => renderDashboard(root, context, startTopic), reference: renderReference, words, mistakes, progress: progressScreen,
   practice: (root, context) => {
     renderTopicActions(root, context, {label: 'Начать'});
     matrixLink(root, context);

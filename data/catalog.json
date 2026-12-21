@@ -22,8 +22,8 @@
     }
   ],
   "release": {
-    "version": "0.1.24",
-    "updatedAt": "2026-12-21T10:03:52Z"
+    "version": "0.1.25",
+    "updatedAt": "2026-12-21T13:20:08Z"
   },
   "verbMatrices": [
     "./data/verb-matrices/sam.json"

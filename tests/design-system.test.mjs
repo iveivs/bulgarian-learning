@@ -60,3 +60,16 @@ test('JavaScript uses shared DOM components rather than inline visual styles', (
   }
   assert.match(style, /\.release-footer\s*\{/);
 });
+
+test('dashboard production layout matches approved isolated CSS, excluding preview-only styling', () => {
+  const mock = read('docs/design/dashboard/dashboard.css');
+  const approved = mock.split('\n').slice(1).filter(line=>!line.startsWith('.prototype-note')).join('\n').trim();
+  const actual = style.split('/* Home dashboard: approved layout from PR #16, isolated from other screens. */')[1].trim();
+  assert.equal(actual,approved);
+  assert.match(actual,/\.dashboard \.actions \.button \{[^}]*min-height: var\(--target-min\)/);
+  assert.match(actual,/\.dashboard \.hero \.button--primary \{ min-height: var\(--control-height\)/);
+  assert.match(actual,/grid-template-columns: minmax\(0,1fr\)/);
+  assert.match(actual,/@media \(min-width: 48rem\)/);
+  assert.match(actual,/\.dashboard \.hero, \.dashboard \.progress \{ grid-column: 1 \/ -1/);
+  assert.doesNotMatch(actual,/prototype-note/);
+});
